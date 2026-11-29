@@ -1364,48 +1364,30 @@ function AiStudyAssistant(props: any) {
     ].join(" ");
   };
 
+
   const callRealAi = async (
     currentMode: "free" | "explain" | "generate" | "drug" | "plan",
     spec: string,
     text: string
   ): Promise<string> => {
-    const clean = text.trim();
-    const isEn = detectEnglish(clean);
-
-    const res = await fetch(resolveApiUrl("/api/ai"), {
+    const response = await fetch(resolveApiUrl("/api/ai"), {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         mode: currentMode,
         specialty: spec,
-        prompt: clean,
-        language: isEn ? "en" : "ar"
-      })
+        prompt: text.trim(),
+        language: detectEnglish(text) ? "en" : "ar"
+      }),
+      signal: AbortSignal.timeout(65000)
     });
 
-    const data = await res.json().catch(() => ({}));
-
-    if (!res.ok) {
-      throw new Error(data?.error || "AI backend request failed: HTTP " + res.status);
+    const data = await response.json().catch(() => ({}));
+    if (!response.ok) {
+      throw new Error(data?.error || "AI request failed.");
     }
-
-    if (!data?.answer) {
-      throw new Error("Empty response returned by AI backend.");
-    }
-
+    if (!data.answer) throw new Error("Empty AI response.");
     return data.answer;
-  };
-
-  if (false) {
-    const dummy = null;
-    const reply = Array.isArray(parts)
-      ? parts.map((p: any) => p?.text || "").join("").trim()
-      : "";
-
-    if (!reply) {
-      throw new Error(isEn ? "Empty response returned by Gemini API." : "لم يرجع نموذج Gemini أي نص.");
-    }
-    return reply;
   };
 
   const handleRun = async () => {
