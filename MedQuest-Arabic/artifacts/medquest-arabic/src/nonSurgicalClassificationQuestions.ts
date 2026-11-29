@@ -3,10 +3,10 @@ import type { MedQuestQuestion } from "./palNonSurgicalQuestionsBatch1";
 export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   {
     "id": "anes-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "During general anesthesia induction using succinylcholine or volatile anesthetics, a patient develops rapid hyperthermia, generalized muscle rigidity, masseter spasm, tachycardia, hypercapnia, and metabolic/respiratory acidosis. What is the immediate specific antidote?",
     "options": [
       "Intravenous dantrolene",
@@ -19,10 +19,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "anes-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "easy",
+    "difficulty": "Basic",
     "question": "Which opioid reversal agent rapidly antagonizes respiratory depression and sedation caused by opioid analgesics?",
     "options": [
       "Naloxone",
@@ -35,10 +35,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "cardio-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "What is the preferred initial pharmacological treatment for symptomatic extrasystoles (premature beats)?",
     "options": [
       "Beta-blockers",
@@ -51,10 +51,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "cardio-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with sharp pleuritic chest pain that improves when sitting forward and leaning over. Which ECG finding is most typical of acute pericarditis?",
     "options": [
       "Diffuse concave ST-segment elevation and PR-segment depression",
@@ -67,10 +67,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "cardio-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "Pregnancy carries a very high maternal mortality risk and is generally contraindicated in which of the following conditions?",
     "options": [
       "Eisenmenger syndrome",
@@ -83,10 +83,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "cardio-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Which of the following findings argues against an innocent (physiologic) heart murmur?",
     "options": [
       "Diastolic component or ejection click",
@@ -99,10 +99,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "cardio-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "All of the following are typically associated with severe aortic stenosis EXCEPT:",
     "options": [
       "Bradycardia",
@@ -115,10 +115,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "derm-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "easy",
+    "difficulty": "Basic",
     "question": "A patient presents with well-demarcated erythematous plaques topped by thick silvery-white scales over extensor surfaces (elbows and knees) and nail pitting. What is the most likely diagnosis?",
     "options": [
       "Psoriasis vulgaris",
@@ -131,10 +131,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "derm-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with pruritic violaceous, polygonal, flat-topped papules with fine white lacy lines (Wickham striae) on the flexural wrists and ankles. What is the diagnosis?",
     "options": [
       "Lichen planus",
@@ -147,10 +147,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "derm-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "An elderly patient presents with large, tense bullae on erythematous or normal skin over the flexures and trunk with minimal or absent mucosal involvement and negative Nikolsky sign. Which diagnosis is most likely?",
     "options": [
       "Bullous pemphigoid",
@@ -163,10 +163,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "derm-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with flaccid blisters that rupture easily leaving painful erosions, prominent oral mucosal ulcerations, and a positive Nikolsky sign. Which autoimmune blistering disorder is most characteristic?",
     "options": [
       "Pemphigus vulgaris",
@@ -179,10 +179,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "derm-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "easy",
+    "difficulty": "Basic",
     "question": "A patient presents with intensely pruritic grouped vesicles over the elbows, knees, and buttocks associated with celiac disease. What is the diagnosis?",
     "options": [
       "Dermatitis herpetiformis",
@@ -195,10 +195,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "em-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "A patient presents minutes after a bee sting or new medication with generalized urticaria, angioedema, wheezing, and hypotension (BP 80/50 mmHg). What is the immediate first-line treatment?",
     "options": [
       "Intramuscular epinephrine (adrenaline) into the anterolateral thigh",
@@ -211,10 +211,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "em-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with confusion, headache, and cherry-red skin or normal appearance after exposure to faulty indoor heating in winter, with pulse oximetry reading falsely normal or high despite tissue hypoxia. Which diagnosis should be suspected?",
     "options": [
       "Carbon monoxide poisoning",
@@ -227,10 +227,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "endo-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Which laboratory test is most appropriate for initial screening of suspected primary hypothyroidism?",
     "options": [
       "Serum TSH (thyroid-stimulating hormone)",
@@ -243,10 +243,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "endo-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with weight loss, heat intolerance, palpitations, tremor, suppressed TSH, and elevated free T4. Which finding is most specific for Graves disease?",
     "options": [
       "Thyroid-stimulating immunoglobulin (TSI / TSH receptor antibodies)",
@@ -259,10 +259,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "endo-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with hypertension, hypokalemia, metabolic alkalosis, low plasma renin activity, and elevated aldosterone. What is the most likely diagnosis?",
     "options": [
       "Primary hyperaldosteronism (Conn syndrome)",
@@ -275,10 +275,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "endo-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with episodic severe headaches, diaphoresis, palpitations, and paroxysmal or sustained hypertension. Which diagnostic test is preferred initially?",
     "options": [
       "Plasma free metanephrines or 24-hour urinary fractionated metanephrines",
@@ -291,10 +291,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "endo-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Which of the following is a hallmark feature of primary adrenal insufficiency (Addison disease)?",
     "options": [
       "Hyperpigmentation of skin and mucous membranes with hypotension and hyponatremia",
@@ -307,10 +307,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "endo-006",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with long-standing type 1 diabetes mellitus develops nausea, vomiting, abdominal pain, tachypnea with Kussmaul respirations, fruity breath odor, and hyperglycemia with ketonuria. What is the initial cornerstone of fluid resuscitation?",
     "options": [
       "Isotonic normal saline (0.9% NaCl) intravenous infusion",
@@ -323,10 +323,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "endo-007",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Which of the following is preferred as first-line pharmacotherapy for most patients with newly diagnosed type 2 diabetes mellitus without contraindications?",
     "options": [
       "Metformin",
@@ -339,10 +339,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "endo-008",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with hypercalcemia is found to have an elevated intact parathyroid hormone (PTH) level and hypercalciuria. What is the most likely diagnosis?",
     "options": [
       "Primary hyperparathyroidism",
@@ -355,10 +355,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "endo-009",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with Cushing syndrome has elevated serum cortisol and suppressed ACTH levels. Which source is most likely responsible?",
     "options": [
       "Autonomous cortisol-secreting adrenal adenoma",
@@ -371,10 +371,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "endo-010",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Which laboratory pattern is typical of subclinical hypothyroidism?",
     "options": [
       "Elevated serum TSH with normal free T4",
@@ -387,10 +387,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "gi-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "Pyoderma gangrenosum is most commonly associated with which of the following conditions?",
     "options": [
       "Ulcerative colitis",
@@ -403,10 +403,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "gi-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "Infantile hypertrophic pyloric stenosis is classically described as having which pattern of inheritance?",
     "options": [
       "Polygenic (multifactorial) inheritance",
@@ -419,10 +419,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "gi-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "All of the following are consistent with irritable bowel syndrome (IBS) EXCEPT:",
     "options": [
       "Nocturnal symptoms awakening the patient from sleep",
@@ -435,10 +435,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "gi-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "A young adult presents with mild, intermittent unconjugated (indirect) hyperbilirubinemia triggered by fasting or stress with normal liver enzymes and no hemolysis. What is the most likely diagnosis?",
     "options": [
       "Gilbert syndrome",
@@ -451,10 +451,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "gi-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Which of the following medications acts as a histamine H2-receptor antagonist?",
     "options": [
       "Famotidine",
@@ -467,10 +467,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "gi-006",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Which autoantibody is most characteristic of primary biliary cholangitis (formerly primary biliary cirrhosis)?",
     "options": [
       "Antimitochondrial antibody (AMA)",
@@ -483,10 +483,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "gi-007",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "Primary sclerosing cholangitis (PSC) is strongly associated with which of the following conditions?",
     "options": [
       "Ulcerative colitis",
@@ -499,10 +499,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "gi-008",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Which of the following statements about Hepatitis A virus (HAV) is FALSE?",
     "options": [
       "It is a double-stranded DNA virus",
@@ -515,10 +515,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "gi-009",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A relatively young non-smoking patient with early-onset emphysema/COPD and chronic liver disease most likely has which condition?",
     "options": [
       "Alpha-1 antitrypsin deficiency",
@@ -531,10 +531,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "gi-010",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "What is the mainstay medical treatment for spontaneous bacterial peritonitis (SBP) in a cirrhotic patient?",
     "options": [
       "Intravenous third-generation cephalosporin (e.g., cefotaxime or ceftriaxone)",
@@ -547,10 +547,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "heme-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Which laboratory finding is most typical of iron deficiency anemia?",
     "options": [
       "Low serum ferritin, low iron, high TIBC, and microcytic hypochromic RBCs",
@@ -563,10 +563,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "heme-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with macrocytic anemia, elevated LDH and indirect bilirubin, glossitis, and symmetric paresthesias or loss of vibration and proprioception. Which deficiency is most likely?",
     "options": [
       "Vitamin B12 (cobalamin) deficiency",
@@ -579,10 +579,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "heme-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient develops acute hemolytic anemia with bite cells and Heinz bodies on peripheral smear shortly after starting a fava bean meal or a sulfa medication. What is the underlying condition?",
     "options": [
       "Glucose-6-phosphate dehydrogenase (G6PD) deficiency",
@@ -595,10 +595,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "heme-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fever, microangiopathic hemolytic anemia (schistocytes on smear), thrombocytopenia, neurological deficits, and renal dysfunction. What is the diagnosis?",
     "options": [
       "Thrombotic thrombocytopenic purpura (TTP)",
@@ -611,10 +611,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "heme-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Which coagulation factor deficiency causes Hemophilia A?",
     "options": [
       "Factor VIII deficiency",
@@ -627,10 +627,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "heme-006",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "Which laboratory finding is characteristic of disseminated intravascular coagulation (DIC)?",
     "options": [
       "Elevated D-dimer, prolonged PT and aPTT, thrombocytopenia, and low fibrinogen",
@@ -643,10 +643,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "heme-007",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Which clinical feature is most typical of immune thrombocytopenia (ITP) in an otherwise well adult?",
     "options": [
       "Isolated thrombocytopenia with mucocutaneous bleeding (petechiae or bruising) and normal PT/aPTT",
@@ -659,10 +659,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "heme-008",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with sickle cell disease presents with acute severe chest pain, fever, tachypnea, hypoxia, and a new pulmonary infiltrate on chest radiograph. What is the diagnosis?",
     "options": [
       "Acute chest syndrome",
@@ -675,10 +675,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "heme-009",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "Which laboratory pattern typically distinguishes anemia of chronic disease (anemia of inflammation) from iron deficiency anemia?",
     "options": [
       "Low serum iron, low or normal TIBC, and normal or elevated serum ferritin",
@@ -691,10 +691,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "heme-010",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Which vitamin deficiency can cause megaloblastic anemia without neurological abnormalities?",
     "options": [
       "Folate (vitamin B9) deficiency",
@@ -707,10 +707,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "id-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fever, new-onset heart murmur, Osler nodes, Janeway lesions, and Roth spots. Which diagnostic workup is essential before initiating empiric intravenous antibiotics?",
     "options": [
       "Obtaining multiple sets of blood cultures from separate venipuncture sites",
@@ -723,10 +723,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "id-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "A patient returns from sub-Saharan Africa with cyclic high fevers, chills, sweats, headache, and hemolytic anemia. Which diagnostic test is the gold standard for confirming malaria?",
     "options": [
       "Thick and thin peripheral blood smears",
@@ -739,10 +739,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "id-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with chronic productive cough, night sweats, weight loss, hemoptysis, and cavitary upper-lobe infiltrates on chest radiograph. What is the standard initial four-drug regimen for active drug-susceptible tuberculosis?",
     "options": [
       "Rifampin, isoniazid, pyrazinamide, and ethambutol (RIPE)",
@@ -755,10 +755,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "id-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "A patient develops profuse watery diarrhea and abdominal cramping several days after completing a course of broad-spectrum antibiotics. Which diagnostic test confirms Clostridioides difficile infection?",
     "options": [
       "Stool testing for C. difficile toxin or toxin genes (NAAT/EIA)",
@@ -771,10 +771,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "id-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with a history of tick bite in an endemic area presents with an expanding annular erythematous rash with central clearing (erythema migrans). What is the first-line oral treatment for early localized Lyme disease in non-pregnant adults?",
     "options": [
       "Doxycycline",
@@ -787,10 +787,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "id-006",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with high fever, severe headache, retro-orbital pain, myalgias, arthralgias, leukopenia, thrombocytopenia, and a petechial or macular rash after traveling to a tropical region. Which viral illness is most likely?",
     "options": [
       "Dengue fever",
@@ -803,10 +803,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "id-007",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Which organism is the most common cause of acute bacterial meningitis in healthy young adults?",
     "options": [
       "Streptococcus pneumoniae or Neisseria meningitidis",
@@ -819,10 +819,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "id-008",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with HIV/AIDS and a CD4 count below 100 cells/uL presents with headache, fever, confusion, and multiple ring-enhancing brain lesions on MRI. Which opportunistic infection is most likely?",
     "options": [
       "Toxoplasma gondii encephalitis",
@@ -835,10 +835,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "id-009",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Which of the following is a classic clinical sign of tetanus (Clostridium tetani)?",
     "options": [
       "Trismus (lockjaw), muscle spasms, and risus sardonicus",
@@ -851,10 +851,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "id-010",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fever, chills, right upper quadrant pain, and tender hepatomegaly after travel or exposure in an endemic region, with imaging showing a liver abscess. Which protozoan is a classic cause of amebic liver abscess?",
     "options": [
       "Entamoeba histolytica",
@@ -867,10 +867,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "renal-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "In human blood, carbon dioxide (CO2) is transported primarily in which form?",
     "options": [
       "Bicarbonate ions (HCO3-)",
@@ -883,10 +883,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "renal-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "What is the leading cause of mortality in patients with end-stage renal disease on hemodialysis?",
     "options": [
       "Cardiovascular disease",
@@ -899,10 +899,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "renal-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "Arterial blood gas analysis shows pH 7.25, HCO3- 14 mEq/L, and PaCO2 29 mmHg. What is the primary disorder?",
     "options": [
       "Primary metabolic acidosis with respiratory compensation",
@@ -915,10 +915,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "renal-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with chronic sinusitis, hemoptysis, and microscopic hematuria with RBC casts. What is the most likely diagnosis?",
     "options": [
       "Granulomatosis with polyangiitis (Wegener granulomatosis)",
@@ -931,10 +931,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "renal-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "All of the following can cause hypokalemia EXCEPT:",
     "options": [
       "Spironolactone",
@@ -947,10 +947,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "renal-006",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "Post-streptococcal glomerulonephritis (PSGN) is associated with all of the following EXCEPT:",
     "options": [
       "Increased serum complement C3",
@@ -963,10 +963,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "renal-007",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with hypernatremia, polyuria, and persistently dilute urine (low specific gravity/osmolality). What is the most likely diagnosis?",
     "options": [
       "Nephrogenic diabetes insipidus",
@@ -979,10 +979,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "renal-008",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "Hypocomplementemia (low C3/C4) is seen in all of the following conditions EXCEPT:",
     "options": [
       "Alport syndrome",
@@ -995,10 +995,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "renal-009",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Which of the following is a classic adverse effect of gentamicin therapy?",
     "options": [
       "Nephrotoxicity and ototoxicity",
@@ -1011,10 +1011,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "renal-010",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A man with benign prostatic hyperplasia (BPH) experiences worsening urinary symptoms after taking a medication. Which drug mechanism is most likely responsible?",
     "options": [
       "Anticholinergic activity reducing detrusor contraction",
@@ -1027,10 +1027,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "neuro-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with sudden-onset severe headache described as the worst headache of life along with nuchal rigidity and photophobia. Which diagnosis must be urgently ruled out first?",
     "options": [
       "Subarachnoid hemorrhage",
@@ -1043,10 +1043,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "neuro-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with ascending symmetric weakness, areflexia, and paresthesias following a recent respiratory or gastrointestinal infection. What is the most likely diagnosis?",
     "options": [
       "Guillain-Barre syndrome",
@@ -1059,10 +1059,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "neuro-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Fatigable muscle weakness that worsens with repetitive use or later in the day and improves with rest or acetylcholinesterase inhibitors is classic for which condition?",
     "options": [
       "Myasthenia gravis",
@@ -1075,10 +1075,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "neuro-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient develops resting pill-rolling tremor, bradykinesia, cogwheel rigidity, and postural instability. Which neurotransmitter deficiency underlies these motor features?",
     "options": [
       "Dopamine depletion in the substantia nigra pars compacta",
@@ -1091,10 +1091,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "neuro-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "A patient with suspected bacterial meningitis undergoes lumbar puncture. Which CSF profile is most typical of acute bacterial meningitis?",
     "options": [
       "Low glucose, markedly elevated protein, and neutrophil-predominant pleocytosis",
@@ -1107,10 +1107,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "neuro-006",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with sudden contralateral weakness of the face and upper extremity greater than the lower extremity, along with expressive aphasia in a dominant hemisphere lesion. Which cerebral artery is most likely occluded?",
     "options": [
       "Middle cerebral artery (MCA)",
@@ -1123,10 +1123,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "neuro-007",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "Occlusion of the anterior cerebral artery (ACA) classically produces which neurological deficit?",
     "options": [
       "Contralateral lower-extremity predominant weakness and sensory loss",
@@ -1139,10 +1139,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "neuro-008",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "A young adult presents with episodes of monocular visual loss (amaurosis fugax), diplopia, internuclear ophthalmoplegia, and paresthesias separated in time and space. What is the most likely diagnosis?",
     "options": [
       "Multiple sclerosis (MS)",
@@ -1155,10 +1155,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "neuro-009",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "Which clinical feature helps distinguish peripheral facial nerve palsy (Bell palsy) from a central upper motor neuron facial lesion?",
     "options": [
       "Involvement of the ipsilateral forehead leading to inability to wrinkle the brow or close the eye tightly",
@@ -1171,10 +1171,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "neuro-010",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "What is the first-line acute abortive treatment for an acute migraine attack without contraindications?",
     "options": [
       "NSAIDs or triptans",
@@ -1187,10 +1187,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "peds-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "easy",
+    "difficulty": "Basic",
     "question": "A 4-week-old full-term infant presents with progressive non-bilious projectile vomiting immediately after feeds, visible gastric peristalsis, and a palpable olive-shaped mass in the right upper quadrant. Which electrolyte abnormality is classically associated with this condition?",
     "options": [
       "Hypochloremic, hypokalemic metabolic alkalosis",
@@ -1203,10 +1203,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "peds-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "An 8-month-old infant presents with sudden intermittent episodes of severe colicky abdominal pain during which the child draws the knees up to the chest, followed by vomiting and currant-jelly stools. What is the first-line diagnostic and therapeutic procedure in a hemodynamically stable child without peritonitis?",
     "options": [
       "Ultrasound confirmation followed by air or hydrostatic contrast enema reduction",
@@ -1219,10 +1219,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "peds-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "easy",
+    "difficulty": "Basic",
     "question": "A 5-year-old child presents with fever for 6 days, bilateral non-exudative conjunctival injection, strawberry tongue, cracked red lips, polymorphous rash, edema of the hands and feet, and unilateral cervical lymphadenopathy. What is the primary treatment to prevent coronary artery aneurysms?",
     "options": [
       "Intravenous immunoglobulin (IVIG) plus high-dose aspirin",
@@ -1235,10 +1235,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "peds-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "easy",
+    "difficulty": "Basic",
     "question": "A 2-year-old child presents with a harsh barking cough, inspiratory stridor, and hoarseness following a viral prodrome, with subglottic narrowing (steeple sign) on neck radiograph. Which pathogen is the most common cause?",
     "options": [
       "Parainfluenza virus",
@@ -1251,10 +1251,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "peds-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 6-year-old boy presents with palpable purpura predominantly over the buttocks and lower extremities, arthralgias, colicky abdominal pain, and microscopic hematuria following an upper respiratory infection. Which immunoglobulin mediates the small-vessel vasculitis in this condition?",
     "options": [
       "IgA immune complexes",
@@ -1267,10 +1267,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "peds-006",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 2-week-old neonate presents with fever, poor feeding, lethargy, irritability, and bulging fontanelle. Which empiric intravenous antimicrobial regimen is appropriate for suspected neonatal bacterial meningitis?",
     "options": [
       "Ampicillin plus cefotaxime (or gentamicin)",
@@ -1283,10 +1283,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "peds-007",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "easy",
+    "difficulty": "Basic",
     "question": "A child presents with abrupt-onset high fever, sore throat, dysphagia, drooling, anxiety, and sitting upright leaning forward (tripod position) without a preceding cough. Which life-threatening diagnosis must be suspected immediately?",
     "options": [
       "Acute epiglottitis",
@@ -1299,10 +1299,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "peds-008",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 3-year-old child presents with a history of chronic cough, recurrent wheezing, failure to thrive, bulky foul-smelling greasy stools (steatorrhea), and recurrent pulmonary infections. Which diagnostic test is classically used to confirm the underlying diagnosis?",
     "options": [
       "Quantitative pilocarpine iontophoresis sweat chloride test (and/or CFTR genetic testing)",
@@ -1315,10 +1315,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "peds-009",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "easy",
+    "difficulty": "Basic",
     "question": "Which clinical finding is most characteristic of intussusception in an infant?",
     "options": [
       "Intermittent severe colicky abdominal pain with drawing up legs, vomiting, and currant-jelly stools",
@@ -1331,10 +1331,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "peds-010",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 10-month-old infant presents with pale conjunctivae, irritability, poor feeding, and microcytic hypochromic anemia after being fed exclusively cow milk without iron supplementation. What is the most likely diagnosis?",
     "options": [
       "Iron deficiency anemia",
@@ -1347,10 +1347,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "psych-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "easy",
+    "difficulty": "Basic",
     "question": "A patient presents with persistently depressed mood, anhedonia, fatigue, insomnia, poor concentration, and feelings of worthlessness lasting more than two weeks without prior manic or hypomanic episodes. Which medication class is first-line for initial pharmacotherapy?",
     "options": [
       "Selective serotonin reuptake inhibitors (SSRIs)",
@@ -1363,10 +1363,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "psych-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient taking lithium for bipolar disorder develops coarse tremor, ataxia, dysarthria, confusion, and vomiting after starting a thiazide diuretic and becoming dehydrated. What is the most likely cause?",
     "options": [
       "Lithium toxicity due to increased proximal renal reabsorption",
@@ -1379,10 +1379,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "psych-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient treated with a high-potency antipsychotic develops generalized lead-pipe muscle rigidity, high fever, autonomic instability (tachycardia and labile blood pressure), altered mental status, and markedly elevated creatine kinase (CK). What is the diagnosis?",
     "options": [
       "Neuroleptic malignant syndrome (NMS)",
@@ -1395,10 +1395,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "psych-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fear of leaving home or open/crowded spaces due to anxiety that escape might be difficult or help unavailable if panic-like symptoms occur. What is this condition called?",
     "options": [
       "Agoraphobia",
@@ -1411,10 +1411,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "psych-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "easy",
+    "difficulty": "Basic",
     "question": "A patient presents with a history of distinct episodes of elevated or irritable mood, decreased need for sleep, increased goal-directed activity, racing thoughts, and grandiosity lasting at least one week. What is the diagnosis?",
     "options": [
       "Bipolar I disorder (manic episode)",
@@ -1427,10 +1427,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "psych-006",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with recurrent, distressing, intrusive thoughts (obsessions) and repetitive behaviors or mental acts performed to reduce anxiety (compulsions), recognizing them as excessive. Which class of medications is first-line pharmacotherapy alongside cognitive-behavioral therapy with exposure and response prevention?",
     "options": [
       "Selective serotonin reuptake inhibitors (SSRIs) at higher/titrated doses",
@@ -1443,10 +1443,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "psych-007",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient taking an SSRI or MAOI develops agitation, confusion, neuromuscular hyperactivity (hyperreflexia, clonus, myoclonus), diaphoresis, tachycardia, and fever. What is this condition?",
     "options": [
       "Serotonin syndrome",
@@ -1459,10 +1459,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "psych-008",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "easy",
+    "difficulty": "Basic",
     "question": "A patient with chronic alcohol use disorder develops acute confusion, ataxia, and ophthalmoplegia (such as lateral rectus palsy or nystagmus). Which vitamin deficiency is responsible and must be repleted urgently before glucose administration?",
     "options": [
       "Thiamine (vitamin B1) deficiency",
@@ -1475,10 +1475,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "psych-009",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient experiences involuntary, repetitive, choreiform or stereotypic movements of the tongue, lips, and face (such as lip-smacking or chewing motions) after long-term exposure to antipsychotic medications. What is the diagnosis?",
     "options": [
       "Tardive dyskinesia",
@@ -1491,10 +1491,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "psych-010",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "easy",
+    "difficulty": "Basic",
     "question": "Which condition is characterized by fluctuating inattention, disorientation, and altered consciousness that develops acutely over hours to days and tends to worsen in the evening?",
     "options": [
       "Delirium",
@@ -1507,10 +1507,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "pulm-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Which of the following measures helps reduce the risk of aspiration pneumonia in an at-risk patient?",
     "options": [
       "Placing the patient in a lateral position rather than flat supine",
@@ -1523,10 +1523,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "pulm-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "Which of the following statements is true regarding pneumothorax?",
     "options": [
       "It can occur spontaneously without preceding trauma",
@@ -1539,10 +1539,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "pulm-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Which clinical finding indicates a severe asthma exacerbation?",
     "options": [
       "Inability to complete a full sentence in one breath",
@@ -1555,10 +1555,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "pulm-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "Which of the following pulmonary function changes occurs during normal pregnancy?",
     "options": [
       "Vital capacity remains largely unchanged",
@@ -1571,10 +1571,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "pulm-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A smoker with a central lung mass presents with euvolemic hyponatremia (serum Na 129 mEq/L). What is the most likely underlying cause?",
     "options": [
       "Small cell lung carcinoma causing SIADH",
@@ -1587,10 +1587,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "pulm-006",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "Eggshell calcification of hilar lymph nodes on chest imaging is classically associated with which condition?",
     "options": [
       "Pneumoconiosis (especially silicosis)",
@@ -1603,10 +1603,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "pulm-007",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Which of the following organisms is a classic cause of atypical community-acquired pneumonia?",
     "options": [
       "Mycoplasma pneumoniae",
@@ -1619,10 +1619,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "pulm-008",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "In a patient with suspected pulmonary embolism and severe renal impairment, what is the preferred diagnostic imaging test?",
     "options": [
       "Ventilation-perfusion (V/Q) scan",
@@ -1635,10 +1635,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "pulm-009",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient taking amiodarone develops progressive exertional dyspnea and cough. Which drug-induced complication should be suspected?",
     "options": [
       "Amiodarone-induced pulmonary toxicity",
@@ -1651,10 +1651,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "pulm-010",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Thoracentesis yields milky-white pleural fluid with markedly elevated triglycerides due to thoracic duct disruption. What is the diagnosis?",
     "options": [
       "Chylothorax",
@@ -1667,10 +1667,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "rad-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with sudden tearing chest pain radiating to the back, unequal upper extremity pulses, and a widened mediastinum on chest radiograph. Which imaging modality is preferred in a hemodynamically stable patient to confirm the diagnosis?",
     "options": [
       "CT angiography (CTA) of the chest/aorta",
@@ -1683,10 +1683,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "rheum-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A young adult presents with bilateral hilar lymphadenopathy, erythema nodosum, dry cough, and non-caseating granulomas on biopsy. What is the most likely diagnosis?",
     "options": [
       "Sarcoidosis",
@@ -1699,10 +1699,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "rheum-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "Synovial fluid analysis in an elderly patient with acute joint pain and swelling shows weakly positively birefringent rhomboid crystals. What is the diagnosis?",
     "options": [
       "Pseudogout (CPPD)",
@@ -1715,10 +1715,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "rheum-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "Which historical feature is most characteristic of inflammatory back pain in suspected ankylosing spondylitis?",
     "options": [
       "Chronic back pain and morning stiffness improving with exercise and worsening with rest",
@@ -1731,10 +1731,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "rheum-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Which autoantibody is highly specific for systemic lupus erythematosus (SLE)?",
     "options": [
       "Anti-double-stranded DNA (anti-dsDNA)",
@@ -1747,10 +1747,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "rheum-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "Following shoulder trauma, a patient has weakness and restriction of external rotation of the arm. Which rotator cuff muscle is primarily involved?",
     "options": [
       "Infraspinatus",
@@ -1763,10 +1763,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "rheum-006",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with acute monoarticular joint pain and elevated ESR has synovial fluid showing needle-shaped negatively birefringent crystals. What is the most likely diagnosis?",
     "options": [
       "Gout",
@@ -1779,10 +1779,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "rheum-007",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "A sunburst or sun-ray periosteal reaction on bone radiograph is classically associated with which bone tumor?",
     "options": [
       "Osteosarcoma",
@@ -1795,10 +1795,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "rheum-008",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "In a patient with mild systemic lupus erythematosus presenting with arthralgia without major organ-threatening involvement, which medication is an appropriate initial symptomatic option?",
     "options": [
       "NSAIDs",
@@ -1811,10 +1811,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "rheum-009",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "During an acute gout flare, which of the following is an appropriate treatment option?",
     "options": [
       "Colchicine (or NSAIDs / corticosteroids)",
@@ -1827,10 +1827,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with premature extrasystoles and palpitations without hemodynamic instability. Which medication class is considered first-line therapy for symptom control?",
     "options": [
       "Beta-blockers or non-dihydropyridine calcium channel blockers",
@@ -1843,10 +1843,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A hemodynamically unstable patient presents with an irregular wide-QRS tachycardia and signs of shock or hypotension. What is the immediate next step in management?",
     "options": [
       "Synchronized cardioversion",
@@ -1859,10 +1859,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A woman diagnosed with pulmonary embolism is scheduled to start unfractionated heparin therapy and is found to have a prolonged baseline PTT. Which test should be used to monitor heparin anticoagulation?",
     "options": [
       "Activated partial thromboplastin time (aPTT)",
@@ -1875,10 +1875,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with an irregularly irregular rhythm, a mechanical prosthetic heart sound, and a ring-like shadow on chest radiograph. Which underlying valvular condition is most classically associated with this presentation?",
     "options": [
       "Mitral stenosis",
@@ -1891,10 +1891,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with type 2 diabetes mellitus, chronic heart failure with reduced ejection fraction, and hypertension has an HbA1c of 8.0% and normal blood pressure. Which medication is most appropriate to add primarily for heart failure and glycemic benefit?",
     "options": [
       "An SGLT2 inhibitor (such as dapagliflozin or empagliflozin)",
@@ -1907,10 +1907,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-006",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient has an aortic valve replacement and is receiving chronic warfarin therapy. Which target international normalized ratio (INR) range is generally recommended for a standard mechanical aortic valve without additional thromboembolic risk factors?",
     "options": [
       "2.0 to 3.0",
@@ -1923,10 +1923,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-007",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with acute chest pain, ST-segment elevation on ECG, and elevated cardiac troponin. Which immediate reperfusion strategy is preferred when available within timely limits?",
     "options": [
       "Primary percutaneous coronary intervention (PCI)",
@@ -1939,10 +1939,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-008",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "A patient with heart failure with reduced ejection fraction is being started on guideline-directed medical therapy. Which combination of medication classes forms foundational therapy?",
     "options": [
       "Beta-blocker, ARNI/ACEi/ARB, MRA, and SGLT2 inhibitor",
@@ -1955,10 +1955,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-009",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with sudden-onset regular narrow-complex tachycardia without visible P waves. Which vagal maneuver or initial pharmacologic agent is first-line if vagal maneuvers fail?",
     "options": [
       "Intravenous adenosine",
@@ -1971,10 +1971,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-010",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient presents with pleuritic chest pain that improves when sitting forward, diffuse concave ST-segment elevation, and PR-segment depression across multiple leads. What is the most likely diagnosis?",
     "options": [
       "Acute pericarditis",
@@ -1987,10 +1987,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with chronic obstructive pulmonary disease (COPD) presents with worsening dyspnea, increased sputum volume, and purulence. Which initial management step is appropriate alongside bronchodilator optimization?",
     "options": [
       "Short course of systemic corticosteroids and targeted antibiotic therapy when indicated",
@@ -2003,10 +2003,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with suspected pulmonary embolism is hemodynamically stable with a low-to-intermediate clinical pretest probability. Which diagnostic test is most appropriate initially if D-dimer is positive?",
     "options": [
       "CT pulmonary angiography (CTPA)",
@@ -2019,10 +2019,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient presents with acute shortness of breath, unilateral absent breath sounds, hyperresonance on percussion, and tracheal deviation away from the affected side. What is the immediate life-saving intervention?",
     "options": [
       "Immediate needle decompression followed by tube thoracostomy",
@@ -2035,10 +2035,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with persistent asthma symptoms despite low-dose inhaled corticosteroid (ICS) therapy requires step-up controller treatment. Which adjustment is preferred in contemporary asthma guidelines?",
     "options": [
       "Adding a long-acting beta-agonist (LABA) in combination with ICS (or ICS-formoterol maintenance and reliever)",
@@ -2051,10 +2051,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient has a pleural effusion and undergoes diagnostic thoracentesis. According to Light criteria, which finding supports an exudative pleural effusion?",
     "options": [
       "Pleural fluid protein to serum protein ratio greater than 0.5 or pleural LDH to serum LDH ratio greater than 0.6",
@@ -2067,10 +2067,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with chronic liver disease and cirrhosis presents with tense ascites and develops new-onset fever, abdominal pain, and tenderness. Paracentesis shows ascitic fluid neutrophil count above 250 cells/mm3 without an obvious intra-abdominal surgical source. What is the most likely diagnosis?",
     "options": [
       "Spontaneous bacterial peritonitis (SBP)",
@@ -2083,10 +2083,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with known cirrhosis presents with hematemesis and melena and is hemodynamically stabilized after initial resuscitation. Which combination of interventions is indicated as early acute management for suspected esophageal variceal bleeding?",
     "options": [
       "Vasoactive drug (octreotide/terlipressin), intravenous antibiotic prophylaxis, and urgent endoscopic band ligation",
@@ -2099,10 +2099,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "A patient presents with epigastric burning pain relieved by food or antacids and has confirmed Helicobacter pylori infection on urea breath test. Which treatment principle is essential for eradication?",
     "options": [
       "Multi-drug eradication regimen containing a potent acid suppressant (such as a PPI) and appropriate antibiotics for the recommended duration",
@@ -2115,10 +2115,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with chronic watery diarrhea, iron-deficiency anemia, and weight loss. Serologic testing shows elevated tissue transglutaminase IgA antibodies. Which confirmatory test is next indicated?",
     "options": [
       "Upper endoscopy (EGD) with duodenal mucosal biopsies",
@@ -2131,10 +2131,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient presents with acute severe epigastric pain radiating to the back, persistent nausea and vomiting, serum lipase more than three times the upper limit of normal, and gallstones on ultrasound. Which initial supportive intervention is cornerstone in the first 24 hours?",
     "options": [
       "Goal-directed intravenous fluid resuscitation, analgesia, and early enteral nutrition as tolerated",
@@ -2147,10 +2147,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with acute kidney injury has a fractional excretion of sodium (FENa) less than 1% and a blood urea nitrogen to serum creatinine ratio greater than 20:1 in the absence of diuretic use. Which category of acute kidney injury is most consistent with these findings?",
     "options": [
       "Prerenal acute kidney injury",
@@ -2163,10 +2163,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient with chronic kidney disease and hyperkalemia (serum potassium 6.6 mEq/L) exhibits peaked T waves and widening of the QRS complex on ECG. Which intervention should be administered first to stabilize the myocardial membrane?",
     "options": [
       "Intravenous calcium gluconate (or calcium chloride)",
@@ -2179,10 +2179,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with generalized pitting edema, heavy proteinuria (> 3.5 g/24 hours), hypoalbuminemia, and hyperlipidemia. Which cluster of clinical findings is present?",
     "options": [
       "Nephrotic syndrome",
@@ -2195,10 +2195,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents a few weeks after a streptococcal pharyngitis or skin infection with periorbital edema, hypertension, hematuria with red blood cell casts, and low serum C3 levels. What is the most likely diagnosis?",
     "options": [
       "Post-streptococcal glomerulonephritis",
@@ -2211,10 +2211,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with diabetic kidney disease and albuminuria is being treated for blood pressure control. Which medication class is preferred first-line due to antiproteinuric and renoprotective effects alongside glycemic/cardiorenal care?",
     "options": [
       "Angiotensin-converting enzyme (ACE) inhibitor or angiotensin II receptor blocker (ARB)",
@@ -2227,10 +2227,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with acute painful monoarthritis of the first metatarsophalangeal joint overnight with erythema and swelling. Synovial fluid aspirate shows needle-shaped negatively birefringent crystals under polarized light. Which initial anti-inflammatory therapy is appropriate for an acute flare?",
     "options": [
       "Colchicine, an NSAID, or a systemic/intra-articular corticosteroid",
@@ -2243,10 +2243,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with symmetric polyarthritis involving the metacarpophalangeal and proximal interphalangeal joints with morning stiffness lasting over one hour, positive rheumatoid factor, and anti-CCP antibodies. Which medication class is the cornerstone disease-modifying therapy started early?",
     "options": [
       "Conventional synthetic DMARDs, most commonly methotrexate",
@@ -2259,10 +2259,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A young woman presents with a malar rash sparing the nasolabial folds, photosensitivity, non-erosive arthritis, oral ulcers, and positive antinuclear antibodies (ANA). Which additional autoantibody profile is most specific for systemic lupus erythematosus?",
     "options": [
       "Anti-double-stranded DNA (anti-dsDNA) antibodies or anti-Smith (anti-Sm) antibodies",
@@ -2275,10 +2275,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "An older adult presents with new-onset temporal headache, jaw claudication, scalp tenderness, and visual symptoms accompanied by markedly elevated ESR and CRP. What is the most critical immediate step before awaiting temporal artery biopsy?",
     "options": [
       "Immediate initiation of high-dose systemic corticosteroids",
@@ -2291,10 +2291,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with chronic inflammatory low back pain that improves with exercise and worsens with rest, sacroiliitis on imaging, and HLA-B27 positivity. Which diagnosis is most likely?",
     "options": [
       "Axial spondyloarthritis (ankylosing spondylitis)",
@@ -2307,10 +2307,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-006",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with Raynaud phenomenon, skin thickening extending proximal to the metacarpophalangeal joints, esophageal dysmotility, and positive anti-Scl-70 (anti-topoisomerase I) antibodies. Which condition is present?",
     "options": [
       "Diffuse cutaneous systemic sclerosis",
@@ -2323,10 +2323,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-007",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "A patient presents with dry eyes (keratoconjunctivitis sicca) and dry mouth (xerostomia) along with positive anti-Ro (SSA) and anti-La (SSB) antibodies. What is the primary diagnosis?",
     "options": [
       "Sjögren syndrome",
@@ -2339,10 +2339,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-008",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with proximal muscle weakness (difficulty rising from a chair or combing hair) with markedly elevated serum creatine kinase (CK) and inflammatory myopathy features. Which diagnostic test helps confirm muscle involvement alongside laboratory and imaging evaluation?",
     "options": [
       "Electromyography (EMG) and/or muscle biopsy",
@@ -2355,10 +2355,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with heat intolerance, palpitations, weight loss despite increased appetite, fine tremor, and a diffuse goiter. Laboratory testing reveals suppressed TSH and elevated free T4 and free T3. Which initial test helps confirm Graves disease when etiology is uncertain?",
     "options": [
       "Thyrotropin receptor antibodies (TSI or TRAb) or radioactive iodine uptake scan",
@@ -2371,10 +2371,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient with poorly controlled type 1 diabetes presents with nausea, vomiting, abdominal pain, tachypnea with Kussmaul respirations, fruity breath odor, blood glucose of 420 mg/dL, metabolic acidosis, and positive serum/urine ketones. What is the cornerstone of initial inpatient treatment?",
     "options": [
       "Vigorous intravenous isotonic fluid resuscitation followed by continuous IV regular insulin and potassium repletion as indicated",
@@ -2387,10 +2387,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fatigue, weight gain, cold intolerance, constipation, dry skin, and periorbital puffiness. Laboratory testing demonstrates an elevated serum TSH and low free T4. Which treatment is indicated?",
     "options": [
       "Oral levothyroxine replacement therapy",
@@ -2403,10 +2403,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with central obesity, moon facies, dorsocervical fat pad, purple abdominal striae, proximal muscle weakness, and hypertension. Which initial screening test is commonly used to evaluate suspected Cushing syndrome?",
     "options": [
       "24-hour urinary free cortisol, late-night salivary cortisol, or 1-mg overnight dexamethasone suppression test",
@@ -2419,10 +2419,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with progressive fatigue, orthostatic hypotension, weight loss, hyperpigmentation of skin creases and buccal mucosa, hyponatremia, and hyperkalemia. Which diagnostic pattern is characteristic of primary adrenal insufficiency (Addison disease)?",
     "options": [
       "Low serum cortisol with markedly elevated plasma ACTH and poor cortisol response to cosyntropin stimulation",
@@ -2435,10 +2435,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-006",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "A patient with newly diagnosed type 2 diabetes mellitus without contraindications is starting pharmacologic therapy alongside lifestyle modification. Which medication class is traditionally a foundational first-line oral agent for most patients?",
     "options": [
       "Metformin",
@@ -2451,10 +2451,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-007",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "An asymptomatic patient is found to have persistent hypercalcemia on routine blood work. Serum parathyroid hormone (PTH) is elevated or inappropriately normal for the elevated calcium level. What is the most likely diagnosis?",
     "options": [
       "Primary hyperparathyroidism",
@@ -2467,10 +2467,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-008",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with polyuria and polydipsia, serum sodium of 148 mEq/L, elevated serum osmolality, and inappropriately dilute urine. Which condition should be considered in the differential diagnosis?",
     "options": [
       "Arginine vasopressin deficiency (central diabetes insipidus) or arginine vasopressin resistance (nephrogenic diabetes insipidus)",
@@ -2483,10 +2483,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient presents with acute fever, severe headache, nuchal rigidity, and altered mental status. Lumbar puncture shows cloudy cerebrospinal fluid with marked neutrophilic pleocytosis, low glucose, and elevated protein. What is the most appropriate immediate empirical management?",
     "options": [
       "Immediate empirical intravenous antimicrobials (such as ceftriaxone plus vancomycin, and ampicillin if age > 50 or immunocompromised) with dexamethasone before or alongside the first dose",
@@ -2499,10 +2499,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A hospitalized patient develops watery diarrhea, lower abdominal cramping, and leukocytosis several days after receiving broad-spectrum clindamycin therapy. Stool testing is positive for Clostridioides difficile toxin. Which first-line antibiotic is recommended for an initial non-severe episode?",
     "options": [
       "Oral fidaxomicin or oral vancomycin",
@@ -2515,10 +2515,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fever, productive cough with purulent sputum, dyspnea, and right lower lobe consolidation on chest radiograph without features requiring ICU admission. Which outpatient empirical antibiotic approach is appropriate for a previously healthy adult without recent antibiotic exposure?",
     "options": [
       "Amoxicillin, doxycycline, or a macrolide (such as azithromycin) per local guidelines",
@@ -2531,10 +2531,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient with a prosthetic heart valve presents with subacute fever, night sweats, weight loss, and a new regurgitant heart murmur. Blood cultures grow viridans group streptococci. Which diagnostic modality is essential to evaluate for valvular vegetations and perivalvular complications?",
     "options": [
       "Echocardiography (transthoracic initially, followed by transesophageal echocardiography when indicated)",
@@ -2547,10 +2547,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with dysuria, urinary frequency, and urgency without fever, flank pain, or costovertebral angle tenderness. Urinalysis is positive for leukocyte esterase and nitrites. What is the most likely diagnosis?",
     "options": [
       "Acute uncomplicated cystitis",
@@ -2563,10 +2563,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-006",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with high fever, chills, right flank pain, nausea, and costovertebral angle tenderness with pyuria and bacteriuria. Which diagnosis is most likely?",
     "options": [
       "Acute pyelonephritis",
@@ -2579,10 +2579,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-007",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with newly diagnosed active pulmonary tuberculosis is starting standard first-line therapy. Which four-drug intensive-phase regimen is classically used?",
     "options": [
       "Isoniazid, rifampin, pyrazinamide, and ethambutol (RIPE)",
@@ -2595,10 +2595,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-008",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "A patient taking isoniazid for latent or active tuberculosis develops paresthesias and numbness in the feet and hands. Which supplement is routinely co-administered or added to prevent or treat this adverse effect?",
     "options": [
       "Pyridoxine (vitamin B6)",
@@ -2611,10 +2611,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-009",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with an acute erythematous, warm, tender, and poorly demarcated plaque on the lower leg without purulent drainage or systemic sepsis. Which pathogen is the most common cause of non-purulent cellulitis?",
     "options": [
       "Beta-hemolytic streptococci (especially Streptococcus pyogenes) and occasionally Staphylococcus aureus",
@@ -2627,10 +2627,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-010",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient presents with severe pain out of proportion to physical exam findings over an extremity, rapidly spreading erythema with bullae, skin anesthesia, and systemic toxicity with hypotension. What is the most critical immediate management step?",
     "options": [
       "Urgent surgical exploration and debridement alongside broad-spectrum IV antibiotics (including antitoxin/clindamycin coverage when group A strep is suspected)",
@@ -2643,10 +2643,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-011",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A healthcare worker sustains a percutaneous needlestick injury from a source patient who is positive for hepatitis B surface antigen (HBsAg). The exposed worker has an unknown/unverified hepatitis B vaccination and antibody status. What post-exposure prophylaxis is indicated?",
     "options": [
       "Hepatitis B immune globulin (HBIG) and initiation of the hepatitis B vaccine series (with testing)",
@@ -2659,10 +2659,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-012",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A young adult presents with fever, exudative pharyngitis, posterior cervical lymphadenopathy, splenomegaly, and atypical lymphocytosis on peripheral smear after receiving amoxicillin and developing a diffuse maculopapular rash. What is the most likely diagnosis?",
     "options": [
       "Infectious mononucleosis (Epstein-Barr virus)",
@@ -2675,10 +2675,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-013",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with a painless chancre on the genitalia that resolves spontaneously, followed weeks later by a generalized maculopapular rash involving the palms and soles and condylomata lata. Which stage of syphilis is present?",
     "options": [
       "Secondary syphilis",
@@ -2691,10 +2691,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-014",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fever, headache, myalgias, and a petechial rash starting on the wrists and ankles and spreading centrally after hiking in a wooded area. Which empirical antibiotic should be started promptly without waiting for serology?",
     "options": [
       "Doxycycline",
@@ -2707,10 +2707,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-015",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient with advanced HIV infection (CD4 count < 100 cells/mm3) and positive Toxoplasma gondii IgG presents with subacute headache, confusion, fever, and focal neurologic deficits. Brain MRI shows multiple ring-enhancing lesions with surrounding edema in the basal ganglia. What is the preferred empirical treatment?",
     "options": [
       "Trimethoprim-sulfamethoxazole (TMP-SMX) or pyrimethamine plus sulfadiazine (with folinic acid)",
@@ -2723,10 +2723,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-016",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with a CD4 count below 200 cells/mm3 presents with subacute nonproductive cough, progressive dyspnea, exertional hypoxemia, and bilateral perihilar interstitial infiltrates on chest imaging. Which pathogen is most likely?",
     "options": [
       "Pneumocystis jirovecii",
@@ -2739,10 +2739,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-017",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "A patient presents with influenza-like illness symptoms (fever, cough, myalgias, sore throat) within 48 hours of symptom onset and belongs to a high-risk group for complications. Which antiviral class is commonly used for treatment?",
     "options": [
       "Neuraminidase inhibitors (such as oseltamivir) or cap-dependent endonuclease inhibitors (baloxavir)",
@@ -2755,10 +2755,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-018",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fever, right upper quadrant pain, jaundice, and hepatomegaly after traveling to an endemic area, with amebic liver abscess suspected alongside stool/serologic evaluation. Which antimicrobial agent treats invasive amebiasis?",
     "options": [
       "Metronidazole or tinidazole followed by a luminal agent (such as paromomycin)",
@@ -2771,10 +2771,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-019",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient in the ICU develops fever, hypotension, tachycardia, tachypnea, and elevated serum lactate requiring vasopressors to maintain mean arterial pressure >= 65 mmHg despite adequate fluid resuscitation. Which bundle components are critical in the first hour?",
     "options": [
       "Obtaining blood cultures before antimicrobials when feasible, administering broad-spectrum IV antimicrobials, initiating IV crystalloids, and starting norepinephrine for persistent hypotension",
@@ -2787,10 +2787,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-020",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with a painful grouped vesicular rash on an erythematous base distributed along a unilateral thoracic dermatome. What is the most likely diagnosis?",
     "options": [
       "Herpes zoster (shingles)",
@@ -2803,10 +2803,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fatigue, pallor, and pica. Laboratory tests show hemoglobin of 9.2 g/dL, mean corpuscular volume (MCV) of 68 fL, low serum ferritin, and elevated total iron-binding capacity (TIBC). Which initial management step is appropriate alongside evaluating the underlying source of blood loss?",
     "options": [
       "Oral iron supplementation (such as ferrous sulfate) and investigation for gastrointestinal or menstrual blood loss",
@@ -2819,10 +2819,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with macrocytic anemia (MCV 108 fL), glossitis, paresthesias in the lower extremities, and loss of vibration and proprioception sense. Which deficiency is most characteristic of the neurologic findings?",
     "options": [
       "Vitamin B12 (cobalamin) deficiency",
@@ -2835,10 +2835,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with chronic inflammatory arthritis has mild normocytic anemia with hemoglobin of 10.1 g/dL, MCV of 82 fL, low serum iron, low TIBC, and normal or elevated serum ferritin. What is the most likely diagnosis?",
     "options": [
       "Anemia of chronic disease / anemia of inflammation",
@@ -2851,10 +2851,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A male patient with known glucose-6-phosphate dehydrogenase (G6PD) deficiency develops dark urine, jaundice, and an acute drop in hemoglobin 2 days after starting trimethoprim-sulfamethoxazole during a bacterial infection. Which peripheral blood smear finding is characteristic?",
     "options": [
       "Bite cells and Heinz bodies",
@@ -2867,10 +2867,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with jaundice, scleral icterus, splenomegaly, elevated indirect bilirubin, elevated LDH, low haptoglobin, and elevated reticulocyte count. A direct antiglobulin (Coombs) test is positive. Which diagnosis is most likely?",
     "options": [
       "Autoimmune hemolytic anemia (AIHA)",
@@ -2883,10 +2883,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-006",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient presents with fever, acute neurologic confusion, severe thrombocytopenia, microangiopathic hemolytic anemia with schistocytes on blood smear, and preserved or mildly elevated serum creatinine. Which enzyme deficiency or mechanism is classically implicated in immune thrombotic thrombocytopenic purpura (iTTP)?",
     "options": [
       "Severe deficiency of ADAMTS13 activity (typically < 10%) leading to ultra-large von Willebrand factor multimers",
@@ -2899,10 +2899,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-007",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with isolated severe thrombocytopenia (platelet count 14,000/microL), petechiae, and mucocutaneous bleeding without hepatosplenomegaly or lymphadenopathy. Hemoglobin and white blood cell counts are normal. What is the most likely diagnosis?",
     "options": [
       "Immune thrombocytopenia (ITP)",
@@ -2915,10 +2915,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-008",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with a history of deep vein thrombosis presents with recurrent unprovoked venous thromboembolism and prolonged activated partial thromboplastin time (aPTT) that fails to correct on a 1:1 mixing study with normal plasma. Which condition should be suspected?",
     "options": [
       "Antiphospholipid syndrome (lupus anticoagulant)",
@@ -2931,10 +2931,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-009",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A male patient with severe hemophilia A presents with acute painful swelling and restricted motion of the right knee joint after minor trauma. Which immediate treatment is indicated?",
     "options": [
       "Prompt replacement of coagulation factor VIII concentrate",
@@ -2947,10 +2947,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-010",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with easy bruising, mucosal bleeding, and oozing from venipuncture sites in the setting of sepsis. Coagulation studies show elevated PT and aPTT, low fibrinogen, elevated D-dimer, thrombocytopenia, and schistocytes. What is the diagnosis?",
     "options": [
       "Disseminated intravascular coagulation (DIC)",
@@ -2963,10 +2963,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-011",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with headache, facial flushing, pruritus after a warm shower, splenomegaly, and a hemoglobin level of 18.8 g/dL with hematocrit of 56%. Molecular testing is positive for a JAK2 V617F mutation. Which diagnosis is most likely?",
     "options": [
       "Polycythemia vera",
@@ -2979,10 +2979,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-012",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient is found to have a sustained platelet count of 850,000/microL, normal hemoglobin, normal white count, and a JAK2 V617F mutation after reactive causes and other myeloproliferative neoplasms are evaluated. Which condition is present?",
     "options": [
       "Essential thrombocythemia",
@@ -2995,10 +2995,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-013",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fatigue, night sweats, weight loss, and massive splenomegaly. Blood count shows marked leukocytosis across myeloid maturation stages, basophilia, and Philadelphia chromosome t(9;22)(q34;q11.2) forming BCR-ABL1. Which targeted therapy class is standard first-line treatment?",
     "options": [
       "Tyrosine kinase inhibitors (TKIs, such as imatinib, dasatinib, or nilotinib)",
@@ -3011,10 +3011,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-014",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient presents with fatigue, bone pain, hypercalcemia, renal insufficiency, and normocytic anemia. Serum protein electrophoresis shows a monoclonal spike (M-protein), and bone marrow shows > 10% clonal plasma cells. Which diagnosis is most likely?",
     "options": [
       "Multiple myeloma",
@@ -3027,10 +3027,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-015",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "An older adult presents with painless, rubbery cervical lymphadenopathy, fever, drenching night sweats, and unintentional weight loss of more than 10% over 6 months. Excisional lymph node biopsy shows Reed-Sternberg cells. What is the diagnosis?",
     "options": [
       "Hodgkin lymphoma",
@@ -3043,10 +3043,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-016",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "An asymptomatic older adult has an incidental finding of persistent absolute lymphocytosis with mature-appearing lymphocytes and smudge cells on peripheral blood smear. Which condition is most likely?",
     "options": [
       "Chronic lymphocytic leukemia (CLL)",
@@ -3059,10 +3059,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-017",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fatigue, recurrent bacterial infections, and bleeding gums. Complete blood count shows pancytopenia, and bone marrow biopsy reveals a markedly hypocellular marrow (< 25% cellularity) replaced by fat without abnormal infiltrates. What is the most likely diagnosis?",
     "options": [
       "Aplastic anemia",
@@ -3075,10 +3075,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-018",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with sickle cell disease presents with acute severe pain in the back and long bones without signs of infection or another cause. Which initial management is essential?",
     "options": [
       "Prompt analgesia (including opioids as needed), hydration, and evaluation for precipitating factors or complications like acute chest syndrome",
@@ -3091,10 +3091,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-019",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A hospitalized patient receiving unfractionated heparin develops a new platelet count drop of more than 50% from baseline between day 5 and day 10 of therapy, along with a new lower-extremity deep vein thrombosis. Which immediate action should be taken?",
     "options": [
       "Stop all heparin products (including heparin flushes) and initiate an alternative non-heparin anticoagulant (such as argatroban or fondaparinux) while evaluating for HIT",
@@ -3107,10 +3107,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-020",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient has a known family history of hereditary spherocytosis and presents with mild jaundice, splenomegaly, and gallstones. Which peripheral blood smear finding is characteristic?",
     "options": [
       "Small, round hyperchromic red blood cells lacking central pallor (spherocytes)",
@@ -3123,10 +3123,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient presents with sudden-onset left-sided hemiparesis and aphasia within 2 hours of symptom onset. Non-contrast head CT shows no acute intracranial hemorrhage or large established infarct. Which immediate reperfusion treatment should be considered if the patient is eligible and has no contraindications?",
     "options": [
       "Intravenous thrombolysis (such as alteplase or tenecteplase) and/or mechanical thrombectomy when indicated",
@@ -3139,10 +3139,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with recurrent, unprovoked generalized tonic-clonic seizures and is starting chronic antiseizure therapy. Which general principle applies when selecting maintenance antiseizure medication?",
     "options": [
       "Choose an agent tailored to seizure type, patient profile, comorbidities, and drug interactions, typically starting as monotherapy",
@@ -3155,10 +3155,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with unilateral throbbing headache accompanied by photophobia, phonophobia, nausea, and a preceding visual scintillating scotoma lasting 25 minutes. Which class is commonly used for acute abortive treatment in patients without cardiovascular contraindications?",
     "options": [
       "Triptans (or NSAIDs/antiemetics for mild-to-moderate attacks)",
@@ -3171,10 +3171,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "An older adult presents with resting pill-rolling tremor, bradykinesia, cogwheel rigidity, and postural instability. Which pathophysiologic process underlies these motor features?",
     "options": [
       "Degeneration of dopaminergic neurons in the substantia nigra pars compacta",
@@ -3187,10 +3187,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fluctuating ptosis and diplopia that worsen later in the day or with sustained upgaze, along with proximal limb fatigue that improves with rest. Antibodies against acetylcholine receptors are positive. What is the diagnosis?",
     "options": [
       "Myasthenia gravis",
@@ -3203,10 +3203,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-006",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient presents 2 weeks after a gastrointestinal illness with ascending symmetric lower-extremity weakness, paresthesias, and areflexia. Cerebrospinal fluid analysis reveals elevated protein with a normal white blood cell count (albuminocytologic dissociation). Which treatments are mainstays of therapy?",
     "options": [
       "Intravenous immunoglobulin (IVIG) or plasmapheresis (plasma exchange)",
@@ -3219,10 +3219,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-007",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A young adult woman presents with subacute monocular visual loss with pain on eye movement (optic neuritis), followed months later by numbness in one leg and episodes separated in time and space. Brain MRI shows periventricular and juxtacortical demyelinating lesions. What is the most likely diagnosis?",
     "options": [
       "Multiple sclerosis",
@@ -3235,10 +3235,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-008",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "An elderly patient presents with the triad of progressive gait disturbance (magnetic/broad-based gait), urinary incontinence, and cognitive decline. Brain imaging shows ventriculomegaly out of proportion to cortical sulcal atrophy. What is the diagnosis?",
     "options": [
       "Normal pressure hydrocephalus (NPH)",
@@ -3251,10 +3251,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-009",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient presents with sudden-onset worst headache of life (thunderclap headache), neck stiffness, vomiting, and photophobia without focal paralysis. Non-contrast head CT is obtained urgently. Which condition must be rapidly excluded?",
     "options": [
       "Subarachnoid hemorrhage (typically from ruptured intracranial aneurysm)",
@@ -3267,10 +3267,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-010",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient experiences brief, stabbing, electric-shock-like pain lasting seconds in the distribution of the maxillary or mandibular branches of the trigeminal nerve, triggered by light touch or chewing. What is the diagnosis?",
     "options": [
       "Trigeminal neuralgia",
@@ -3283,10 +3283,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-011",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient wakes up with acute unilateral facial weakness involving both the forehead and lower face, inability to close the eye completely, and mild postauricular discomfort, with otherwise normal neurologic exam. What is the most appropriate initial therapy?",
     "options": [
       "Early short course of oral corticosteroids (such as prednisolone) started within 72 hours",
@@ -3299,10 +3299,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-012",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with sudden-onset vertigo lasting hours to days, nausea, vomiting, spontaneous horizontal-rotary nystagmus, and a positive head-impulse test, without hearing loss or focal brainstem signs. Which diagnosis is most likely?",
     "options": [
       "Vestibular neuritis",
@@ -3315,10 +3315,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-013",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with brief episodes of vertigo lasting under one minute triggered by rolling over in bed or tilting the head back, accompanied by positional nystagmus on Dix-Hallpike testing. Which first-line treatment is indicated?",
     "options": [
       "Canalith repositioning maneuver (such as the Epley maneuver)",
@@ -3331,10 +3331,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-014",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with longstanding poorly controlled diabetes mellitus presents with symmetric burning pain, tingling, and reduced pinprick and vibration sensation in a stocking-glove distribution. What is the most likely diagnosis?",
     "options": [
       "Distal symmetric sensorimotor polyneuropathy (diabetic neuropathy)",
@@ -3347,10 +3347,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-015",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with numbness and tingling in the thumb, index, middle, and radial half of the ring finger that often wakes them at night and improves with shaking the hand. Which nerve is compressed?",
     "options": [
       "Median nerve at the carpal tunnel",
@@ -3363,10 +3363,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-016",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient with generalized tonic-clonic seizure activity lasting more than 5 minutes without regaining full consciousness between seizures requires urgent emergency treatment. Which medication class is first-line for initial stabilization?",
     "options": [
       "Intravenous benzodiazepines (such as lorazepam or diazepam)",
@@ -3379,10 +3379,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-017",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with progressive painless muscle weakness showing combined upper motor neuron signs (hyperreflexia, Babinski sign, spasticity) and lower motor neuron signs (muscle atrophy, fasciculations) without sensory loss or ophthalmoplegia. Which condition is suggested?",
     "options": [
       "Amyotrophic lateral sclerosis (ALS)",
@@ -3395,10 +3395,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-018",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "A patient presents with bilateral action/postural tremor of the hands that improves slightly with small amounts of alcohol and worsens with anxiety or caffeine, with no bradykinesia or rigidity. What is the most likely diagnosis?",
     "options": [
       "Essential tremor",
@@ -3411,10 +3411,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-019",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with sudden loss of vision in the right eye lasting 5 minutes that resolved completely, along with carotid artery stenosis on Doppler ultrasound. What is the most likely mechanism?",
     "options": [
       "Transient ischemic attack (amaurosis fugax) from thromboembolism (often carotid or cardiac source)",
@@ -3427,10 +3427,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-020",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with severe unilateral periorbital pain lasting 30–180 minutes occurring daily in clusters for weeks, accompanied by ipsilateral lacrimation, conjunctival injection, and nasal congestion. What is the diagnosis?",
     "options": [
       "Cluster headache",
@@ -3443,10 +3443,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "An adult patient reports persistent depressed mood, anhedonia, insomnia, fatigue, poor concentration, and feelings of worthlessness lasting more than three weeks without a history of mania or hypomania. Which medication class is typically selected first-line for moderate-to-severe major depressive disorder?",
     "options": [
       "Selective serotonin reuptake inhibitors (SSRIs)",
@@ -3459,10 +3459,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with a one-week history of decreased need for sleep (feeling rested after 2 hours), pressured speech, flight of ideas, grandiosity, and impulsive spending that caused marked functional impairment. Which mood episode is present?",
     "options": [
       "Manic episode",
@@ -3475,10 +3475,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient taking long-term lithium therapy for bipolar disorder presents with coarse tremor, ataxia, dysarthria, confusion, and nausea after starting a thiazide diuretic and becoming dehydrated. What is the most likely cause?",
     "options": [
       "Lithium toxicity precipitated by reduced renal clearance",
@@ -3491,10 +3491,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "hard",
+    "difficulty": "Advanced",
     "question": "A patient treated with an antipsychotic develops generalized muscular rigidity ('lead-pipe' rigidity), high fever, autonomic instability (tachycardia, labile blood pressure, diaphoresis), altered mental status, and markedly elevated serum creatine kinase. Which diagnosis is most likely?",
     "options": [
       "Neuroleptic malignant syndrome (NMS)",
@@ -3507,10 +3507,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient started on a first-generation antipsychotic develops involuntary, repetitive, choreiform movements of the tongue, lips, and jaw after months of therapy. Which condition is present?",
     "options": [
       "Tardive dyskinesia",
@@ -3523,10 +3523,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-006",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with recurrent, sudden episodes of intense fear peaking within minutes, accompanied by palpitations, sweating, trembling, chest discomfort, and fear of losing control or dying, followed by persistent worry about future attacks. What is the diagnosis?",
     "options": [
       "Panic disorder",
@@ -3539,10 +3539,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-007",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient experiences intrusive, distressing thoughts about contamination that are not relieved by reasoning, leading to repetitive handwashing for hours each day to reduce anxiety. Which condition is present?",
     "options": [
       "Obsessive-compulsive disorder (OCD)",
@@ -3555,10 +3555,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-008",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient who survived a severe traumatic event months ago reports intrusive nightmares and flashbacks, avoidance of reminders, negative alterations in mood/cognition, and hypervigilance lasting over a month. Which diagnosis is most likely?",
     "options": [
       "Post-traumatic stress disorder (PTSD)",
@@ -3571,10 +3571,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-009",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with a 9-month history of auditory hallucinations, persecutory delusions, disorganized speech, avolition, and social withdrawal, with no mood episode explaining the symptoms and exclusion of substance or medical causes. Which diagnosis is most consistent?",
     "options": [
       "Schizophrenia",
@@ -3587,10 +3587,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-010",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "hard",
+    "difficulty": "Advanced",
     "question": "A patient with heavy chronic alcohol use stops drinking abruptly and 48 hours later develops confusion, disorientation, visual hallucinations, agitation, tremor, tachycardia, and hypertension. Which medication class is first-line to prevent or treat severe alcohol withdrawal and delirium tremens?",
     "options": [
       "Benzodiazepines (such as lorazepam or diazepam), along with thiamine supplementation",
@@ -3603,10 +3603,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-011",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "hard",
+    "difficulty": "Advanced",
     "question": "A patient with chronic alcohol misuse presents with confusion, ophthalmoplegia or nystagmus, and gait ataxia. Which immediate vitamin administration is essential before glucose infusion?",
     "options": [
       "Intravenous or parenteral thiamine (vitamin B1)",
@@ -3619,10 +3619,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-012",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with acute respiratory depression, pinpoint (miotic) pupils, and unresponsiveness with suspected opioid overdose. Which immediate antagonist should be administered?",
     "options": [
       "Naloxone",
@@ -3635,10 +3635,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-013",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A hospitalized older adult develops an acute fluctuating disturbance in attention and awareness over hours to days, disorganized thinking, and altered sleep-wake cycle following a urinary tract infection. What is the most likely diagnosis?",
     "options": [
       "Delirium",
@@ -3651,10 +3651,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-014",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with excessive, difficult-to-control worry about multiple everyday domains (work, health, finances) on most days for at least six months, accompanied by restlessness, muscle tension, fatigue, and irritability. What is the diagnosis?",
     "options": [
       "Generalized anxiety disorder (GAD)",
@@ -3667,10 +3667,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-015",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "hard",
+    "difficulty": "Advanced",
     "question": "A patient taking an SSRI starts linezolid or a monoamine oxidase inhibitor and develops agitation, hyperreflexia, inducible clonus, diaphoresis, shivering, and fever. What is the most likely diagnosis?",
     "options": [
       "Serotonin syndrome",
@@ -3683,10 +3683,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-016",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient abruptly develops sudden blindness or paralysis of a limb shortly after a severe emotional stressor, while neurologic examination demonstrates inconsistencies inconsistent with known neuroanatomic pathways and no malingering motive is evident. Which condition is suspected?",
     "options": [
       "Functional neurological symptom disorder (conversion disorder)",
@@ -3699,10 +3699,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-017",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with a longstanding pattern of unstable interpersonal relationships, identity disturbance, impulsivity, fear of abandonment, and affective instability beginning by early adulthood. Which personality disorder is most consistent with this presentation?",
     "options": [
       "Borderline personality disorder",
@@ -3715,10 +3715,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-018",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "easy",
+    "difficulty": "Basic",
     "question": "A patient presents with persistent low mood less severe than a major depressive episode occurring on most days for at least two years without symptom-free periods exceeding two months and without history of mania or hypomania. What is the diagnosis?",
     "options": [
       "Persistent depressive disorder (dysthymia)",
@@ -3731,10 +3731,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-019",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient with schizophrenia experiences persistent auditory hallucinations and poor functional outcomes despite trials of two adequate antipsychotics (including at least one atypical agent). Which medication is uniquely indicated for treatment-resistant schizophrenia?",
     "options": [
       "Clozapine (with mandatory absolute neutrophil count monitoring)",
@@ -3747,10 +3747,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-020",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with marked fear or anxiety about social situations in which they may be scrutinized by others and fear acting in a way that will be humiliating or embarrassing, leading to avoidance. What is the diagnosis?",
     "options": [
       "Social anxiety disorder (social phobia)",
@@ -3763,10 +3763,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with well-demarcated erythematous plaques covered with thick silvery-white scales over the extensor surfaces of the elbows and knees, along with nail pitting. Gentle removal of scales reveals pinpoint bleeding. What is the most likely diagnosis?",
     "options": [
       "Plaque psoriasis",
@@ -3779,10 +3779,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient with a personal and family history of asthma and allergic rhinitis presents with chronic pruritic erythematous patches and lichenification in the antecubital and popliteal fossae. Which topical therapy is first-line for acute flares?",
     "options": [
       "Topical corticosteroids alongside regular emollient barrier repair",
@@ -3795,10 +3795,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "hard",
+    "difficulty": "Advanced",
     "question": "A patient presents with flaccid bullae on normal or erythematous skin that rupture easily to leave painful erosions, mucosal erosions of the oral cavity, and a positive Nikolsky sign. Direct immunofluorescence shows intercellular IgG and C3 deposits in a net-like pattern around keratinocytes. What is the diagnosis?",
     "options": [
       "Pemphigus vulgaris",
@@ -3811,10 +3811,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "An older adult presents with intensely pruritic, tense bullae arising on erythematous or normal-appearing skin on the flexural trunk and extremities, typically sparing the oral mucosa, with a negative Nikolsky sign. Direct immunofluorescence shows linear IgG and C3 along the dermoepidermal junction. What is the diagnosis?",
     "options": [
       "Bullous pemphigoid",
@@ -3827,10 +3827,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with intensely pruritic grouped vesicles and excoriations on the extensor elbows, knees, and buttocks, and reports chronic gastrointestinal symptoms with positive tissue transglutaminase IgA. Direct immunofluorescence of perilesional skin shows granular IgA deposits in dermal papillae. What is the diagnosis?",
     "options": [
       "Dermatitis herpetiformis",
@@ -3843,10 +3843,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-006",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with an annular erythematous plaque with central clearing and a raised scaly active border on the trunk. A potassium hydroxide (KOH) preparation of skin scrapings reveals branching septate hyphae. Which treatment is appropriate?",
     "options": [
       "Topical antifungal azole or allylamine (such as clotrimazole or terbinafine)",
@@ -3859,10 +3859,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-007",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "easy",
+    "difficulty": "Basic",
     "question": "A patient presents with hypopigmented, hyperpigmented, or salmon-colored finely scaling macules and patches over the upper chest, back, and shoulders that become more noticeable after sun exposure. KOH microscopy shows short hyphae and yeast cells in a 'spaghetti and meatball' pattern. What is the diagnosis?",
     "options": [
       "Pityriasis versicolor (tinea versicolor)",
@@ -3875,10 +3875,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-008",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with well-demarcated depigmented (chalk-white) macules and patches with complete absence of melanocytes on wood lamp accentuation, located around the mouth, hands, and body folds. What is the most likely diagnosis?",
     "options": [
       "Vitiligo",
@@ -3891,10 +3891,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-009",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with a single oval salmon-colored scaly plaque ('herald patch') on the trunk, followed days to weeks later by smaller oval erythematous plaques with a collarette of scale distributed along Langer skin cleavage lines in a 'Christmas tree' pattern. What is the most likely diagnosis?",
     "options": [
       "Pityriasis rosea",
@@ -3907,10 +3907,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-010",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with pruritic, purple, polygonal, planar papules and plaques with fine white lacy lines (Wickham striae) on the flexor wrists and ankles, along with oral mucosal reticulated lesions. Which diagnosis is most likely?",
     "options": [
       "Lichen planus",
@@ -3923,10 +3923,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-011",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with central facial erythema, telangiectasias, inflammatory papules, and pustules across the cheeks, nose, chin, and forehead without comedones, worsened by heat, sun, spicy foods, or alcohol. What is the most likely diagnosis?",
     "options": [
       "Rosacea",
@@ -3939,10 +3939,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-012",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient treated with systemic oral isotretinoin for severe nodulocystic acne requires strict pregnancy prevention counseling and monitoring. Which key precautions apply to isotretinoin therapy?",
     "options": [
       "Strict teratogenicity prevention (two forms of contraception before, during, and after therapy per program rules) along with monitoring lipids and liver enzymes",
@@ -3955,10 +3955,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-013",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with intense generalized pruritus that worsens markedly at night, with tiny burrows in the finger webs and wrists, affecting household contacts. Which first-line scabicidal treatment is commonly used?",
     "options": [
       "Topical permethrin 5% cream (applied from neck/jawline down, including under nails and skin folds, and treating close contacts)",
@@ -3971,10 +3971,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-014",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with tender, erythematous, warm subcutaneous nodules located symmetrically on the anterior shins without ulceration, following a streptococcal infection or sarcoidosis. What is the diagnosis?",
     "options": [
       "Erythema nodosum",
@@ -3987,10 +3987,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-015",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A fair-skinned patient with chronic sun exposure presents with a slow-growing pearly papule on the nose with rolled translucent borders and superficial telangiectasias that occasionally bleeds and ulcerates. What is the most likely diagnosis?",
     "options": [
       "Basal cell carcinoma",
@@ -4003,10 +4003,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-016",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient with a history of chronic sun damage or a non-healing ulcer presents with a firm erythematous hyperkeratotic plaque or nodule with central crusting/ulceration on sun-exposed skin. Which malignancy should be suspected?",
     "options": [
       "Squamous cell carcinoma (SCC) of the skin",
@@ -4019,10 +4019,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-017",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "hard",
+    "difficulty": "Advanced",
     "question": "A pigmented skin lesion demonstrates asymmetry, irregular notched borders, multiple colors/variegation, diameter > 6 mm, and recent evolution in size or shape. Which next step is essential?",
     "options": [
       "Excisional biopsy (or full-thickness biopsy appropriate to lesion site) to evaluate for melanoma and determine Breslow thickness",
@@ -4035,10 +4035,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-018",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "easy",
+    "difficulty": "Basic",
     "question": "A patient presents with multiple dome-shaped, flesh-colored papules with a central umbilication on the trunk or extremities. Which viral condition is present?",
     "options": [
       "Molluscum contagiosum",
@@ -4051,10 +4051,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-019",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with greasy yellowish scaling plaques and erythema involving the nasolabial folds, eyebrows, glabella, and scalp (dandruff/seborrheic dermatitis). Which treatment approach is commonly used?",
     "options": [
       "Ketoconazole (or selenium sulfide / zinc pyrithione) shampoos/creams and short-term mild-to-moderate topical corticosteroids as needed",
@@ -4067,10 +4067,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-020",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient develops transient, intensely pruritic, erythematous edematous wheals (hives) with central pallor that resolve within 24 hours in individual spots and reappear elsewhere. What is the diagnosis?",
     "options": [
       "Urticaria",
@@ -4083,10 +4083,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 6-month-old infant presents with 2 days of rhinorrhea and low-grade fever followed by tachypnea, wheezing, and diffuse fine crackles/rales on auscultation, with hyperinflation on chest radiograph. Which supportive management is cornerstone in typical uncomplicated cases?",
     "options": [
       "Supportive care including hydration assessment, nasal suctioning, and supplemental oxygen if hypoxemic",
@@ -4099,10 +4099,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 2-year-old child presents with a 2-day history of barking ('seal-like') cough, hoarseness, and inspiratory stridor at rest after an upper respiratory prodrome. Which initial therapy is recommended?",
     "options": [
       "Single-dose systemic corticosteroid (such as oral dexamethasone), with nebulized epinephrine if moderate-to-severe stridor or respiratory distress is present",
@@ -4115,10 +4115,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "hard",
+    "difficulty": "Advanced",
     "question": "An unimmunized or under-immunized 3-year-old child presents abruptly over hours with high fever, drooling, dysphagia, muffled ('hot potato') voice, anxiety, and sitting upright leaning forward ('tripod' position) without a barking cough. What is the most critical immediate step?",
     "options": [
       "Secure the airway in a controlled setting (such as the operating room) with anesthesia/ENT support and start IV antibiotics after airway control, avoiding distressing throat exam or supine positioning",
@@ -4131,10 +4131,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 9-month-old infant with mild-to-moderate dehydration from acute viral gastroenteritis without shock or intractable vomiting requires rehydration. Which route is preferred first-line?",
     "options": [
       "Oral rehydration therapy (ORT) with low-osmolarity oral rehydration solution given in small frequent volumes",
@@ -4147,10 +4147,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "hard",
+    "difficulty": "Advanced",
     "question": "A 10-month-old previously healthy infant presents with sudden episodes of severe colicky abdominal pain drawing up the legs every 15–20 minutes, inconsolable crying, vomiting, and later 'currant jelly' stools with a sausage-shaped abdominal mass. What is the most likely diagnosis?",
     "options": [
       "Intussusception",
@@ -4163,10 +4163,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-006",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 4-week-old male infant presents with progressive, forceful non-bilious projectile vomiting immediately after feeds, visible left-to-right gastric peristalsis, and a palpable 'olive' mass in the right upper quadrant, with hypochloremic, hypokalemic metabolic alkalosis. What is the diagnosis?",
     "options": [
       "Hypertrophic pyloric stenosis",
@@ -4179,10 +4179,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-007",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 4-year-old child presents with fever, sore throat, headache, abdominal pain, and a fine sandpaper-like erythematous rash starting on the trunk/neck and spreading outward, with circumoral pallor, strawberry tongue, and Pastia lines in skin folds. What is the most likely diagnosis?",
     "options": [
       "Scarlet fever (group A streptococcal pharyngitis with erythrogenic toxin)",
@@ -4195,10 +4195,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-008",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 6-year-old child presents 2 weeks after an untreated streptococcal pharyngitis with migratory polyarthritis, fever, and a new holosystolic apical murmur radiating to the axilla. Which condition should be diagnosed and treated?",
     "options": [
       "Acute rheumatic fever",
@@ -4211,10 +4211,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-009",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 5-year-old child presents with palpable purpura on the buttocks and lower legs, colicky abdominal pain, arthralgias/arthritis, and hematuria following a recent upper respiratory infection, with normal platelet count. What is the diagnosis?",
     "options": [
       "IgA vasculitis (Henoch-Schönlein purpura)",
@@ -4227,10 +4227,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-010",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "hard",
+    "difficulty": "Advanced",
     "question": "A 3-year-old child presents several days after an episode of bloody diarrhea with pallor, lethargy, oliguria, microangiopathic hemolytic anemia with schistocytes, thrombocytopenia, and acute kidney injury. Which diagnosis is most likely?",
     "options": [
       "Hemolytic uremic syndrome (HUS)",
@@ -4243,10 +4243,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-011",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 2-year-old child presents with fever lasting 6 days, bilateral non-exudative conjunctival injection, cracked red lips and strawberry tongue, cervical lymphadenopathy, polymorphous rash, and erythema/edema of the hands and feet. Which diagnosis is most likely?",
     "options": [
       "Kawasaki disease",
@@ -4259,10 +4259,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-012",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 15-month-old child presents with a brief (< 5 minutes) generalized tonic-clonic seizure during a febrile illness, returning to baseline alertness promptly afterward, with a normal neurologic examination and no prior afebrile seizures. How is this classified?",
     "options": [
       "Simple febrile seizure",
@@ -4275,10 +4275,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-013",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 4-year-old child presents with generalized edema (periorbital and lower extremity), heavy proteinuria, hypoalbuminemia, and hyperlipidemia, with normal blood pressure and normal kidney function. Which histologic lesion is the most common cause in this age group?",
     "options": [
       "Minimal change disease",
@@ -4291,10 +4291,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-014",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "easy",
+    "difficulty": "Basic",
     "question": "A full-term exclusively breastfed infant is being evaluated for routine nutritional supplementation. Which vitamin supplement is routinely recommended starting shortly after birth?",
     "options": [
       "Vitamin D supplementation (typically 400 IU daily)",
@@ -4307,10 +4307,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-015",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 12-month-old child who drinks large quantities of cow's milk and eats few solid foods presents with pallor, microcytic anemia (Hb 8.4 g/dL, MCV 64 fL), low ferritin, and elevated TIBC. Which dietary change is key alongside iron therapy?",
     "options": [
       "Limiting cow's milk intake (generally <= 16–24 oz/day after age 1 year), encouraging iron-rich solid foods, and administering oral iron supplementation",
@@ -4323,10 +4323,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-016",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 7-year-old child presents with polyuria, polydipsia, nocturia, and weight loss over 3 weeks, with a random blood glucose of 340 mg/dL and positive urinary ketones without severe acidosis. What is the most likely diagnosis?",
     "options": [
       "New-onset type 1 diabetes mellitus",
@@ -4339,10 +4339,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-017",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 3-week-old neonate presents with prolonged jaundice, pale/acholic stools, dark urine, and hepatomegaly. Laboratory tests show conjugated (direct) hyperbilirubinemia. Which diagnosis must be urgently evaluated?",
     "options": [
       "Biliary atresia",
@@ -4355,10 +4355,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-018",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 2-month-old infant presents with a loud, harsh holosystolic murmur heard best at the lower left sternal border, tachypnea, sweating during feeds, and poor weight gain. Which congenital heart defect is most commonly associated with a loud holosystolic murmur at the lower left sternal border?",
     "options": [
       "Ventricular septal defect (VSD)",
@@ -4371,10 +4371,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-019",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 6-month-old infant is not yet sitting without support, does not roll over, and has poor head control. Which step is most appropriate on developmental surveillance?",
     "options": [
       "Perform a formal developmental screening/evaluation and refer to early intervention and pediatric neurology/developmental specialist as indicated",
@@ -4387,10 +4387,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-020",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "hard",
+    "difficulty": "Advanced",
     "question": "A 4-year-old child presents with 3 weeks of fatigue, pallor, bone pain, petechiae, lymphadenopathy, and hepatosplenomegaly. Complete blood count shows anemia, thrombocytopenia, and circulating lymphoblasts. Which diagnosis is most likely?",
     "options": [
       "Acute lymphoblastic leukemia (ALL)",
@@ -4403,10 +4403,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with suspected pneumoperitoneum from hollow viscus perforation is evaluated with imaging. Which radiographic view is most sensitive for detecting small amounts of free intraperitoneal gas beneath the diaphragm?",
     "options": [
       "Upright chest radiograph (or left lateral decubitus abdominal radiograph if the patient cannot stand)",
@@ -4419,10 +4419,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with sudden-onset severe right flank pain radiating to the groin and microscopic hematuria with suspected ureteral calculus. Which non-invasive cross-sectional test is widely used for rapid, sensitive evaluation of urinary tract stones without contrast?",
     "options": [
       "Non-contrast helical CT of the abdomen and pelvis (low-dose stone protocol), alongside renal/bladder ultrasound as an initial/radiation-sparing option",
@@ -4435,10 +4435,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with right upper quadrant pain, fever, and a positive Murphy sign with suspected acute cholecystitis. Which initial imaging modality is first-line?",
     "options": [
       "Right upper quadrant ultrasonography",
@@ -4451,10 +4451,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with blunt or penetrating head trauma has an acute hyperdense (bright white) crescent-shaped extra-axial collection crossing suture lines on non-contrast head CT, typically from bridging vein tear. What is this appearance characteristic of?",
     "options": [
       "Acute subdural hematoma",
@@ -4467,10 +4467,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient presents with acute severe chest/back tearing pain and widened mediastinum on chest radiograph. Which imaging study is preferred in a hemodynamically stable patient to confirm or exclude acute thoracic aortic dissection?",
     "options": [
       "ECG-gated CT angiography (CTA) of the chest/aorta (or transesophageal echocardiography / MRI when appropriate)",
@@ -4483,10 +4483,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-006",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fever, cough, and right lower lobe consolidation on chest radiograph, and follow-up imaging is considered. Which general principle applies to chest radiographs in uncomplicated community-acquired pneumonia?",
     "options": [
       "Routine repeat chest radiograph is generally not required in patients who are clinically improving, but may be considered in persistent/non-resolving symptoms or higher-risk patients",
@@ -4499,10 +4499,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-007",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with suspected deep vein thrombosis (DVT) of the lower extremity requires initial diagnostic imaging. Which test is first-line?",
     "options": [
       "Compression venous duplex ultrasonography of the lower extremity",
@@ -4515,10 +4515,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-008",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with a history of chronic kidney disease (estimated GFR < 30 mL/min) or acute kidney injury requires contrast-enhanced imaging. Which general precaution is important regarding iodinated contrast media?",
     "options": [
       "Assess clinical risk and kidney function, ensure contrast is clinically justified, and use isotonic IV hydration in high-risk patients when indicated",
@@ -4531,10 +4531,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-009",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with severe impaired kidney function (such as stage 4–5 CKD or dialysis) is being evaluated for contrast MRI. Which group of gadolinium-based contrast agents is preferred when gadolinium is necessary due to the lowest risk of nephrogenic systemic fibrosis (NSF)?",
     "options": [
       "Group II macrocyclic gadolinium-based contrast agents",
@@ -4547,10 +4547,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-010",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with suspected cauda equina syndrome presents with new saddle anesthesia, urinary retention/incontinence, bilateral sciatica, and lower-extremity weakness. Which imaging study is most appropriate urgently?",
     "options": [
       "Urgent MRI of the lumbar spine without (and with if indicated) contrast",
@@ -4563,10 +4563,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-011",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "A postmenopausal woman is being screened or evaluated for osteoporosis and fracture risk. Which test is the standard reference method for measuring bone mineral density (BMD)?",
     "options": [
       "Dual-energy X-ray absorptiometry (DXA / DEXA) scan of the hip and lumbar spine",
@@ -4579,10 +4579,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-012",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A pregnant patient in the first trimester presents with lower abdominal pain and vaginal bleeding, and intrauterine pregnancy has not yet been confirmed. Which initial imaging modality is preferred?",
     "options": [
       "Transvaginal (and/or transabdominal) pelvic ultrasonography",
@@ -4595,10 +4595,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-013",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient has a solitary pulmonary nodule detected incidentally on chest CT. Which imaging features generally raise greater concern for malignancy?",
     "options": [
       "Larger size, spiculated or irregular margins, interval growth on serial imaging, and solid or part-solid components in a patient with risk factors",
@@ -4611,10 +4611,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-014",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with acute left lower quadrant pain, fever, and leukocytosis has suspected acute diverticulitis. Which imaging modality is commonly used to confirm the diagnosis and assess for complications such as abscess or perforation?",
     "options": [
       "CT of the abdomen and pelvis with contrast (when safe/indicated)",
@@ -4627,10 +4627,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-015",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient has a thyroid nodule identified on palpation or incidental imaging. Which initial diagnostic test is indicated to characterize the nodule and guide biopsy decisions?",
     "options": [
       "High-resolution thyroid ultrasound (alongside serum TSH measurement)",
@@ -4643,10 +4643,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-016",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient with a metallic cardiac pacemaker/defibrillator or ferromagnetic aneurysm clip or retained orbital metal fragment is being considered for MRI. Which step is essential before entering the MRI suite?",
     "options": [
       "Perform thorough MRI safety screening and verify device/implant MRI-conditional status and required protocols",
@@ -4659,10 +4659,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-017",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with painless obstructive jaundice, dark urine, pale stools, and a distended non-tender gallbladder. Imaging shows intrahepatic and extrahepatic biliary ductal dilation. Which modality helps delineate the level and cause of biliary obstruction?",
     "options": [
       "Ultrasound initially, followed by MRCP or contrast-enhanced CT (and ERCP/EUS for diagnostic/therapeutic intervention when indicated)",
@@ -4675,10 +4675,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-018",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with acute shortness of breath and pleuritic chest pain with suspected pulmonary embolism, and has a normal chest radiograph with a contraindication to iodinated contrast. Which nuclear medicine test is a useful alternative to CTA?",
     "options": [
       "Ventilation-perfusion (V/Q) lung scan",
@@ -4691,10 +4691,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-019",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with cirrhosis and chronic hepatitis B/C is undergoing routine hepatocellular carcinoma (HCC) surveillance. Which imaging modality is standard for routine surveillance?",
     "options": [
       "Abdominal ultrasound every 6 months (often paired with or without serum AFP per guideline protocol)",
@@ -4707,10 +4707,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-020",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with sudden severe unilateral testicular pain of 3 hours' duration with a high-riding testis, absent cremasteric reflex, and twisted cord position. Which imaging test is used when torsion is suspected and does not delay surgery if clinical suspicion is high?",
     "options": [
       "Color Doppler ultrasonography of the scrotum (showing absent or markedly decreased intratesticular blood flow), without delaying urgent surgical exploration when torsion is strongly suspected",
@@ -4723,10 +4723,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-001",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient is scheduled for elective surgery and undergoes preoperative airway evaluation using the Mallampati classification while sitting upright with the head neutral and mouth maximally open. Which visual finding corresponds to Mallampati Class I?",
     "options": [
       "Full visualization of the soft palate, uvula, faucial pillars, and posterior pharyngeal wall",
@@ -4739,10 +4739,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-002",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "hard",
+    "difficulty": "Advanced",
     "question": "Shortly after induction of general anesthesia using volatile anesthetics and/or succinylcholine, a patient develops rapidly rising end-tidal carbon dioxide (ETCO2), masseter spasm or generalized muscle rigidity, tachycardia, tachypnea, hyperthermia, and mixed metabolic and respiratory acidosis. What is the most likely diagnosis?",
     "options": [
       "Malignant hyperthermia",
@@ -4755,10 +4755,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-003",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "hard",
+    "difficulty": "Advanced",
     "question": "A patient experiences malignant hyperthermia during anesthesia. Which immediate pharmacologic and supportive interventions are essential once triggering agents are discontinued?",
     "options": [
       "Administer intravenous dantrolene immediately, provide 100% oxygen with hyperventilation, actively cool the patient, treat hyperkalemia/arrhythmias/acidosis, and prepare for ICU care",
@@ -4771,10 +4771,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-004",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "Following endotracheal intubation, which confirmatory method is most reliable for verifying intratracheal tube placement alongside clinical inspection and auscultation?",
     "options": [
       "Sustained waveform capnography (continuous end-tidal CO2 detection across multiple breaths)",
@@ -4787,10 +4787,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-005",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient is scheduled for elective surgery and asks about preoperative fasting (NPO) guidelines for clear liquids in healthy adults without delayed gastric emptying. Which fasting interval for clear liquids is standard in contemporary anesthesia guidelines?",
     "options": [
       "At least 2 hours before anesthesia for clear liquids (such as water, clear apple juice, or black coffee without milk)",
@@ -4803,10 +4803,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-006",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient with a history of pseudocholinesterase (butyrylcholinesterase) deficiency or atypical enzyme variant receives succinylcholine during induction. Which clinical effect should be anticipated?",
     "options": [
       "Prolonged neuromuscular blockade and delayed recovery of spontaneous respiration",
@@ -4819,10 +4819,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-007",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "Which non-depolarizing neuromuscular blocking agent can have its blockade rapidly reversed by sugammadex (an aminosteroid-encapsulating agent)?",
     "options": [
       "Rocuronium (and vecuronium)",
@@ -4835,10 +4835,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-008",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient receives a neuromuscular blocking agent and develops persistent weakness in the post-anesthesia care unit. When reversing a non-depolarizing neuromuscular blocker with an acetylcholinesterase inhibitor such as neostigmine, which co-administered agent is given to prevent muscarinic side effects such as bradycardia and excess secretions?",
     "options": [
       "An antimuscarinic agent such as glycopyrrolate (or atropine)",
@@ -4851,10 +4851,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-009",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "hard",
+    "difficulty": "Advanced",
     "question": "During peripheral nerve block or local anesthetic infiltration, a patient abruptly develops perioral numbness, metallic taste, tinnitus, agitation, seizures, or ventricular arrhythmias/cardiac arrest. Which condition is present, and what specific rescue therapy is used alongside standard resuscitation?",
     "options": [
       "Local anesthetic systemic toxicity (LAST), treated with airway/seizure/cardiac arrest care and intravenous 20% lipid emulsion therapy",
@@ -4867,10 +4867,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-010",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient develops hypotension shortly after induction of spinal or epidural anesthesia due to sympathetic blockade causing vasodilation and decreased venous return. Which physiological mechanism explains this hypotension?",
     "options": [
       "Sympathetic preganglionic blockade leading to decreased systemic vascular resistance and venous pooling (reduced preload)",
@@ -4883,10 +4883,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-011",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient develops a positional headache after dural puncture (post-dural puncture headache) that worsens within minutes of sitting or standing and improves when lying supine, sometimes accompanied by neck stiffness, photophobia, or auditory symptoms. What is the characteristic feature of this headache?",
     "options": [
       "Marked orthostatic worsening when upright and relief when recumbent due to cerebrospinal fluid hypotension/traction on pain-sensitive intracranial structures",
@@ -4899,10 +4899,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-012",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "hard",
+    "difficulty": "Advanced",
     "question": "A patient with severe acute hypoxemic respiratory failure (such as ARDS) is mechanically ventilated. Which lung-protective ventilation strategy is recommended to reduce ventilator-induced lung injury?",
     "options": [
       "Low tidal volume ventilation (targeting approximately 6 mL/kg predicted body weight) with plateau pressure limitation (generally <= 30 cmH2O) and appropriate PEEP",
@@ -4915,10 +4915,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-013",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A mechanically ventilated patient suddenly develops acute hypoxemia, high peak airway pressures, hypotension, and absent breath sounds on the right side. What is the most appropriate immediate action?",
     "options": [
       "Evaluate immediately for tension pneumothorax (and tube obstruction/kinking/right mainstem intubation), perform urgent decompression if tension pneumothorax is present, and support oxygenation/hemodynamics",
@@ -4931,10 +4931,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-014",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient is in the post-anesthesia care unit after receiving intravenous fentanyl/morphine and exhibits somnolence, bradypnea (respiratory rate 6/min), and pinpoint pupils. Which intervention is indicated?",
     "options": [
       "Support airway and oxygenation/ventilation and administer titrated intravenous naloxone",
@@ -4947,10 +4947,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-015",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "easy",
+    "difficulty": "Basic",
     "question": "A patient is being evaluated preoperatively for anesthesia fitness. Which classification system is widely used to assess a patient's overall physical status and systemic disease burden prior to surgery?",
     "options": [
       "ASA (American Society of Anesthesiologists) Physical Status Classification System",
@@ -4963,10 +4963,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-016",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient with significant trauma or major surgical hemorrhage requires massive transfusion. Which complication is associated with rapid transfusion of large volumes of stored red blood cells and citrated blood products?",
     "options": [
       "Hypocalcemia (from citrate binding calcium), hypothermia, coagulopathy, and acid-base/potassium disturbances",
@@ -4979,10 +4979,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-017",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient in the operating room under general anesthesia develops sudden hypotension, bronchospasm/wheezing, flushing, and urticaria shortly after exposure to a medication or latex. Which emergency diagnosis and first-line treatment apply?",
     "options": [
       "Perioperative anaphylaxis, treated immediately with prompt intravenous or intramuscular epinephrine alongside airway/oxygen and IV fluid resuscitation",
@@ -4995,10 +4995,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-018",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient is at increased risk for postoperative nausea and vomiting (PONV) due to female sex, history of PONV or motion sickness, non-smoking status, and planned postoperative opioid use. Which preventive strategy is appropriate?",
     "options": [
       "Multimodal PONV prophylaxis (such as combining a 5-HT3 antagonist like ondansetron and dexamethasone, plus minimizing volatile/opioid triggers when feasible)",
@@ -5011,10 +5011,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-019",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient undergoes neuraxial (spinal or epidural) anesthesia or deep peripheral nerve block and is receiving prophylactic or therapeutic anticoagulation. Which general principle governs timing of neuraxial needle/catheter placement and removal?",
     "options": [
       "Follow evidence-based ASRA/society time intervals relative to anticoagulant dosing and coagulation status to minimize the risk of spinal/epidural hematoma",
@@ -5027,10 +5027,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-020",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with acute severe pain in the emergency department or postoperative setting. Which principle characterizes multimodal analgesia?",
     "options": [
       "Combining analgesics with different mechanisms of action (such as acetaminophen, NSAIDs/COX-2 inhibitors when appropriate, and regional techniques) to improve pain control and reduce opioid requirements and side effects",
@@ -5043,10 +5043,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-026",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with a continuous 'machinery-like' murmur heard best at the left infraclavicular area/upper left sternal border. Which congenital heart defect is classically associated with this murmur?",
     "options": [
       "Patent ductus arteriosus (PDA)",
@@ -5059,10 +5059,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-027",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with chronic heart failure with reduced ejection fraction develops worsening lower-extremity edema and weight gain of 3 kg over 4 days. Which medication is most helpful for rapid symptomatic volume relief?",
     "options": [
       "Loop diuretic (such as furosemide or torsemide)",
@@ -5075,10 +5075,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-028",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with a mid-systolic click followed by a late systolic murmur at the apex. Which valvular condition is classically associated with this auscultatory finding?",
     "options": [
       "Mitral valve prolapse",
@@ -5091,10 +5091,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-029",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient presents with sudden tearing chest pain radiating to the interscapular back, unequal upper-extremity blood pressures (> 20 mmHg difference), and a widened mediastinum on chest X-ray. What is the diagnosis?",
     "options": [
       "Acute aortic dissection",
@@ -5107,10 +5107,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-030",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with atrial fibrillation is undergoing rate control therapy. Which medication classes are commonly used to control ventricular rate in atrial fibrillation?",
     "options": [
       "Beta-blockers or non-dihydropyridine calcium channel blockers (diltiazem or verapamil), with digoxin in selected settings",
@@ -5123,10 +5123,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-031",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with a holosystolic blowing murmur at the apex radiating to the left axilla, with a displaced hyperdynamic apical impulse. Which valvular lesion is most likely?",
     "options": [
       "Mitral regurgitation",
@@ -5139,10 +5139,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-032",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with hypertension has hypokalemia, metabolic alkalosis, and elevated plasma aldosterone with suppressed plasma renin activity. Which diagnosis should be suspected?",
     "options": [
       "Primary aldosteronism (Conn syndrome)",
@@ -5155,10 +5155,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-033",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with paroxysmal spells of severe hypertension, pounding headache, diaphoresis, and palpitations. Which initial biochemical screening tests are used to evaluate suspected pheochromocytoma?",
     "options": [
       "Plasma free metanephrines or 24-hour urinary fractionated metanephrines and catecholamines",
@@ -5171,10 +5171,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-034",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "A patient presents with crampy calf pain when walking a predictable distance that resolves within a few minutes of rest, with an ankle-brachial index (ABI) of 0.65. What is the diagnosis?",
     "options": [
       "Peripheral artery disease (intermittent claudication)",
@@ -5187,10 +5187,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-035",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with non-ST-segment elevation acute coronary syndrome (NSTEMI) is admitted for medical and invasive management. Which combination of initial antithrombotic therapy is standard?",
     "options": [
       "Aspirin plus a P2Y12 inhibitor (such as ticagrelor, prasugrel, or clopidogrel) plus parenteral anticoagulation",
@@ -5203,10 +5203,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-036",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient presents with pulseless ventricular fibrillation or pulseless ventricular tachycardia in cardiac arrest. Which two interventions are most critical for survival?",
     "options": [
       "Immediate high-quality chest compressions and prompt defibrillation",
@@ -5219,10 +5219,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-037",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with symptomatic bradycardia (heart rate 36/min) with hypotension and lightheadedness. Which medication is first-line acute pharmacologic therapy while preparing transcutaneous pacing if needed?",
     "options": [
       "Intravenous atropine",
@@ -5235,10 +5235,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-038",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with heart failure with reduced ejection fraction (LVEF <= 35%) has persistent NYHA class II–III symptoms despite guideline-directed medical therapy. Which device therapy may be considered for primary prevention of sudden cardiac death?",
     "options": [
       "Implantable cardioverter-defibrillator (ICD)",
@@ -5251,10 +5251,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-039",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with chronic heart failure has a left bundle branch block (LBBB) with QRS duration >= 150 ms and LVEF <= 35% despite medical therapy. Which therapy may improve symptoms and ventricular synchrony?",
     "options": [
       "Cardiac resynchronization therapy (CRT)",
@@ -5267,10 +5267,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-040",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with a harsh crescendo-decrescendo systolic ejection murmur heard best at the right second intercostal space radiating to the carotid arteries, with a delayed and diminished carotid upstroke ('pulsus parvus et tardus'). What is the diagnosis?",
     "options": [
       "Aortic stenosis",
@@ -5283,10 +5283,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-041",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with acute dyspnea, orthopnea, paroxysmal nocturnal dyspnea, bibasilar crackles, an S3 gallop, and pulmonary venous congestion on chest radiograph. What is the diagnosis?",
     "options": [
       "Acute decompensated heart failure / left ventricular heart failure",
@@ -5299,10 +5299,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-042",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with atrial fibrillation is taking warfarin and presents with an INR of 6.8 without active bleeding. What general approach is guided by bleeding risk and clinical status?",
     "options": [
       "Hold warfarin temporarily, assess bleeding risk and etiology of elevated INR, and consider small oral vitamin K when indicated by guidelines/risk profile",
@@ -5315,10 +5315,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-043",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with a history of rheumatic fever has a prosthetic mitral valve and is undergoing a dental procedure involving gingival manipulation. Which factor determines whether antibiotic prophylaxis is indicated?",
     "options": [
       "Presence of high-risk cardiac conditions (such as prosthetic heart valves, prior infective endocarditis, or certain unrepaired/repaired congenital heart lesions) during high-risk procedures",
@@ -5331,10 +5331,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-044",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with hypertension and hyperlipidemia has a 10-year ASCVD risk >= 7.5%–10% or diabetes mellitus. Which lipid parameter is the primary target for statin intensity selection?",
     "options": [
       "Low-density lipoprotein cholesterol (LDL-C)",
@@ -5347,10 +5347,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-045",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with recurrent syncope triggered by standing or prolonged upright posture, preceded by warmth, diaphoresis, nausea, and lightheadedness, with normal cardiac examination. What is the most likely cause?",
     "options": [
       "Vasovagal (neurocardiogenic) syncope",
@@ -5363,10 +5363,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-046",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with an acute inferior myocardial infarction develops hypotension and clear lung fields with elevated jugular venous pressure after receiving nitroglycerin. Which right ventricular issue should be suspected?",
     "options": [
       "Right ventricular infarction (pre-load sensitive)",
@@ -5379,10 +5379,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-047",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "An ECG shows a PR interval greater than 200 ms (> 0.20 seconds) with every P wave followed by a normal QRS complex and a regular rhythm. How is this conduction abnormality classified?",
     "options": [
       "First-degree atrioventricular (AV) block",
@@ -5395,10 +5395,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-048",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient develops polymorphic ventricular tachycardia ('torsades de pointes') associated with a markedly prolonged corrected QT interval (QTc). Which initial treatment is recommended alongside correcting electrolytes (such as potassium and magnesium)?",
     "options": [
       "Intravenous magnesium sulfate",
@@ -5411,10 +5411,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-049",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with chronic refractory angina despite optimal medical therapy and revascularization options (or ineligible for revascularization) is evaluated for additional anti-anginal relief. Which agent inhibits the late sodium current to reduce angina frequency?",
     "options": [
       "Ranolazine",
@@ -5427,10 +5427,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-050",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with orthostatic dizziness and lightheadedness when standing up, with a drop in systolic blood pressure >= 20 mmHg or diastolic >= 10 mmHg within 3 minutes of standing. What is this finding called?",
     "options": [
       "Orthostatic hypotension",
@@ -5443,10 +5443,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-051",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with heart failure with reduced ejection fraction (HFrEF) already taking a beta-blocker and an ACE inhibitor or ARNI still has a resting heart rate of 78 bpm in sinus rhythm and persistent symptoms. Which agent slows the sinus node via If channel inhibition when indicated?",
     "options": [
       "Ivabradine (typically when resting HR >= 70 bpm in sinus rhythm on maximally tolerated beta-blocker)",
@@ -5459,10 +5459,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-052",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with chronic heart failure and persistent volume overload despite loop diuretic therapy shows inadequate diuresis due to distal tubular sodium reabsorption. Which diuretic class is sometimes added transiently ('sequential nephron blockade') with close electrolyte monitoring?",
     "options": [
       "Thiazide or thiazide-like diuretic (such as metolazone or hydrochlorothiazide)",
@@ -5475,10 +5475,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-053",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with hypertension has a loud abdominal bruit heard in the epigastrium/flank, flash pulmonary edema episodes, and a rise in serum creatinine > 30% shortly after starting an ACE inhibitor. Which diagnosis should be suspected?",
     "options": [
       "Renovascular hypertension (renal artery stenosis)",
@@ -5491,10 +5491,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-054",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fever, new regurgitant heart murmur, Roth spots, Osler nodes, Janeway lesions, and splinter hemorrhages. Which diagnostic workup is essential first-line?",
     "options": [
       "Multiple sets of blood cultures (before starting antibiotics when clinically stable to do so) and echocardiography",
@@ -5507,10 +5507,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-055",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient presents with chest pain and ECG shows ST-segment elevations in leads II, III, and aVF. Which coronary artery is most commonly occluded?",
     "options": [
       "Right coronary artery (RCA) (or left circumflex artery in patients with left dominance)",
@@ -5523,10 +5523,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-056",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient presents with acute anterior chest pain and ST-segment elevations in leads V1 through V4 (and V5–V6). Which coronary artery territory is primarily involved?",
     "options": [
       "Left anterior descending (LAD) coronary artery",
@@ -5539,10 +5539,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-057",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with atrial fibrillation has a history of major gastrointestinal bleeding and a HAS-BLED score of 4, while still having a CHA2DS2-VASc score of 4. What is the appropriate clinical approach?",
     "options": [
       "Address modifiable bleeding risks (such as controlling blood pressure, avoiding unnecessary NSAIDs/antiplatelets, and treating GI pathology) and make a shared individualized decision regarding anticoagulation",
@@ -5555,10 +5555,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-058",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "A patient with established coronary artery disease and prior myocardial infarction is being discharged on secondary prevention therapy. Which lifestyle and pharmacologic measure is essential long-term?",
     "options": [
       "Smoking cessation, cardiac rehabilitation/regular exercise, blood pressure and diabetes control, daily antiplatelet therapy, and statin therapy",
@@ -5571,10 +5571,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-059",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with palpitations and an ECG showing a short PR interval (< 120 ms), a slurred upstroke of the QRS complex ('delta wave'), and wide QRS complex. Which electrophysiologic condition is characterized by this pattern?",
     "options": [
       "Wolff-Parkinson-White (WPW) pattern (accessory pathway pre-excitation)",
@@ -5587,10 +5587,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-cardio-060",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Cardiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with chronic hypertension and dyslipidemia presents with painless, progressive lower-extremity swelling, elevated jugular venous pressure, hepatomegaly, and ascites without prominent pulmonary crackles. Which pattern of heart failure is predominantly suggested?",
     "options": [
       "Right-sided (systemic venous) congestion / right ventricular failure",
@@ -5603,10 +5603,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-016",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with asthma presents with acute dyspnea, wheezing, chest tightness, and peak expiratory flow at 55% of predicted despite using a short-acting beta-agonist inhaler at home. Which immediate combination therapy is appropriate in the acute care setting?",
     "options": [
       "Repeated/continuous nebulized short-acting beta-agonist (albuterol), systemic corticosteroids, and supplemental oxygen titrated to target saturation",
@@ -5619,10 +5619,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-017",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with chronic obstructive pulmonary disease (COPD) has a post-bronchodilator FEV1/FVC ratio < 0.70, chronic dyspnea, and frequent exacerbations despite dual bronchodilator therapy (LAMA + LABA), with blood eosinophil count >= 300 cells/uL. Which escalation is commonly considered?",
     "options": [
       "Adding an inhaled corticosteroid (ICS) to form triple therapy (LAMA + LABA + ICS)",
@@ -5635,10 +5635,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-018",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient with suspected acute pulmonary embolism is hemodynamically unstable with sustained hypotension (systolic BP < 90 mmHg) and shock. Which reperfusion intervention is indicated emergently alongside anticoagulation and hemodynamic support?",
     "options": [
       "Systemic thrombolytic therapy (fibrinolysis, such as alteplase) unless strictly contraindicated, or catheter-directed/surgical embolectomy when appropriate",
@@ -5651,10 +5651,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-019",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fever, productive cough with purulent sputum, pleuritic chest pain, and right lower lobe consolidation on chest X-ray, with CURB-65 score of 0 and no severe comorbidities or aspiration risk. Which outpatient antibiotic strategy is typically appropriate?",
     "options": [
       "Empiric outpatient therapy tailored to local resistance and patient factors (such as amoxicillin or doxycycline, or a macrolide where appropriate)",
@@ -5667,10 +5667,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-020",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient undergoes thoracentesis for a unilateral pleural effusion, and pleural fluid analysis shows pleural fluid protein / serum protein > 0.5 and pleural fluid LDH / serum LDH > 0.6. How is this pleural effusion classified?",
     "options": [
       "Exudative pleural effusion (by Light criteria)",
@@ -5683,10 +5683,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-021",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient with a right-sided chest tube or trauma develops sudden severe dyspnea, hypoxia, distended neck veins, tracheal deviation to the left, absent right breath sounds, and hypotension. What is the immediate life-saving step?",
     "options": [
       "Immediate needle/finger decompression followed by tube thoracostomy (chest tube drainage)",
@@ -5699,10 +5699,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-022",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with chronic dry cough, progressive exertional dyspnea, bibasilar fine inspiratory ('Velcro-like') crackles, and digital clubbing, with high-resolution CT showing subpleural, basilar-predominant reticular opacities and honeycombing without an alternative cause. What is the diagnosis?",
     "options": [
       "Idiopathic pulmonary fibrosis (IPF)",
@@ -5715,10 +5715,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-023",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with dry cough, dyspnea, erythema nodosum, and bilateral hilar lymphadenopathy on chest radiograph, with non-caseating granulomas on biopsy and elevated serum ACE in some cases. What is the most likely diagnosis?",
     "options": [
       "Sarcoidosis",
@@ -5731,10 +5731,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-024",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with loud snoring, witnessed apneas, morning headaches, and excessive daytime sleepiness has an apnea-hypopnea index (AHI) of 22 events/hour on polysomnography. Which first-line therapy is recommended?",
     "options": [
       "Continuous positive airway pressure (CPAP) during sleep, alongside weight management and sleep hygiene when applicable",
@@ -5747,10 +5747,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-025",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "A patient with long-standing asthma has daytime symptoms twice a week or fewer, nighttime awakenings once a month or less, and uses a reliever inhaler no more than twice weekly without activity limitation. How is this asthma symptom control generally categorized?",
     "options": [
       "Well-controlled asthma",
@@ -5763,10 +5763,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-026",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with chronic bronchitis or prior severe pneumonia presents with daily cough producing large amounts of purulent sputum, recurrent bronchial infections, digital clubbing, and bronchial wall dilation ('signet-ring' sign) on chest CT. What is the diagnosis?",
     "options": [
       "Bronchiectasis",
@@ -5779,10 +5779,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-027",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with a history of heavy cigarette smoking (35 pack-years) presents with cough, weight loss, hemoptysis, and a central hilar lung mass, with hypercalcemia or syndrome of inappropriate antidiuretic hormone (SIADH). Which lung cancer histologic type is classically linked to paraneoplastic SIADH?",
     "options": [
       "Small-cell lung cancer (SCLC)",
@@ -5795,10 +5795,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-028",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with a history of asbestos exposure decades ago presents with progressive dyspnea, pleuritic chest pain, and unilateral pleural thickening or effusion. Which pleural malignancy is classically associated with prior asbestos exposure?",
     "options": [
       "Malignant pleural mesothelioma",
@@ -5811,10 +5811,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-029",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fever, night sweats, weight loss, and chronic cough with cavitary upper-lobe infiltrates on chest radiograph. Which immediate infection-control and diagnostic steps are required when active pulmonary tuberculosis is suspected?",
     "options": [
       "Place the patient in airborne isolation, obtain sputum samples for AFB smear/NAAT (e.g., GeneXpert) and mycobacterial culture, and initiate appropriate anti-TB therapy once confirmed/indicated",
@@ -5827,10 +5827,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-030",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with suspected acute pulmonary embolism is hemodynamically stable with a low-to-moderate clinical pretest probability (Wells score). Which diagnostic test is most useful to rule out PE when negative?",
     "options": [
       "High-sensitivity D-dimer testing (a negative D-dimer in low/intermediate pretest probability safely excludes acute PE without imaging)",
@@ -5843,10 +5843,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-031",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with severe chronic obstructive pulmonary disease (COPD) has resting hypoxemia with PaO2 <= 55 mmHg or SpO2 <= 88% confirmed on repeated testing while clinically stable. Which long-term intervention is proven to improve survival in chronically hypoxemic COPD?",
     "options": [
       "Long-term continuous supplemental oxygen therapy (typically >= 15 hours/day)",
@@ -5859,10 +5859,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-032",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient with sepsis from pneumonia develops severe acute hypoxemic respiratory failure (PaO2/FiO2 <= 100 mmHg) within 4 days of the insult, bilateral infiltrates on chest imaging not fully explained by heart failure or fluid overload, and requires positive end-expiratory pressure (PEEP). What is this syndrome?",
     "options": [
       "Severe acute respiratory distress syndrome (ARDS)",
@@ -5875,10 +5875,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-033",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A young non-smoker presents with progressive dyspnea on exertion, dry cough, and panacinar emphysema predominantly in the lower lung zones, accompanied by early-onset liver disease in some cases. Which genetic deficiency should be tested?",
     "options": [
       "Alpha-1 antitrypsin deficiency",
@@ -5891,10 +5891,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-034",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with asthma and nasal polyps presents with wheezing, rhinorrhea, and peripheral blood eosinophilia, and chest imaging shows transient pulmonary infiltrates and central bronchiectasis. Skin prick testing or specific IgE to Aspergillus fumigatus is strongly positive with elevated total IgE. What is the diagnosis?",
     "options": [
       "Allergic bronchopulmonary aspergillosis (ABPA)",
@@ -5907,10 +5907,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-035",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Which intervention is the single most effective measure to slow the rate of decline in FEV1 and improve long-term prognosis in a patient with COPD who smokes?",
     "options": [
       "Smoking cessation",
@@ -5923,10 +5923,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-036",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with acute onset of pleuritic chest pain, shortness of breath, and mild tachycardia after a long-haul flight. Chest radiograph is unremarkable, and Wells score is intermediate. Which test is most commonly used to confirm acute pulmonary embolism when indicated?",
     "options": [
       "CT pulmonary angiography (CTPA) (or ventilation-perfusion [V/Q] scan if CTPA is contraindicated)",
@@ -5939,10 +5939,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-037",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with pneumonia develops a parapneumonic pleural effusion, and thoracentesis reveals frank pus (or positive Gram stain/culture or pleural fluid pH < 7.20 with loculations). What is the appropriate management principle?",
     "options": [
       "Prompt drainage of the infected pleural space (such as tube thoracostomy/fibrinolytics or surgical decortication when indicated) plus appropriate systemic antibiotics",
@@ -5955,10 +5955,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-038",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with chronic cough, dyspnea, and fatigue after years of working in sandblasting or mining without respiratory protection. Chest radiograph shows small rounded opacities predominantly in the upper lung zones and 'eggshell' calcification of hilar lymph nodes. What is the diagnosis?",
     "options": [
       "Silicosis",
@@ -5971,10 +5971,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-039",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with asthma develops cough, chest tightness, and wheezing predominantly during or shortly after vigorous exercise, resolving within 30–60 minutes after rest or bronchodilator use. Which preventive step is commonly used before exercise?",
     "options": [
       "Short-acting beta-agonist (or low-dose ICS-formoterol per current stepwise asthma guidance) taken shortly before exercise, alongside regular controller therapy if persistent asthma is present",
@@ -5987,10 +5987,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-040",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fever, cough, and chest X-ray showing a thick-walled cavity with an air-fluid level in the right lung, often following aspiration in a patient with impaired consciousness or dental disease. What is the most likely diagnosis?",
     "options": [
       "Lung abscess",
@@ -6003,10 +6003,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-041",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with known COPD presents with an acute worsening of dyspnea, increased sputum volume, and increased sputum purulence over 2 days, without signs of severe respiratory acidosis or shock. Which treatment is commonly included in managing an acute COPD exacerbation?",
     "options": [
       "Short-acting bronchodilators (SABA with or without SAMA), a short course of systemic corticosteroids (typically ~5 days), and antibiotics when bacterial infection/purulence criteria are met",
@@ -6019,10 +6019,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-042",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with a history of rheumatoid arthritis or systemic sclerosis develops progressive exertional dyspnea and dry cough. Pulmonary function tests show a restrictive pattern (reduced total lung capacity and FVC with preserved/elevated FEV1/FVC ratio) and reduced diffusing capacity for carbon monoxide (DLCO). What ventilatory pattern is present?",
     "options": [
       "Restrictive lung defect",
@@ -6035,10 +6035,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-043",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient with chronic hypercapnic COPD presents with worsening somnolence and dyspnea, and arterial blood gas shows pH 7.26, PaCO2 68 mmHg, and PaO2 54 mmHg on room air. Which ventilatory support modality is often beneficial in acute hypercapnic respiratory failure when not requiring immediate endotracheal intubation?",
     "options": [
       "Non-invasive positive-pressure ventilation (BiPAP/NIV)",
@@ -6051,10 +6051,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-044",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with a solitary pulmonary nodule discovered on chest CT is evaluated for malignancy risk. Which features increase concern for a malignant nodule rather than a benign granuloma or hamartoma?",
     "options": [
       "Larger nodule size, spiculated or irregular margins, older age or heavy smoking history, and growth over serial imaging",
@@ -6067,10 +6067,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-045",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with sudden pleuritic chest pain and shortness of breath at rest; chest radiograph shows a 35% right pneumothorax with absent right breath sounds and no tracheal shift or hypotension. What is the initial management approach?",
     "options": [
       "Supplemental oxygen, pain control, and pleural air evacuation/drainage (such as needle aspiration or chest tube/catheter drainage) or observation per size/symptoms/guidelines",
@@ -6083,10 +6083,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-046",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with chronic cough, wheezing, and dyspnea several hours after exposure to bird droppings or moldy hay/organic dusts, with fever, chills, and crackles on examination. Which condition is characterized by immune-mediated inflammation of small airways and alveoli after inhaling organic antigens or chemicals?",
     "options": [
       "Hypersensitivity pneumonitis (extrinsic allergic alveolitis)",
@@ -6099,10 +6099,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-047",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with suspected obstructive sleep apnea has a STOP-Bang questionnaire score of 5 and daytime somnolence. Which test is the gold-standard diagnostic study to confirm OSA and quantify apnea-hypopnea events?",
     "options": [
       "Polysomnography (in-laboratory sleep study) or validated home sleep apnea testing in appropriate uncomplicated patients",
@@ -6115,10 +6115,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-048",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "A patient is prescribed a metered-dose inhaler (MDI) for asthma. Which technique error most commonly reduces lung drug delivery and increases oropharyngeal deposition?",
     "options": [
       "Actuating the inhaler rapidly without slow deep inhalation or failing to use a valved holding chamber (spacer)",
@@ -6131,10 +6131,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-049",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with cough, dyspnea, and pulmonary infiltrates along with sinusitis/nasal crusting and glomerulonephritis or positive c-ANCA (PR3-ANCA). Which small-vessel vasculitis frequently involves the upper and lower respiratory tracts and kidneys?",
     "options": [
       "Granulomatosis with polyangiitis (GPA)",
@@ -6147,10 +6147,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-pulm-050",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Pulmonology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with asthma has persistent symptoms despite low-dose inhaled corticosteroid (ICS) therapy. According to stepwise asthma management principles, what is a preferred next step before jumping to high-dose systemic steroids?",
     "options": [
       "Verify inhaler technique and adherence/triggers, and step up controller therapy (such as adding a LABA as ICS-LABA or increasing ICS dose per stepwise guidelines)",
@@ -6163,10 +6163,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-016",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with epigastric burning pain relieved transiently by antacids or food, and upper endoscopy shows a duodenal ulcer. Testing for which organism is essential in peptic ulcer disease so eradication therapy can be given when positive?",
     "options": [
       "Helicobacter pylori",
@@ -6179,10 +6179,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-017",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with chronic diarrhea, steatorrhea, abdominal bloating, and iron-deficiency anemia has positive tissue transglutaminase IgA antibodies (tTG-IgA) and duodenal biopsy showing villous atrophy and intraepithelial lymphocytosis. What is the diagnosis?",
     "options": [
       "Celiac disease",
@@ -6195,10 +6195,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-018",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with bloody diarrhea, crampy lower abdominal pain, and tenesmus. Colonoscopy shows continuous mucosal inflammation starting in the rectum and extending proximally without skip lesions or transmural granulomas. Which condition is most consistent?",
     "options": [
       "Ulcerative colitis",
@@ -6211,10 +6211,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-019",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with chronic non-bloody diarrhea, right lower quadrant abdominal pain, weight loss, and perianal fistulas. Colonoscopy reveals skip lesions, cobblestoning, and transmural inflammation with non-caseating granulomas on biopsy. Which condition is most likely?",
     "options": [
       "Crohn disease",
@@ -6227,10 +6227,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-020",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient with cirrhosis and ascites presents with fever, abdominal pain, and tenderness. Diagnostic paracentesis shows ascitic fluid polymorphonuclear (PMN) leukocyte count >= 250 cells/mm3 with a single organism on culture. What is the diagnosis?",
     "options": [
       "Spontaneous bacterial peritonitis (SBP)",
@@ -6243,10 +6243,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-021",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with sudden severe epigastric pain radiating straight through to the back, nausea, and vomiting, with serum lipase elevated more than three times the upper limit of normal. What is the most likely diagnosis?",
     "options": [
       "Acute pancreatitis",
@@ -6259,10 +6259,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-022",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A middle-aged woman presents with fatigue, pruritus, jaundice, and elevated alkaline phosphatase, with antimitochondrial antibodies (AMA) strongly positive. Which chronic cholestatic liver disease is most likely?",
     "options": [
       "Primary biliary cholangitis (PBC)",
@@ -6275,10 +6275,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-023",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A young adult presents with liver disease (elevated transaminases or acute/chronic hepatitis), neuropsychiatric symptoms (tremor, dystonia, behavioral changes), and brownish-green corneal rings (Kayser-Fleischer rings), with low serum ceruloplasmin. What is the diagnosis?",
     "options": [
       "Wilson disease (hepatolenticular copper accumulation)",
@@ -6291,10 +6291,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-024",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with cirrhosis and esophageal varices presents with large-volume hematemesis and melena. After initial airway/hemodynamic resuscitation, which combination of therapies is used emergently for suspected acute variceal bleeding?",
     "options": [
       "Vasoactive drug therapy (such as octreotide or terlipressin), empiric short-course antibiotic prophylaxis, and urgent endoscopic band ligation (EBL)",
@@ -6307,10 +6307,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-025",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "A patient reports heartburn and acid regurgitation occurring three times per week after meals and when lying down, without alarm features such as dysphagia, weight loss, or GI bleeding. Which initial empiric therapy is commonly used for uncomplicated GERD?",
     "options": [
       "Lifestyle measures (weight management if overweight, avoiding late meals/trigger foods, elevating head of bed) plus a trial of a proton pump inhibitor (PPI)",
@@ -6323,10 +6323,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-026",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with progressive dysphagia to both solids and liquids from onset, regurgitation of undigested food, and chest discomfort. Barium esophagram shows a 'bird's beak' narrowing of the lower esophageal sphincter with absent peristalsis. What is the diagnosis?",
     "options": [
       "Achalasia",
@@ -6339,10 +6339,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-027",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient develops watery diarrhea and abdominal cramping 10 days after completing a course of clindamycin or broad-spectrum antibiotics. Stool testing is positive for Clostridioides difficile toxin/NAAT. Which oral agent is preferred first-line for non-fulminant C. difficile infection?",
     "options": [
       "Oral fidaxomicin or oral vancomycin",
@@ -6355,10 +6355,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-028",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with painless jaundice, a palpable non-tender gallbladder (Courvoisier sign), dark urine, pale stools, and unintentional weight loss. Which serious hepatobiliary/pancreatic condition should be evaluated urgently?",
     "options": [
       "Malignant biliary obstruction (such as pancreatic head adenocarcinoma or cholangiocarcinoma)",
@@ -6371,10 +6371,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-029",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with ulcerative colitis has a long-standing history of pancolitis (8+ years) and is now in clinical remission. Why is periodic surveillance colonoscopy recommended in long-standing extensive IBD?",
     "options": [
       "To screen for dysplasia and colorectal cancer, whose risk increases with disease duration and extent",
@@ -6387,10 +6387,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-030",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with chronic hepatitis B infection has cirrhosis and is being monitored long-term. Which complication requires periodic surveillance imaging (typically abdominal ultrasound every 6 months, with or without AFP)?",
     "options": [
       "Hepatocellular carcinoma (HCC)",
@@ -6403,10 +6403,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-031",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with chronic liver disease presents with asterixis ('flapping tremor'), confusion, lethargy, and reversed sleep-wake cycle. Which condition is present?",
     "options": [
       "Hepatic encephalopathy",
@@ -6419,10 +6419,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-032",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with recurrent abdominal pain relieved or altered by defecation and associated with changes in stool frequency or form, without alarm symptoms (weight loss, anemia, nocturnal diarrhea, rectal bleeding), is most likely to have which functional disorder?",
     "options": [
       "Irritable bowel syndrome (IBS)",
@@ -6435,10 +6435,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-033",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with chronic alcohol use presents with elevated AST and ALT with AST typically greater than ALT (often AST:ALT ratio > 2:1) and elevated gamma-glutamyl transferase (GGT). Which liver condition is most classically associated with this enzyme pattern?",
     "options": [
       "Alcohol-associated liver disease",
@@ -6451,10 +6451,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-034",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fever, right upper quadrant abdominal pain, and jaundice (Charcot triad). Which biliary emergency is characterized by this triad and may progress to hypotension and mental status changes (Reynolds pentad)?",
     "options": [
       "Acute cholangitis",
@@ -6467,10 +6467,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-035",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with severe crampy left lower quadrant abdominal pain, fever, and leukocytosis, and CT abdomen/pelvis shows colonic wall thickening with pericolic fat stranding and small diverticula. What is the most likely diagnosis?",
     "options": [
       "Acute diverticulitis",
@@ -6483,10 +6483,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-036",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with longstanding GERD undergoes upper endoscopy, and esophageal biopsy shows replacement of normal stratified squamous epithelium by columnar epithelium with intestinal metaplasia in the distal esophagus. What is this finding?",
     "options": [
       "Barrett esophagus",
@@ -6499,10 +6499,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-037",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with bronze/hyperpigmented skin, diabetes mellitus ('bronze diabetes'), hepatomegaly/cirrhosis, and arthropathy or cardiomyopathy, with elevated serum ferritin and transferrin saturation. Which iron-overload disorder is most likely?",
     "options": [
       "Hereditary hemochromatosis",
@@ -6515,10 +6515,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-038",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "A young adult presents with mild intermittent unconjugated hyperbilirubinemia and jaundice triggered by fasting, illness, or stress, with normal AST, ALT, alkaline phosphatase, and no hemolysis. What is the most likely benign condition?",
     "options": [
       "Gilbert syndrome",
@@ -6531,10 +6531,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-039",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with a history of chronic pancreatitis presents with foul-smelling bulky stools (steatorrhea), weight loss, and fat-soluble vitamin deficiencies (A, D, E, K). Which therapeutic measure helps address maldigestion?",
     "options": [
       "Pancreatic enzyme replacement therapy (PERT) taken with meals and snacks",
@@ -6547,10 +6547,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-040",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with cirrhosis and tense ascites undergoes large-volume paracentesis (removing > 5 L of ascitic fluid). Which measure is commonly administered to help prevent paracentesis-induced circulatory dysfunction?",
     "options": [
       "Intravenous albumin infusion",
@@ -6563,10 +6563,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-041",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with painless bright red blood per rectum (hematochezia) or blood noticed on toilet paper/bowl after defecation, without systemic toxicity or weight loss. Which common anorectal condition should be considered alongside age-appropriate colorectal evaluation?",
     "options": [
       "Hemorrhoids (internal or external)",
@@ -6579,10 +6579,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-042",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "An older patient with atrial fibrillation and diffuse atherosclerosis presents with severe abdominal pain out of proportion to physical examination findings, nausea, and vomiting, with metabolic acidosis and elevated lactate. Which vascular emergency must be suspected urgently?",
     "options": [
       "Acute mesenteric ischemia",
@@ -6595,10 +6595,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-043",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A young adult presents with food impaction in the esophagus and episodic dysphagia, and upper endoscopy shows esophageal rings/furrows with eosinophils >= 15 per high-power field on esophageal biopsy after excluding other causes. What is the diagnosis?",
     "options": [
       "Eosinophilic esophagitis (EoE)",
@@ -6611,10 +6611,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-044",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with metabolic risk factors (such as obesity, type 2 diabetes, or dyslipidemia) has hepatic steatosis on imaging or biopsy without significant alcohol consumption or another competing chronic liver disease. What is the modern clinical term for this condition?",
     "options": [
       "Metabolic dysfunction-associated steatotic liver disease (MASLD)",
@@ -6627,10 +6627,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-045",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with active peptic ulcer disease caused by Helicobacter pylori has completed standard eradication therapy. Which approach is recommended to confirm H. pylori eradication?",
     "options": [
       "Non-invasive testing (such as urea breath test or monoclonal stool antigen test) at least 4 weeks after completing antibiotics and while off PPI therapy for ~1–2 weeks",
@@ -6643,10 +6643,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-046",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with persistent watery diarrhea, weight loss, and flushing after eating certain foods, and 24-hour urine shows elevated 5-hydroxyindoleacetic acid (5-HIAA). Which neuroendocrine tumor syndrome is associated with these findings?",
     "options": [
       "Carcinoid syndrome",
@@ -6659,10 +6659,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-047",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with cirrhosis develops acute kidney injury with no shock, no nephrotoxic drugs, no parenchymal kidney disease on urinalysis/ultrasound, and failure of serum creatinine to improve after volume expansion/albumin challenge. Which syndrome is suspected?",
     "options": [
       "Hepatorenal syndrome (HRS)",
@@ -6675,10 +6675,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-048",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "For average-risk adults without family history or symptoms, starting routine colorectal cancer screening around age 45–50 is recommended. Which of the following is an accepted colorectal cancer screening option?",
     "options": [
       "Colonoscopy (typically every 10 years if normal) or annual stool-based testing such as fecal immunochemical test (FIT)",
@@ -6691,10 +6691,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-049",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with ulcerative colitis or Crohn disease has inflammatory bowel disease involving the colon and develops cholestatic liver enzyme elevations (elevated alkaline phosphatase), with MRCP showing multifocal strictures and dilations of the intrahepatic and extrahepatic bile ducts. What is the diagnosis?",
     "options": [
       "Primary sclerosing cholangitis (PSC)",
@@ -6707,10 +6707,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-gi-050",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Gastroenterology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with chronic hepatitis C virus infection is evaluated for treatment. Which class of medications forms the standard, highly effective oral regimen for most patients with chronic HCV?",
     "options": [
       "Direct-acting antivirals (DAAs)",
@@ -6723,10 +6723,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-016",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with type 2 diabetes mellitus has persistent albuminuria (urine albumin-to-creatinine ratio 180 mg/g) and preserved eGFR with well-controlled blood pressure. Which medication class is recommended first-line for renal protection (and cardiovascular benefit) when indicated?",
     "options": [
       "An angiotensin-converting enzyme inhibitor (ACEi) or angiotensin II receptor blocker (ARB) (often alongside an SGLT2 inhibitor per current diabetes/CKD guidelines)",
@@ -6739,10 +6739,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-017",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with periorbital and lower-extremity edema, foamy urine, hypoalbuminemia (serum albumin 2.1 g/dL), heavy proteinuria (> 3.5 g/day), and hyperlipidemia. What is this clinical syndrome?",
     "options": [
       "Nephrotic syndrome",
@@ -6755,10 +6755,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-018",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents two weeks after a streptococcal pharyngitis with dark/cola-colored urine, periorbital edema, hypertension, and red blood cell casts on urinalysis, with low serum C3 complement. Which diagnosis is most consistent?",
     "options": [
       "Post-streptococcal glomerulonephritis (acute nephritic syndrome)",
@@ -6771,10 +6771,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-019",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient with chronic kidney disease and hyperkalemia (serum K+ 6.6 mEq/L) has peaked T waves and widened QRS complexes on ECG. Which immediate step stabilizes the cardiac membrane first?",
     "options": [
       "Intravenous calcium gluconate (or calcium chloride)",
@@ -6787,10 +6787,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-020",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with volume depletion from vomiting and diarrhea has serum creatinine rising from 0.9 to 1.8 mg/dL, fractional excretion of sodium (FENa) < 1%, and urine sodium < 20 mEq/L. Which category of acute kidney injury is indicated?",
     "options": [
       "Prerenal acute kidney injury",
@@ -6803,10 +6803,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-021",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with sudden severe colicky flank pain radiating to the groin, nausea, and microscopic or gross hematuria. Non-contrast helical CT of the abdomen and pelvis is performed. What is the most common composition of kidney stones overall?",
     "options": [
       "Calcium oxalate (alone or mixed with calcium phosphate)",
@@ -6819,10 +6819,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-022",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient develops fever, chills, flank/costovertebral angle tenderness, dysuria, and pyuria with white blood cell casts on urinalysis. Which diagnosis is most likely?",
     "options": [
       "Acute pyelonephritis",
@@ -6835,10 +6835,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-023",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with advanced chronic kidney disease (stage G4–G5) has persistent hyperphosphatemia and secondary hyperparathyroidism. Which dietary/pharmacologic measure is commonly used to help control serum phosphate?",
     "options": [
       "Dietary phosphate restriction and oral phosphate binders taken with meals",
@@ -6851,10 +6851,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-024",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with anemia of chronic kidney disease has low hemoglobin, normal/adequate iron stores (or after iron repletion), and low erythropoietin relative to the degree of anemia. Which therapy stimulates red blood cell production when indicated?",
     "options": [
       "Erythropoiesis-stimulating agents (ESAs, such as epoetin alfa or darbepoetin) alongside iron sufficiency assessment",
@@ -6867,10 +6867,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-025",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "A patient with chronic kidney disease has an estimated glomerular filtration rate (eGFR) of 38 mL/min/1.73 m2 and moderate albuminuria. Which KDIGO GFR category corresponds to eGFR 30–44 mL/min/1.73 m2?",
     "options": [
       "Stage G3b",
@@ -6883,10 +6883,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-026",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with recurrent episodes of gross hematuria occurring 1–2 days after upper respiratory tract or GI infections, with normal serum C3 levels and mesangial IgA deposition on kidney biopsy. What is the diagnosis?",
     "options": [
       "IgA nephropathy (Berger disease)",
@@ -6899,10 +6899,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-027",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with a family history of bilateral enlarged kidneys and hepatic cysts presents with hypertension, flank pain, hematuria, and multiple bilateral renal cysts on renal ultrasound, with increased risk of intracranial berry aneurysms. What is the diagnosis?",
     "options": [
       "Autosomal dominant polycystic kidney disease (ADPKD)",
@@ -6915,10 +6915,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-028",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient with severe hyponatremia (serum Na+ 114 mEq/L) presents with acute seizures and somnolence. Why must overly rapid correction of chronic hyponatremia be avoided while treating acute symptomatic hyponatremia?",
     "options": [
       "Overly rapid correction can precipitate osmotic demyelination syndrome (central pontine myelinolysis)",
@@ -6931,10 +6931,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-029",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with acute urinary retention from benign prostatic hyperplasia has rising serum creatinine and bilateral hydronephrosis on renal ultrasound. Which immediate intervention relieves the obstruction?",
     "options": [
       "Prompt urinary bladder catheterization (decompression)",
@@ -6947,10 +6947,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-030",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient develops fever, rash, arthralgias, and eosinophilia/eosinophiluria 7–10 days after starting a new medication (such as a penicillin, NSAID, or PPI), along with rising serum creatinine and sterile pyuria/WBC casts. Which diagnosis is suspected?",
     "options": [
       "Drug-induced acute interstitial nephritis (AIN)",
@@ -6963,10 +6963,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-031",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with ischemic acute tubular necrosis (ATN) has prolonged hypotension and rising serum creatinine. Which microscopic finding on urine sediment examination is classically associated with ATN?",
     "options": [
       "Muddy brown granular casts and renal tubular epithelial cells",
@@ -6979,10 +6979,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-032",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with nephrotic syndrome (heavy proteinuria and hypoalbuminemia) develops sudden unilateral leg swelling, pain, and warmth, or flank pain and hematuria. Which prothrombotic complication is particularly associated with nephrotic syndrome (especially membranous nephropathy)?",
     "options": [
       "Venous thromboembolism (such as deep vein thrombosis, pulmonary embolism, or renal vein thrombosis)",
@@ -6995,10 +6995,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-033",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with polyuria, polydipsia, and hypernatremia with dilute urine (low urine osmolality < 300 mOsm/kg) that does not concentrate appropriately despite high serum osmolality, and fails to respond adequately to exogenous desmopressin. What is this condition?",
     "options": [
       "Nephrogenic diabetes insipidus (arginine vasopressin resistance)",
@@ -7011,10 +7011,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-034",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with syndrome of inappropriate antidiuretic hormone (SIADH) presents with euvolemic hyponatremia, low serum osmolality, inappropriately concentrated urine (urine osmolality > 100 mOsm/kg), and urine sodium typically > 20–40 mEq/L, after excluding hypothyroidism, adrenal insufficiency, and diuretics. Which initial measure is commonly used in mild-to-moderate asymptomatic SIADH?",
     "options": [
       "Fluid restriction (often alongside treating the underlying cause such as medication, pulmonary disease, or malignancy)",
@@ -7027,10 +7027,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-035",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with recurrent calcium oxalate kidney stones has mild hypercalciuria and normal serum calcium. Which medication class is commonly used to reduce urinary calcium excretion and prevent stone recurrence?",
     "options": [
       "Thiazide or thiazide-like diuretic (such as chlorthalidone or hydrochlorothiazide)",
@@ -7043,10 +7043,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-036",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with non-anion-gap (hyperchloremic) metabolic acidosis, hypokalemia, and inability to acidify urine appropriately (urine pH persistently > 5.5) despite systemic acidemia, without severe proximal bicarbonate wasting or generalized Fanconi syndrome. Which condition is described?",
     "options": [
       "Distal (Type 1) renal tubular acidosis (RTA)",
@@ -7059,10 +7059,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-037",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with chronic kidney disease and secondary hyperparathyroidism has elevated serum intact parathyroid hormone (PTH), normal or low-normal serum calcium, and hypocalciuria. Which vitamin D analog or calcimimetic strategy may be used under nephrology/endocrinology guidance?",
     "options": [
       "Active vitamin D sterols (such as calcitriol) and/or calcimimetics (such as cinacalcet when indicated by calcium/phosphate/PTH targets)",
@@ -7075,10 +7075,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-038",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with nephrotic syndrome in childhood or young adulthood presents with abrupt onset of generalized edema, heavy proteinuria, hypoalbuminemia, and hyperlipidemia, with normal kidney function, normal complement levels, and effacement of podocyte foot processes on electron microscopy (with normal light microscopy). What is the most likely diagnosis?",
     "options": [
       "Minimal change disease",
@@ -7091,10 +7091,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-039",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient presents with rapidly progressive glomerulonephritis (acute nephritic features with hematuria, RBC casts, hypertension, and rising serum creatinine over days to weeks) plus hemoptysis from diffuse alveolar hemorrhage, with linear IgG deposition along the glomerular and alveolar basement membranes. What is the diagnosis?",
     "options": [
       "Anti-glomerular basement membrane (anti-GBM) disease (Goodpasture syndrome)",
@@ -7107,10 +7107,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-040",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with end-stage kidney disease on maintenance hemodialysis has persistent refractory volume overload, severe hyperkalemia unresponsive to medical therapy, severe metabolic acidosis, or uremic pericarditis/encephalopathy. What is the definitive renal replacement therapy role in these settings?",
     "options": [
       "Urgent/scheduled hemodialysis (or peritoneal dialysis when appropriate) to remove excess fluid, potassium, uremic toxins, and acid load",
@@ -7123,10 +7123,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-041",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Which two routine laboratory tests are fundamental for screening and staging chronic kidney disease in patients with diabetes or hypertension?",
     "options": [
       "Serum creatinine (to calculate estimated GFR, eGFR) and spot urine albumin-to-creatinine ratio (uACR)",
@@ -7139,10 +7139,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-042",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient taking a loop diuretic (such as furosemide) for heart failure or edema develops muscle cramps, weakness, and premature ventricular beats, and laboratory testing shows hypokalemia and metabolic alkalosis. Which electrolyte abnormality is classically associated with loop and thiazide diuretics?",
     "options": [
       "Hypokalemia (often accompanied by metabolic alkalosis and sometimes hypomagnesemia)",
@@ -7155,10 +7155,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-043",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with systemic lupus erythematosus (SLE) develops new-onset hypertension, peripheral edema, active urinary sediment with dysmorphic RBCs/RBC casts, and proteinuria. Which renal complication of SLE must be evaluated?",
     "options": [
       "Lupus nephritis",
@@ -7171,10 +7171,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-044",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with severe acute rhabdomyolysis after prolonged immobilization or crush injury, with markedly elevated serum creatine kinase (CK > 20,000 U/L), dark tea-colored urine, myoglobinuria, and rising serum creatinine. Which initial supportive measure is critical to help preserve kidney function?",
     "options": [
       "Prompt, carefully monitored intravenous fluid resuscitation to restore perfusion and maintain urine output while monitoring electrolytes (especially potassium and calcium)",
@@ -7187,10 +7187,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-045",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient has a solitary kidney or bilateral renal disease and is scheduled for a procedure requiring iodinated contrast. Which pre-procedure approach is commonly used to reduce the risk of contrast-associated acute kidney injury in at-risk patients?",
     "options": [
       "Assess baseline renal function and volume status, use the lowest necessary contrast volume/iso- or low-osmolar agent, and administer periprocedural isotonic IV hydration when indicated",
@@ -7203,10 +7203,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-046",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with hypertension, hypokalemia, and metabolic alkalosis has elevated plasma aldosterone with suppressed plasma renin activity (high aldosterone-to-renin ratio). Which diagnosis is most likely?",
     "options": [
       "Primary aldosteronism (Conn syndrome)",
@@ -7219,10 +7219,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-047",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with recurrent uric acid kidney stones and hyperuricosuria/acidic urine is evaluated for stone prevention. Which measure helps prevent uric acid stone crystallization?",
     "options": [
       "Increasing fluid intake to achieve high urine output and alkalinizing urine (such as with potassium citrate) when indicated, alongside addressing hyperuricemia/dietary triggers",
@@ -7235,10 +7235,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-048",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with nephrotic syndrome (especially membranous nephropathy) in adults is evaluated for underlying associations. Which category of conditions should be considered as a potential secondary association in adults with membranous nephropathy?",
     "options": [
       "Malignancy (age-appropriate screening), autoimmune diseases (such as SLE), infections (such as hepatitis B), or certain drugs (such as NSAIDs)",
@@ -7251,10 +7251,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-049",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "A patient has an isolated urinary tract infection limited to the bladder (uncomplicated cystitis) with dysuria, frequency, and urgency, without fever, flank pain, pregnancy, or structural/urologic abnormality. Which clinical feature helps distinguish uncomplicated cystitis from acute pyelonephritis?",
     "options": [
       "Absence of fever, chills, flank/costovertebral angle tenderness, or systemic toxicity",
@@ -7267,10 +7267,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neph-050",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Nephrology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with chronic kidney disease and proteinuria is started on an ACE inhibitor. A small, transient rise in serum creatinine (up to ~30%) after starting or increasing the dose may occur due to reduced efferent arteriolar tone and intraglomerular pressure. What is the typical guidance for a mild, stable creatinine rise (< 30%) without hyperkalemia or volume depletion?",
     "options": [
       "Continue therapy and recheck serum creatinine and potassium within 2–4 weeks rather than reflexively stopping a renoprotective medication",
@@ -7283,10 +7283,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-019",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fatigue, weight gain, cold intolerance, constipation, dry skin, and bradycardia. Laboratory testing shows elevated serum TSH with low free T4. Which diagnosis and first-line therapy are indicated?",
     "options": [
       "Primary hypothyroidism; levothyroxine replacement therapy",
@@ -7299,10 +7299,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-020",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with heat intolerance, weight loss despite increased appetite, palpitations, tremor, and anxiety, with suppressed serum TSH and elevated free T4 and/or free T3. Which hormone pattern defines primary hyperthyroidism?",
     "options": [
       "Low/suppressed TSH with elevated free T4 and/or free T3",
@@ -7315,10 +7315,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-021",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient with type 1 diabetes mellitus presents with nausea, vomiting, diffuse abdominal pain, deep rapid breathing (Kussmaul respirations), fruity breath odor, blood glucose 460 mg/dL, arterial pH 7.18, low serum bicarbonate (10 mEq/L), elevated anion gap, and positive serum/urine ketones. What is the diagnosis?",
     "options": [
       "Diabetic ketoacidosis (DKA)",
@@ -7331,10 +7331,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-022",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "An older adult with type 2 diabetes presents with profound dehydration, lethargy/obtundation, serum glucose 880 mg/dL, effective serum osmolality 345 mOsm/kg, arterial pH 7.36, bicarbonate 21 mEq/L, and minimal or absent ketones. Which hyperglycemic emergency is most consistent?",
     "options": [
       "Hyperosmolar hyperglycemic state (HHS)",
@@ -7347,10 +7347,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-023",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with type 2 diabetes mellitus, atherosclerotic cardiovascular disease, and chronic kidney disease (eGFR 42 mL/min/1.73 m2, albuminuria) has HbA1c 7.9% on metformin. Which additional glucose-lowering medication class provides proven cardiovascular and renal protection in this clinical profile?",
     "options": [
       "An SGLT2 inhibitor (or GLP-1 receptor agonist where indicated per guidelines)",
@@ -7363,10 +7363,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-024",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with central obesity, moon facies, dorsocervical fat pad ('buffalo hump'), violaceous striae, proximal muscle weakness, hypertension, and hyperglycemia. Initial screening shows elevated 24-hour urinary free cortisol and/or failure of serum cortisol to suppress after an overnight 1 mg dexamethasone suppression test. What is this syndrome?",
     "options": [
       "Cushing syndrome",
@@ -7379,10 +7379,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-025",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient taking chronic daily prednisone for several months stops taking it abruptly and presents with hypotension, hyponatremia, hyperkalemia, fatigue, nausea, and vomiting. Which immediate treatment is required when adrenal insufficiency/crisis is suspected?",
     "options": [
       "Immediate intravenous hydrocortisone (along with IV isotonic fluid resuscitation and dextrose if hypoglycemic) without delaying treatment for diagnostic tests",
@@ -7395,10 +7395,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-026",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient has asymptomatic hypercalcemia (serum calcium 10.9 mg/dL) with an elevated intact parathyroid hormone (PTH) level and low-normal serum phosphorus. Which diagnosis is most likely?",
     "options": [
       "Primary hyperparathyroidism",
@@ -7411,10 +7411,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-027",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with episodic spells of severe throbbing headache, diaphoresis, palpitations, and paroxysmal severe hypertension. Plasma free metanephrines or 24-hour urinary metanephrines/catecholamines are elevated. Which catecholamine-secreting tumor is suspected?",
     "options": [
       "Pheochromocytoma",
@@ -7427,10 +7427,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-028",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with enlargement of the hands, feet, and facial features (supraorbital prominence, prognathism, macroglossia), oily skin, joint pain, and sleep apnea, with elevated serum insulin-like growth factor-1 (IGF-1). What is the diagnosis?",
     "options": [
       "Acromegaly (growth hormone excess)",
@@ -7443,10 +7443,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-029",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with a history of total thyroidectomy or neck surgery develops perioral numbness, tingling in the fingertips, carpopedal spasm (Trousseau sign), and facial twitching on tapping the facial nerve (Chvostek sign), with low serum calcium and low PTH. What is the cause?",
     "options": [
       "Hypoparathyroidism leading to hypocalcemia and neuromuscular excitability",
@@ -7459,10 +7459,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-030",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A premenopausal woman presents with oligomenorrhea/amenorrhea, galactorrhea, and visual field deficits (bitemporal hemianopsia) in some cases, with markedly elevated serum prolactin after excluding pregnancy and medications. Which pituitary condition is most likely?",
     "options": [
       "Prolactinoma (lactotroph adenoma)",
@@ -7475,10 +7475,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-031",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Which laboratory test reflects average blood glucose control over approximately the preceding 2 to 3 months in patients with diabetes mellitus?",
     "options": [
       "Glycated hemoglobin (HbA1c)",
@@ -7491,10 +7491,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-032",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with Graves disease has diffuse goiter, ophthalmopathy (exophthalmos/lid lag), and pretibial myxedema, with suppressed TSH and elevated free T4/T3. Which antithyroid medication or definitive option is commonly used?",
     "options": [
       "Antithyroid drug therapy (such as methimazole, or propylthiouracil in first-trimester pregnancy/specific settings), radioactive iodine ablation, or thyroidectomy",
@@ -7507,10 +7507,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-033",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with a tender, painful thyroid gland following a viral upper respiratory infection, fever, neck pain radiating to the jaw/ear, transient hyperthyroidism with low radioiodine uptake, and elevated ESR/CRP. What is the diagnosis?",
     "options": [
       "Subacute (de Quervain) granulomatous thyroiditis",
@@ -7523,10 +7523,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-034",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A young woman presents with irregular menses (oligomenorrhea), hirsutism, acne, and polycystic ovaries on ultrasound after excluding other causes of androgen excess and menstrual irregularity. Which endocrine condition is most likely?",
     "options": [
       "Polycystic ovary syndrome (PCOS)",
@@ -7539,10 +7539,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-035",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with primary adrenal insufficiency (Addison disease) presents with fatigue, anorexia, weight loss, orthostatic hypotension, hyperpigmentation of skin creases/mucosal surfaces, hyponatremia, and hyperkalemia. Which hormonal pattern is characteristic?",
     "options": [
       "Low morning serum cortisol with markedly elevated ACTH (and aldosterone deficiency)",
@@ -7555,10 +7555,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-036",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient has a 2.2 cm solitary thyroid nodule found on ultrasound. Which initial diagnostic evaluation is standard to assess malignancy risk once thyroid function (TSH) is checked?",
     "options": [
       "Diagnostic thyroid ultrasound risk stratification (such as TI-RADS) and fine-needle aspiration (FNA) biopsy when indicated by nodule size and sonographic features",
@@ -7571,10 +7571,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-037",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with type 2 diabetes mellitus presents with episodes of sweating, shakiness, hunger, palpitations, and confusion that resolve promptly after ingesting fast-acting carbohydrates, with documented low capillary blood glucose (< 70 mg/dL). Which medication class is a classic iatrogenic cause of hypoglycemia in type 2 diabetes?",
     "options": [
       "Insulin or insulin secretagogues (such as sulfonylureas)",
@@ -7587,10 +7587,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-038",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with type 2 diabetes mellitus is started on metformin. Which rare but serious adverse condition is classically discussed in relation to metformin accumulation in severe renal impairment, severe hypoxia, or hepatic failure?",
     "options": [
       "Metformin-associated lactic acidosis (MALA)",
@@ -7603,10 +7603,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-039",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with severe hypercalcemia (serum calcium 13.8 mg/dL) presents with nausea, constipation, polyuria, confusion, and dehydration. Which initial acute measures are commonly used in the hospital?",
     "options": [
       "Intravenous isotonic saline hydration (after assessing volume/cardiopulmonary status) followed by antiresorptive therapy such as intravenous bisphosphonate (e.g., zoledronic acid) or denosumab when appropriate",
@@ -7619,10 +7619,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-040",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Which diagnostic criterion threshold (when confirmed on repeat testing in the absence of unequivocal hyperglycemia) is used to diagnose diabetes mellitus using fasting plasma glucose?",
     "options": [
       "Fasting plasma glucose >= 126 mg/dL (7.0 mmol/L) (after at least 8 hours of no caloric intake)",
@@ -7635,10 +7635,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-041",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with newly diagnosed hyperthyroidism from Graves disease presents with resting heart rate 118 bpm, tremor, anxiety, and heat intolerance while awaiting antithyroid drug effect. Which drug class provides rapid symptom relief of tachycardia, tremor, and anxiety?",
     "options": [
       "Beta-adrenergic blockers (such as propranolol or atenolol, if not contraindicated)",
@@ -7651,10 +7651,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-042",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A postmenopausal woman undergoes dual-energy X-ray absorptiometry (DEXA) bone mineral density testing and has a lumbar spine or femoral neck T-score of -2.7. How is this bone density result classified by WHO criteria?",
     "options": [
       "Osteoporosis (T-score <= -2.5)",
@@ -7667,10 +7667,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-043",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with vitamin D deficiency and secondary hyperparathyroidism presents with diffuse bone pain, proximal muscle weakness, and low serum 25-hydroxyvitamin D. In severe vitamin D deficiency with bone mineralization defects in adults, what is the clinical bone condition called?",
     "options": [
       "Osteomalacia (analogous to rickets in children with open growth plates)",
@@ -7683,10 +7683,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-044",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with central diabetes insipidus (arginine vasopressin deficiency) after pituitary surgery or head trauma, developing polyuria, polydipsia, and hypernatremia with dilute urine that concentrates appropriately after desmopressin. Which therapy treats central diabetes insipidus?",
     "options": [
       "Desmopressin (DDAVP) alongside free water replacement guided by serum sodium and thirst/urine output",
@@ -7699,10 +7699,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-045",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fasting hypoglycemia, neuroglycopenic symptoms (confusion, visual changes, behavioral shifts), and elevated insulin and C-peptide levels during hypoglycemia despite negative sulfonylurea/secretagogue screen. Which pancreatic neuroendocrine tumor is suspected?",
     "options": [
       "Insulinoma",
@@ -7715,10 +7715,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-046",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with type 2 diabetes mellitus taking an SGLT2 inhibitor develops nausea, vomiting, abdominal pain, and deep breathing with only mildly elevated blood glucose (165 mg/dL), positive serum/urine ketones, and high-anion-gap metabolic acidosis. What is this condition?",
     "options": [
       "Euglycemic diabetic ketoacidosis (euDKA)",
@@ -7731,10 +7731,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-047",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A pregnant patient at 26 weeks gestation undergoes a 75 g oral glucose tolerance test (or two-step screening) and meets diagnostic criteria for elevated blood glucose first recognized during pregnancy. What is the diagnosis?",
     "options": [
       "Gestational diabetes mellitus (GDM)",
@@ -7747,10 +7747,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-048",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient taking amiodarone for arrhythmia develops new-onset hyperthyroidism or hypothyroidism. Why is thyroid function monitoring important in patients taking amiodarone?",
     "options": [
       "Amiodarone has high iodine content and direct cytotoxic/thyroid-modulating effects, causing either amiodarone-induced hypothyroidism or thyrotoxicosis",
@@ -7763,10 +7763,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-049",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with painless goiter, elevated anti-thyroid peroxidase (anti-TPO) antibodies, and elevated TSH with low free T4. Which autoimmune condition is the most common cause of hypothyroidism in iodine-sufficient areas?",
     "options": [
       "Hashimoto thyroiditis (chronic autoimmune thyroiditis)",
@@ -7779,10 +7779,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-endo-050",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Endocrinology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with type 2 diabetes mellitus has an HbA1c of 8.4% despite lifestyle measures and metformin. Which factor should be considered when selecting an add-on therapy?",
     "options": [
       "Presence of ASCVD, heart failure, or CKD, hypoglycemia risk, weight goals, cost/access, and side-effect profile",
@@ -7795,10 +7795,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-031",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fatigue, pallor, and pica (craving ice/non-nutritive substances). Complete blood count shows hemoglobin 8.9 g/dL, MCV 68 fL (microcytic), low ferritin (9 ng/mL), low serum iron, high TIBC, and elevated transferrin. What is the most likely diagnosis?",
     "options": [
       "Iron-deficiency anemia",
@@ -7811,10 +7811,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-032",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with a history of terminal ileal resection or pernicious anemia presents with macrocytic anemia (MCV 112 fL), fatigue, glossitis, and paresthesias/loss of vibration and proprioception in the lower extremities. Which vitamin deficiency explains both the megaloblastic anemia and neurologic signs?",
     "options": [
       "Vitamin B12 (cobalamin) deficiency",
@@ -7827,10 +7827,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-033",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient with G6PD deficiency develops acute back/abdominal pain, dark tea-colored urine, pallor, and jaundice 36 hours after taking trimethoprim-sulfamethoxazole or fava beans. Peripheral blood smear shows 'bite cells' and Heinz bodies. Which mechanism explains this episode?",
     "options": [
       "Acute intravascular and extravascular oxidative hemolysis due to impaired NADPH regeneration and glutathione protection against oxidative stress",
@@ -7843,10 +7843,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-034",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with sudden petechiae, purpura, and mucosal bleeding (epistaxis or gingival bleeding) with an isolated platelet count of 14,000/uL, normal hemoglobin, normal white blood cell count, and normal peripheral smear except for large platelets. What is the most likely diagnosis?",
     "options": [
       "Immune thrombocytopenia (ITP)",
@@ -7859,10 +7859,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-035",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient presents with fever, fluctuating confusion/neurologic deficits, acute kidney injury, thrombocytopenia, and microangiopathic hemolytic anemia with schistocytes on peripheral smear and markedly reduced ADAMTS13 activity (< 10%). Which life-threatening condition is present?",
     "options": [
       "Thrombotic thrombocytopenic purpura (TTP)",
@@ -7875,10 +7875,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-036",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with deep vein thrombosis of the left leg is started on unfractionated heparin or low-molecular-weight heparin. On hospital day 6, the platelet count drops by 55% (from 260,000/uL to 117,000/uL) and new thrombosis occurs. Which diagnosis is strongly suspected?",
     "options": [
       "Heparin-induced thrombocytopenia (HIT)",
@@ -7891,10 +7891,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-037",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with sickle cell disease presents with severe, generalized bone/joint pain in the back and extremities without fever or focal infection signs, consistent with a vaso-occlusive pain crisis. Which core supportive measures form initial management?",
     "options": [
       "Prompt, individualized analgesia (such as opioids and/or NSAIDs if not contraindicated), hydration assessment/correction if dehydrated, oxygen only if hypoxemic, and evaluation for triggers/infection",
@@ -7907,10 +7907,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-038",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with sickle cell disease presents with new fever, cough, chest pain, tachypnea, hypoxemia, and a new pulmonary infiltrate on chest radiograph. Which life-threatening complication must be treated urgently?",
     "options": [
       "Acute chest syndrome",
@@ -7923,10 +7923,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-039",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "An older patient presents with bone pain (especially back pain), hypercalcemia, renal insufficiency, and normocytic anemia, with serum protein electrophoresis showing a monoclonal spike (M-protein) and bone marrow showing > 10% clonal plasma cells. What is the diagnosis?",
     "options": [
       "Multiple myeloma",
@@ -7939,10 +7939,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-040",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A young adult presents with painless, rubbery cervical or supraclavicular lymphadenopathy, night sweats, unintentional weight loss (> 10% in 6 months), and fever. Lymph node biopsy shows Reed-Sternberg cells (CD15+, CD30+). Which malignancy is diagnosed?",
     "options": [
       "Hodgkin lymphoma",
@@ -7955,10 +7955,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-041",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient with sepsis and severe trauma develops generalized bleeding from venipuncture sites and mucosal surfaces. Coagulation studies show prolonged PT and aPTT, low fibrinogen, elevated D-dimer/fibrin degradation products, and thrombocytopenia. Which condition is present?",
     "options": [
       "Disseminated intravascular coagulation (DIC)",
@@ -7971,10 +7971,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-042",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient taking warfarin for atrial fibrillation has an INR of 9.2 without active major bleeding or life-threatening hemorrhage. Which management step is appropriate according to standard anticoagulation guidelines for supratherapeutic INR without bleeding?",
     "options": [
       "Hold warfarin and administer oral vitamin K (phytonadione), with close INR monitoring",
@@ -7987,10 +7987,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-043",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with autoimmune hemolytic anemia has warm IgG antibodies active at 37°C, elevated LDH and indirect bilirubin, low haptoglobin, reticulocytosis, and a positive direct antiglobulin (Coombs) test. What is a common first-line therapy for warm autoimmune hemolytic anemia?",
     "options": [
       "Systemic corticosteroids (such as prednisone)",
@@ -8003,10 +8003,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-044",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with chronic myelogenous leukemia (CML) is found to have the Philadelphia chromosome resulting from the t(9;22)(q34;q11) translocation, creating the BCR-ABL1 fusion oncogene. Which targeted drug class transformed CML treatment?",
     "options": [
       "BCR-ABL1 tyrosine kinase inhibitors (TKIs, such as imatinib, dasatinib, or nilotinib)",
@@ -8019,10 +8019,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-045",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with polycythemia vera presents with headache, facial fullness/plethora, aquagenic pruritus (itching after warm showers), elevated hemoglobin/hematocrit, and a JAK2 mutation (most commonly JAK2 V617F). Which interventions are cornerstone in managing low-risk polycythemia vera?",
     "options": [
       "Therapeutic phlebotomy to maintain hematocrit < 45% and low-dose aspirin (plus cytoreductive therapy when high-risk or indicated)",
@@ -8035,10 +8035,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-046",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient undergoing chemotherapy for acute leukemia develops a fever of 38.5°C and has an absolute neutrophil count (ANC) of 320 cells/uL. Which clinical condition and urgent action are indicated?",
     "options": [
       "Febrile neutropenia; prompt blood/site cultures and immediate empiric broad-spectrum intravenous antibacterial therapy (covering Pseudomonas and relevant pathogens per local/ID guidelines)",
@@ -8051,10 +8051,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-047",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with hereditary spherocytosis presents with mild chronic hemolysis, splenomegaly, intermittent jaundice, and gallstones (pigment stones), with spherocytes on peripheral blood smear and a negative direct antiglobulin (Coombs) test. Which laboratory feature is classically elevated in hereditary spherocytosis?",
     "options": [
       "Mean corpuscular hemoglobin concentration (MCHC) (often > 36 g/dL) along with spherocytes and increased osmotic fragility",
@@ -8067,10 +8067,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-048",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A young male with a history of easy bruising and deep joint bleeds (hemarthroses) or intramuscular hematomas after minor trauma has a markedly prolonged aPTT with a normal PT/INR and normal platelet count. Which inherited bleeding disorders fit this coagulation pattern?",
     "options": [
       "Hemophilia A (factor VIII deficiency) or Hemophilia B (factor IX deficiency)",
@@ -8083,10 +8083,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-049",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with mucocutaneous bleeding (such as epistaxis, menorrhagia, or easy bruising) and a family history of bleeding has prolonged bleeding time/platelet function abnormalities, variable aPTT prolongation, and reduced von Willebrand factor antigen/activity. Which bleeding disorder is most common?",
     "options": [
       "von Willebrand disease (vWD)",
@@ -8099,10 +8099,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-heme-050",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Hematology",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "In a hospitalized, hemodynamically stable adult patient without acute coronary ischemia or active massive hemorrhage, around which hemoglobin threshold is restrictive red blood cell transfusion generally supported by clinical guidelines?",
     "options": [
       "Hemoglobin < 7 g/dL (transfuse one unit at a time and reassess clinically)",
@@ -8115,10 +8115,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-030",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient presents with acute fever, severe headache, neck stiffness (nuchal rigidity), and altered mental status. After drawing blood cultures and performing urgent neuroimaging/lumbar puncture per clinical indications, which immediate antimicrobial step is critical in suspected acute bacterial meningitis?",
     "options": [
       "Prompt empiric intravenous broad-spectrum antibiotics (such as ceftriaxone/cefotaxime plus vancomycin, and ampicillin if age > 50 or immunocompromised/pregnant) plus adjunctive dexamethasone when indicated—without delaying treatment if lumbar puncture is deferred",
@@ -8131,10 +8131,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-031",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with 3 weeks of productive cough, low-grade evening fever, night sweats, and unintentional weight loss. Chest radiograph shows right upper lobe cavitary/infiltrative lesions. Which diagnostic test or precaution is essential initially?",
     "options": [
       "Airborne infection isolation precautions, sputum acid-fast bacilli (AFB) smears/mycobacterial cultures, and nucleic acid amplification testing (NAAT/Xpert) for Mycobacterium tuberculosis",
@@ -8147,10 +8147,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-032",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient develops watery diarrhea, cramping abdominal pain, and low-grade fever 10 days after completing a course of clindamycin or broad-spectrum antibiotics. Stool testing is positive for Clostridioides difficile toxin/NAAT. Which initial therapy is preferred for an initial episode of C. difficile infection?",
     "options": [
       "Oral vancomycin or oral fidaxomicin (per current IDSA/clinical guidelines, avoiding metronidazole as first-line when vancomycin/fidaxomicin are available)",
@@ -8163,10 +8163,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-033",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with a prosthetic heart valve or prior infective endocarditis presents with persistent fever, new regurgitant heart murmur, night sweats, and anorexia. Which diagnostic tests form the cornerstone of evaluating suspected infective endocarditis?",
     "options": [
       "Multiple sets of blood cultures (drawn prior to antibiotics when clinically safe) and echocardiography (transthoracic and/or transesophageal echocardiography)",
@@ -8179,10 +8179,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-034",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fever, chills, dysuria, and tenderness over the right costovertebral angle, with urinalysis showing pyuria and bacteriuria. Which diagnosis is most likely?",
     "options": [
       "Acute pyelonephritis",
@@ -8195,10 +8195,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-035",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient with sepsis has persistent hypotension requiring vasopressors to maintain mean arterial pressure >= 65 mmHg and serum lactate > 2 mmol/L despite adequate volume resuscitation. What is this clinical state called?",
     "options": [
       "Septic shock",
@@ -8211,10 +8211,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-036",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with an expanding, erythematous, warm, tender skin plaque on the lower leg with poorly demarcated borders, fever, and mild leukocytosis. Which skin and soft-tissue infection is most likely, and which organism is a common cause?",
     "options": [
       "Cellulitis; commonly beta-hemolytic streptococci (such as Streptococcus pyogenes) or Staphylococcus aureus",
@@ -8227,10 +8227,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-037",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient newly diagnosed with HIV has a CD4 T-cell count of 110 cells/uL. Which opportunistic infection prophylaxis is indicated when CD4 count falls below 200 cells/uL (or in specific high-risk HIV settings)?",
     "options": [
       "Prophylaxis against Pneumocystis jirovecii pneumonia (PJP), typically with trimethoprim-sulfamethoxazole (TMP-SMX)",
@@ -8243,10 +8243,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-038",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with cirrhosis and ascites presents with new fever, abdominal pain/tenderness, or worsening hepatic encephalopathy. Diagnostic paracentesis of ascitic fluid shows an ascitic polymorphonuclear (PMN) leukocyte count >= 250 cells/mm3. What is the diagnosis?",
     "options": [
       "Spontaneous bacterial peritonitis (SBP)",
@@ -8259,10 +8259,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-039",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with a diabetic foot ulcer has deep tissue erythema, purulence, probe-to-bone positivity, and MRI showing bone marrow edema/osteomyelitis of the underlying metatarsal. Which bone infection is present?",
     "options": [
       "Osteomyelitis",
@@ -8275,10 +8275,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-040",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fever, headache, myalgias, and an expanding target-like/bull's-eye rash (erythema migrans) after hiking in a wooded area. Which tick-borne bacterial infection is most likely?",
     "options": [
       "Lyme disease (Borrelia burgdorferi infection)",
@@ -8291,10 +8291,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-041",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with high fever, severe headache, retro-orbital pain, severe myalgias/arthralgias ('breakbone fever'), rash, and thrombocytopenia/leukopenia after travel to a tropical/subtropical region. Which mosquito-borne viral illness is a key consideration?",
     "options": [
       "Dengue fever",
@@ -8307,10 +8307,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-042",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with cyclical fevers, chills, sweats, headache, and hemolytic anemia with thrombocytopenia after traveling to a malaria-endemic region. Which diagnostic method confirms Plasmodium infection and species/parasitemia?",
     "options": [
       "Thick and thin peripheral blood smears (and/or rapid malaria antigen diagnostic testing)",
@@ -8323,10 +8323,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-043",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A healthcare worker sustains a percutaneous needlestick injury from a source patient whose hepatitis B surface antigen (HBsAg) status is positive, and the healthcare worker is previously unvaccinated/non-immune. Which post-exposure regimen is indicated?",
     "options": [
       "Hepatitis B immune globulin (HBIG) and initiation/completion of the hepatitis B vaccine series as soon as possible",
@@ -8339,10 +8339,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-044",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fever, chills, and a single hot, swollen, erythematous, severely painful joint (most commonly the knee) with markedly restricted range of motion. Which urgent diagnostic step is mandatory to evaluate for septic arthritis?",
     "options": [
       "Prompt arthrocentesis (joint aspiration) for synovial fluid cell count with differential, Gram stain, aerobic/anaerobic cultures, and crystal analysis",
@@ -8355,10 +8355,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-045",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fever, sore throat, cervical lymphadenopathy, fatigue, and atypical lymphocytosis on peripheral blood smear, with a positive heterophile (Monospot) or EBV serologic test. Which viral infection is most likely?",
     "options": [
       "Infectious mononucleosis (commonly caused by Epstein-Barr virus, EBV)",
@@ -8371,10 +8371,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-046",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with untreated HIV infection and a CD4 count of 65 cells/uL presents with subacute headache, fever, confusion, and neck stiffness. Lumbar puncture shows elevated opening pressure, mildly low/normal glucose, lymphocytic pleocytosis, and positive cryptococcal antigen/India ink. What is the diagnosis?",
     "options": [
       "Cryptococcal meningitis",
@@ -8387,10 +8387,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-047",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "easy",
+    "specialty": "Internal Medicine",
+    "difficulty": "Basic",
     "question": "Which infection-control precaution is primarily used to prevent transmission of infectious agents spread via large respiratory droplets (such as influenza or Bordetella pertussis during coughing/sneezing)?",
     "options": [
       "Droplet precautions (including medical mask for close contact/room entry and source control)",
@@ -8403,10 +8403,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-048",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with community-acquired pneumonia is hospitalized on general medical ward care (non-ICU). Which standard empiric inpatient antibiotic strategy is commonly recommended?",
     "options": [
       "A beta-lactam (such as ceftriaxone) plus a macrolide (such as azithromycin) OR respiratory fluoroquinolone monotherapy (per local guidelines, allergies, and risk factors)",
@@ -8419,10 +8419,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-id-049",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Infectious Diseases",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with painful grouped vesicles on an erythematous base distributed along a single unilateral dermatome (such as thoracic or ophthalmic branch of trigeminal nerve), preceded by burning or tingling pain. What is the diagnosis?",
     "options": [
       "Herpes zoster (shingles) due to reactivation of varicella-zoster virus",
@@ -8435,10 +8435,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-021",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fluctuating muscle weakness that worsens with repetitive use or later in the day and improves with rest—such as ptosis and diplopia after reading or sustained upward gaze—with positive acetylcholine receptor (AChR) antibodies. What is the most likely diagnosis?",
     "options": [
       "Myasthenia gravis",
@@ -8451,10 +8451,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-022",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "Two weeks after a respiratory or gastrointestinal infection, a patient develops ascending symmetric lower-extremity weakness and paresthesias with loss/diminution of deep tendon reflexes (areflexia/hyporeflexia), and cerebrospinal fluid shows elevated protein with normal white cell count (albuminocytologic dissociation). What is the diagnosis?",
     "options": [
       "Guillain-Barré syndrome (acute inflammatory demyelinating polyneuropathy)",
@@ -8467,10 +8467,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-023",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with recurrent episodes of unilateral throbbing/pulsatile headache lasting 4–72 hours, accompanied by nausea, photophobia, and phonophobia, sometimes preceded by a visual aura (such as scintillating scotoma). What is the most likely diagnosis?",
     "options": [
       "Migraine headache",
@@ -8483,10 +8483,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-024",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient over age 50 presents with a new-onset temporal headache, scalp tenderness, jaw claudication when chewing, or transient visual symptoms/monocular vision loss, with markedly elevated ESR/CRP. Which urgent treatment is started immediately to prevent irreversible vision loss?",
     "options": [
       "Immediate high-dose systemic corticosteroids (such as prednisone or IV methylprednisolone if visual symptoms are present) without waiting for temporal artery biopsy",
@@ -8499,10 +8499,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-025",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with brief, seconds-long episodes of spinning vertigo triggered by rolling over in bed or tilting the head back to look up, without hearing loss or focal brainstem deficits. A Dix-Hallpike maneuver induces torsional/upbeating nystagmus with latency and fatigability. What is the diagnosis and treatment?",
     "options": [
       "Benign paroxysmal positional vertigo (BPPV); canalith repositioning maneuver (such as the Epley maneuver)",
@@ -8515,10 +8515,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-026",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with acute unilateral facial weakness involving both the forehead and lower face (inability to wrinkle the forehead, close the eye tightly, or smile symmetrically on the affected side), with normal limb strength and sensation. Which cranial nerve is affected?",
     "options": [
       "Ipsilateral facial nerve (Cranial Nerve VII)—typical of Bell palsy (idiopathic acute peripheral facial nerve palsy), whereas central upper motor neuron lesions spare the forehead",
@@ -8531,10 +8531,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-027",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "An older patient presents with a triad of progressive gait disturbance ('magnetic' or shuffling broad-based gait), urinary incontinence, and cognitive decline/apathy, and brain imaging shows ventriculomegaly out of proportion to cortical sulcal atrophy. What is this condition?",
     "options": [
       "Normal pressure hydrocephalus (NPH)",
@@ -8547,10 +8547,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-028",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with chronic alcohol use disorder presents with confusion/disorientation, ophthalmoplegia/nystagmus, and gait ataxia. Which vitamin deficiency causes this triad and requires immediate parenteral replacement prior to or alongside glucose administration?",
     "options": [
       "Vitamin B1 (thiamine) deficiency (Wernicke encephalopathy)",
@@ -8563,10 +8563,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-029",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with both upper motor neuron signs (hyperreflexia, spasticity, Babinski sign) and lower motor neuron signs (muscle atrophy, fasciculations, weakness) across limb and/or bulbar regions, without sensory loss or extraocular muscle paralysis. Which neurodegenerative disease is classically described?",
     "options": [
       "Amyotrophic lateral sclerosis (ALS)",
@@ -8579,10 +8579,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-030",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with sudden-onset severe, electric-shock-like stabbing pain in the cheek, jaw, or forehead lasting seconds, triggered by light touch, chewing, or brushing teeth, with a normal neurological examination. Which condition is most likely?",
     "options": [
       "Trigeminal neuralgia (tic douloureux)",
@@ -8595,10 +8595,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-031",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with longstanding poorly controlled hypertension presents with sudden-onset left hemiparesis, headache, and vomiting, and non-contrast head CT shows an intraparenchymal hemorrhage in the right basal ganglia (putamen). Which blood pressure management principle applies in acute intracerebral hemorrhage?",
     "options": [
       "Careful, titrated blood pressure lowering according to current stroke guidelines and baseline BP/hemorrhage size while avoiding precipitous drops in cerebral perfusion pressure",
@@ -8611,10 +8611,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-032",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with type 2 diabetes mellitus for 12 years presents with burning, tingling, and numbness in a symmetric 'stocking-glove' distribution in the feet and hands, worse at night, with reduced pinprick/vibration sense and absent ankle reflexes. What is the most likely diagnosis?",
     "options": [
       "Diabetic distal symmetric polyneuropathy",
@@ -8627,10 +8627,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-033",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with gradually progressive memory loss (especially recent episodic memory), word-finding difficulty, disorientation, and impaired executive function over years without abrupt focal stroke deficits or reversible metabolic/infectious causes. Which neurodegenerative dementia is most common?",
     "options": [
       "Alzheimer disease",
@@ -8643,10 +8643,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-034",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "An older patient presents with fluctuating cognition and alertness, vivid visual hallucinations, REM sleep behavior disorder, and parkinsonism (bradykinesia, rigidity) with pronounced sensitivity to antipsychotic medications. Which dementia syndrome is most likely?",
     "options": [
       "Dementia with Lewy bodies (DLB)",
@@ -8659,10 +8659,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-035",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with recurrent, severe, unilateral periorbital or retro-orbital headaches lasting 15–180 minutes, occurring up to several times daily in clusters over weeks, accompanied by ipsilateral lacrimation, conjunctival injection, nasal congestion/rhinorrhea, and restlessness. What is this headache disorder?",
     "options": [
       "Cluster headache",
@@ -8675,10 +8675,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-036",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient presents with progressive lower-extremity weakness, a distinct sensory level on the trunk, hyperreflexia/spasticity below the level, a Babinski sign, and urinary retention/incontinence over hours to days. Which spinal cord emergency must be evaluated urgently with MRI?",
     "options": [
       "Acute spinal cord compression (or acute transverse myelopathy)",
@@ -8691,10 +8691,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-037",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient has a known history of tonic-clonic seizures and presents with a brief, sudden staring spell lasting ~10 seconds with unresponsiveness, subtle eyelid fluttering, and immediate return to baseline activity without a postictal state, with a 3-Hz spike-and-wave discharge on EEG. Which seizure type is described?",
     "options": [
       "Typical absence seizure",
@@ -8707,10 +8707,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-038",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with bilateral action/postural tremor of the hands and arms (worse when holding a cup or writing, improving with small amounts of alcohol or rest) that has been present for years and has a positive family history, without bradykinesia or rigidity. What is the most likely diagnosis?",
     "options": [
       "Essential tremor",
@@ -8723,10 +8723,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-039",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with pain, tingling, and numbness (paresthesias) in the thumb, index, middle, and radial half of the ring finger—often waking the patient at night or worsening with wrist flexion/driving—with positive Tinel or Phalen maneuvers and thenar atrophy in advanced cases. Which nerve is compressed?",
     "options": [
       "Median nerve at the carpal tunnel (carpal tunnel syndrome)",
@@ -8739,10 +8739,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-neuro-040",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Neurology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient sustains a minor head trauma or fall weeks ago and develops gradually worsening headache, personality changes, gait unsteadiness, and fluctuating drowsiness. Non-contrast head CT shows a crescent-shaped extra-axial collection crossing suture lines. What is the diagnosis?",
     "options": [
       "Subdural hematoma (subacute or chronic)",
@@ -8755,10 +8755,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-021",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "hard",
+    "difficulty": "Advanced",
     "question": "A hospitalized older patient develops acute confusion, fluctuating attention and awareness over hours, visual hallucinations, and a disorganized sleep-wake cycle 2 days after hip surgery and starting opioids. Which condition is most likely?",
     "options": [
       "Delirium",
@@ -8771,10 +8771,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-022",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient with bipolar disorder taking long-term lithium develops fine hand tremor, polyuria/polydipsia, and hypothyroidism, and later presents with coarse tremor, ataxia, dysarthria, confusion, and vomiting after starting a thiazide diuretic and becoming dehydrated. What is the primary concern?",
     "options": [
       "Lithium toxicity (precipitated by reduced renal lithium clearance from dehydration or diuretics/NSAIDs/ACE inhibitors)",
@@ -8787,10 +8787,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-023",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "hard",
+    "difficulty": "Advanced",
     "question": "A patient taking a selective serotonin reuptake inhibitor (SSRI) has linezolid or a monoamine oxidase inhibitor (MAOI) added and develops agitation, confusion, diaphoresis, tachycardia, hyperreflexia, clonus (especially inducible/ocular clonus), and myoclonus. Which toxic syndrome is present?",
     "options": [
       "Serotonin syndrome",
@@ -8803,10 +8803,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-024",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "hard",
+    "difficulty": "Advanced",
     "question": "A patient started recently on a high-potency typical antipsychotic (such as haloperidol) develops high fever (40.1°C), generalized severe 'lead-pipe' muscle rigidity, altered mental status, autonomic instability (tachycardia, labile blood pressure), elevated serum creatine kinase, and leukocytosis. What is the diagnosis?",
     "options": [
       "Neuroleptic malignant syndrome (NMS)",
@@ -8819,10 +8819,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-025",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient with chronic alcohol use abruptly stops drinking after heavy daily intake and presents 36 hours later with tremor, anxiety, agitation, diaphoresis, tachycardia, hypertension, and vomiting. Which medication class is first-line to prevent or treat moderate-to-severe alcohol withdrawal and withdrawal seizures/delirium tremens?",
     "options": [
       "Benzodiazepines (such as lorazepam or chlordiazepoxide/diazepam per clinical status and hepatic function), alongside thiamine supplementation",
@@ -8835,10 +8835,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-026",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with persistent excessive worry across multiple domains (work, health, finances, family) on most days for at least 6 months, accompanied by restlessness, muscle tension, irritability, fatigue, and sleep disturbance. What is the diagnosis?",
     "options": [
       "Generalized anxiety disorder (GAD)",
@@ -8851,10 +8851,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-027",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient with treatment-resistant schizophrenia who has not responded adequately to at least two adequate trials of different antipsychotic medications—or who has persistent severe suicidal behavior—is evaluated for clozapine. Which hematologic adverse effect requires mandatory regular absolute neutrophil count (ANC) monitoring?",
     "options": [
       "Severe neutropenia / agranulocytosis (alongside risks of myocarditis, metabolic effects, and seizures)",
@@ -8867,10 +8867,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-028",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A young woman has a markedly low body weight (BMI 15.8 kg/m2), an intense fear of gaining weight or becoming fat, persistent behaviors that interfere with weight gain, and a disturbed perception of her body shape/weight. What is the diagnosis?",
     "options": [
       "Anorexia nervosa",
@@ -8883,10 +8883,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-029",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient has recurrent episodes of eating an unusually large amount of food in a discrete period with a sense of lack of control, followed by recurrent inappropriate compensatory behaviors (such as self-induced vomiting, laxative misuse, or excessive exercise) at least once a week for 3 months, while maintaining a normal or higher body weight. What is the diagnosis?",
     "options": [
       "Bulimia nervosa",
@@ -8899,10 +8899,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-030",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with persistent depressed mood most of the day, for more days than not, for at least 2 years in adults (or 1 year in children/adolescents), with poor appetite or overeating, insomnia or hypersomnia, low energy, low self-esteem, and poor concentration, without ever having a manic or hypomanic episode. What is this chronic mood condition?",
     "options": [
       "Persistent depressive disorder (dysthymia)",
@@ -8915,10 +8915,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-031",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient with a history of major depressive episodes experiences a distinct period of elevated, expansive, or irritable mood and increased energy/activity lasting at least 4 consecutive days (without marked impairment requiring hospitalization or psychosis), alongside prior major depression. Which diagnosis fits best?",
     "options": [
       "Bipolar II disorder (hypomanic episode plus major depressive episode(s))",
@@ -8931,10 +8931,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-032",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "When evaluating a patient who expresses hopelessness and thoughts of self-harm or suicide during a clinical interview, what is an essential clinical principle?",
     "options": [
       "Directly and compassionately assess suicidal ideation, intent, plan, access to lethal means, and protective/risk factors, and implement appropriate safety planning and level of care",
@@ -8947,10 +8947,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-033",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A young adult presents with an intense, persistent fear of social situations or scrutiny by others (such as speaking in public, eating in front of others, or meeting new people), fearing embarrassment or humiliation and avoiding these situations for over 6 months. What is the most likely diagnosis?",
     "options": [
       "Social anxiety disorder (social phobia)",
@@ -8963,10 +8963,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-034",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient has persistent distressing somatic symptoms (such as pain, fatigue, or gastrointestinal discomfort) accompanied by excessive thoughts, feelings, or behaviors related to those symptoms—spending disproportionate time and energy worrying about their health/symptoms—even when medical evaluation does not explain severe impairment. Which diagnosis fits best?",
     "options": [
       "Somatic symptom disorder",
@@ -8979,10 +8979,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-035",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents after a stressful life event with sudden onset of acute blindness or leg paralysis that is incompatible with neuroanatomical pathways and inconsistent on examination, without feigning or malingering and not better explained by a medical or neurologic disorder. What is this condition?",
     "options": [
       "Functional neurological symptom disorder (conversion disorder)",
@@ -8995,10 +8995,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-036",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient has a pervasive pattern of instability in interpersonal relationships, self-image, and affects, along with marked impulsivity, fear of abandonment, chronic feelings of emptiness, and recurrent suicidal gestures or self-harm beginning by early adulthood. Which personality disorder is most closely associated with this presentation?",
     "options": [
       "Borderline personality disorder",
@@ -9011,10 +9011,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-037",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient has a lifelong pattern of preoccupation with orderliness, perfectionism, and mental/interpersonal control at the expense of flexibility, openness, and efficiency—such as excessive list-making, rigidity, and difficulty delegating tasks—without intrusive ego-dystonic obsessions or compulsions. Which personality disorder is described?",
     "options": [
       "Obsessive-compulsive personality disorder (OCPD)",
@@ -9027,10 +9027,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-038",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient with opioid use disorder presents in acute opioid withdrawal with piloerection ('gooseflesh'), yawning, lacrimation, rhinorrhea, myalgias, abdominal cramping, nausea/diarrhea, dilated pupils (mydriasis), and anxiety. Which medication is commonly used both for managing opioid withdrawal and long-term maintenance treatment of opioid use disorder?",
     "options": [
       "Buprenorphine (partial opioid agonist) or methadone (full opioid agonist) (with naltrexone used after detoxification for relapse prevention in appropriate patients)",
@@ -9043,10 +9043,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-039",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "hard",
+    "difficulty": "Advanced",
     "question": "A patient is brought to the emergency department after an acute opioid overdose with pinpoint (miotic) pupils, bradypnea/respiratory depression, and stupor/coma. Which immediate antagonist reverses life-threatening opioid respiratory depression?",
     "options": [
       "Naloxone (intravenous, intramuscular, or intranasal opioid antagonist)",
@@ -9059,10 +9059,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-psych-040",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Psychiatry",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient with major depressive disorder is started on a selective serotonin reuptake inhibitor (SSRI, such as sertraline or escitalopram). How long does it typically take for meaningful antidepressant clinical improvement to begin?",
     "options": [
       "Approximately 2 to 4 weeks (with full benefit often taking 6–8 weeks or more), though early side effects or activation can appear sooner",
@@ -9075,10 +9075,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-026",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with well-demarcated erythematous plaques covered with thick silvery-white scales on the extensor surfaces of the elbows and knees, scalp, and sacrum, along with nail pitting and 'oil drop' discoloration. Which diagnosis is most likely?",
     "options": [
       "Plaque psoriasis",
@@ -9091,10 +9091,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-027",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A young adult with a personal and family history of asthma and allergic rhinitis presents with intensely pruritic erythematous plaques in the antecubital and popliteal fossae with dry skin (xerosis). Which chronic inflammatory skin disease is most likely?",
     "options": [
       "Atopic dermatitis",
@@ -9107,10 +9107,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-028",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient develops an intensely pruritic, erythematous, vesicular rash with oozing and crusting on the dorsal hands and wrists 48 hours after gardening and handling poison ivy or a new metal watch/jewelry. Which diagnosis is most likely?",
     "options": [
       "Allergic contact dermatitis (type IV delayed hypersensitivity reaction)",
@@ -9123,10 +9123,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-029",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with an annular (ring-shaped), pruritic, scaly erythematous plaque on the trunk or extremity with central clearing and an advancing active scaly border. Potassium hydroxide (KOH) preparation of skin scrapings shows branching septate hyphae. What is the diagnosis?",
     "options": [
       "Tinea corporis (superficial dermatophyte infection)",
@@ -9139,10 +9139,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-030",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with asymptomatic or mildly pruritic hypo- or hyperpigmented macules and fine scales on the upper chest, back, and shoulders that become more noticeable in summer; KOH microscopy shows short hyphae and yeast clusters ('spaghetti and meatballs' appearance). What is the diagnosis?",
     "options": [
       "Pityriasis (tinea) versicolor",
@@ -9155,10 +9155,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-031",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with severe generalized pruritus that worsens markedly at night, with erythematous papules and excoriations in the finger webs, wrists, axillae, waistline, and buttocks, and close household contacts have similar itching. Linear burrows may be seen. What is the diagnosis and first-line topical treatment?",
     "options": [
       "Scabies (Sarcoptes scabiei infestation); topical permethrin 5% cream (applied from neck/jawline down, including under nails and skin folds, and treating close contacts)",
@@ -9171,10 +9171,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-032",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "Which clinical mnemonic criteria (ABCDE) are commonly taught to help identify pigmented lesions suspicious for cutaneous melanoma during skin examination?",
     "options": [
       "Asymmetry, Border irregularity, Color variation (multiple shades/colors), Diameter > 6 mm (though smaller melanomas occur), and Evolving size, shape, or color",
@@ -9187,10 +9187,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-033",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "An older fair-skinned patient with chronic sun exposure presents with a slow-growing, pearly papule or nodule with rolled borders and overlying telangiectasias on the nose or cheek that occasionally ulcerates and bleeds easily. Which skin malignancy is most common overall?",
     "options": [
       "Basal cell carcinoma (BCC)",
@@ -9203,10 +9203,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-034",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "An older patient with extensive chronic sun damage or a history of a non-healing burn/ulcer presents with a firm, hyperkeratotic or crusted erythematous nodule or plaque with central ulceration on sun-exposed skin (such as the dorsum of the hand, scalp, or lower lip). Which malignancy is described?",
     "options": [
       "Cutaneous squamous cell carcinoma (cSCC)",
@@ -9219,10 +9219,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-035",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with open and closed comedones ('blackheads' and 'whiteheads'), erythematous papules, and pustules across the face, upper chest, and back. Which topical retinoid is a cornerstone first-line agent for comedonal and inflammatory acne vulgaris?",
     "options": [
       "Topical retinoid (such as adapalene or tretinoin) (often combined with benzoyl peroxide and/or topical/oral antibiotics when inflammatory lesions are present)",
@@ -9235,10 +9235,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-036",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A middle-aged adult presents with central facial erythema, flushing, telangiectasias, and inflammatory papules/pustules on the cheeks, nose, chin, and forehead, triggered by heat, spicy foods, alcohol, or sun—without comedones. What is the diagnosis?",
     "options": [
       "Rosacea",
@@ -9251,10 +9251,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-037",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "An older adult presents with large, tense, fluid-filled bullae arising on erythematous or normal-appearing skin over the lower abdomen, inner thighs, and flexural creases, with intense pruritus and a negative Nikolsky sign. Direct immunofluorescence shows linear IgG and C3 along the dermoepidermal junction (basement membrane zone). What is the diagnosis?",
     "options": [
       "Bullous pemphigoid",
@@ -9267,10 +9267,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-038",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with painful oral mucosal erosions followed by flaccid blisters that rupture easily leaving raw erosions on the skin, with a positive Nikolsky sign (gentle lateral pressure slips the upper epidermis). Direct immunofluorescence shows a 'fishnet'/intercellular IgG and C3 pattern in the epidermis. What is the diagnosis?",
     "options": [
       "Pemphigus vulgaris",
@@ -9283,10 +9283,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-039",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with well-demarcated, depigmented ('milk-white') macules and patches with complete absence of melanocytes—commonly around the mouth, eyes, fingers, wrists, and genitalia—often associated with autoimmune conditions such as autoimmune thyroid disease. What is the diagnosis?",
     "options": [
       "Vitiligo",
@@ -9299,10 +9299,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-040",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with greasy erythematous plaques with yellowish scales in the nasolabial folds, eyebrows, glabella, and scalp (dandruff/seborrheic dermatitis). Which approach is commonly used to help manage seborrheic dermatitis?",
     "options": [
       "Antifungal shampoos/creams (such as ketoconazole or selenium sulfide) and short courses of low-potency topical corticosteroids or calcineurin inhibitors as needed",
@@ -9315,10 +9315,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-041",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with pruritic, purple/violaceous, polygonal, planar papules and plaques on the flexor wrists and ankles, white lacy streaks on the buccal mucosa (Wickham striae), and flat-topped papules. Which chronic inflammatory condition is described?",
     "options": [
       "Lichen planus",
@@ -9331,10 +9331,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-042",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A young adult develops a single oval salmon-colored scaly plaque ('herald patch') on the trunk, followed 1–2 weeks later by smaller oval scaly plaques distributed along cleavage/skin lines on the back ('Christmas tree' pattern), resolving spontaneously over ~6–10 weeks. What is the diagnosis?",
     "options": [
       "Pityriasis rosea",
@@ -9347,10 +9347,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-043",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A child presents around the nose or mouth with honey-colored crusted lesions and superficial erosions/vesicles. Which superficial bacterial skin infection is most likely?",
     "options": [
       "Impetigo (non-bullous impetigo—commonly caused by Staphylococcus aureus and/or Streptococcus pyogenes)",
@@ -9363,10 +9363,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-044",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with recurrent, well-demarcated, round/oval erythematous or violaceous plaques that recur at the exact same skin site within hours after taking a specific medication (such as an NSAID, sulfonamide, or antibiotic) and resolve with residual hyperpigmentation after stopping the drug. What is this reaction?",
     "options": [
       "Fixed drug eruption",
@@ -9379,10 +9379,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-045",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "hard",
+    "difficulty": "Advanced",
     "question": "A patient starts a new medication (such as an anticonvulsant, allopurinol, or sulfonamide) and develops fever, painful skin erythema/blistering with epidermal detachment affecting < 10% of body surface area (SJS) or > 30% of BSA (TEN), and prominent mucosal erosions (oral, ocular, genital). Which urgent action is required?",
     "options": [
       "Immediate permanent discontinuation of the suspected offending drug(s) and urgent burn/intensive care or specialized inpatient management for Stevens-Johnson syndrome / toxic epidermal necrolysis (SJS/TEN)",
@@ -9395,10 +9395,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-046",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with multiple well-demarcated, 'stuck-on' appearing, hyperkeratotic or pigmented papules/plaques with a velvety or waxy surface on the trunk and face, with no malignant potential. What is this benign epidermal lesion?",
     "options": [
       "Seborrheic keratosis",
@@ -9411,10 +9411,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-047",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A fair-skinned patient with chronic sun exposure presents with rough, scaly erythematous macules or papules ('sandpaper-like' texture) on sun-exposed areas such as the face, bald scalp, or forearms. Why are actinic keratoses clinically important?",
     "options": [
       "They are premalignant lesions on chronically sun-damaged skin that carry a risk of progressing to cutaneous squamous cell carcinoma",
@@ -9427,10 +9427,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-048",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with sudden-onset, well-demarcated, round or oval patches of complete hair loss on the scalp without scarring or scaling, sometimes showing 'exclamation-mark' hairs at the periphery. Which autoimmune hair condition is most likely?",
     "options": [
       "Alopecia areata",
@@ -9443,10 +9443,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-049",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with tender, erythematous subcutaneous nodules typically located symmetrically on the anterior shins (pretibial area), without ulceration, accompanied by fever or arthralgias—associated with infections (such as streptococcal), sarcoidosis, IBD, or medications. What is this condition?",
     "options": [
       "Erythema nodosum (panniculitis)",
@@ -9459,10 +9459,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-derm-050",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Dermatology",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with fleeting, raised, erythematous, pruritic wheals (hives) that individual lesions typically resolve within less than 24 hours without leaving residual bruising/scarring, sometimes accompanied by deeper swelling (angioedema). What is this condition?",
     "options": [
       "Urticaria (hives)",
@@ -9475,10 +9475,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-021",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 4-week-old full-term infant presents with non-bilious, projectile vomiting immediately after feeds, persistent hunger, visible left-to-right gastric peristalsis on the abdomen, and a palpable 'olive'-shaped mass in the right upper quadrant, with hypochloremic, hypokalemic metabolic alkalosis. What is the diagnosis?",
     "options": [
       "Hypertrophic pyloric stenosis",
@@ -9491,10 +9491,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-022",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "An 8-month-old infant presents with sudden episodes of severe, colicky abdominal pain drawing the legs up every 15–20 minutes, vomiting, lethargy, and later 'currant jelly' stools (blood and mucus), with a sausage-shaped mass in the right upper/mid abdomen. Which pediatric abdominal emergency must be evaluated urgently?",
     "options": [
       "Intussusception",
@@ -9507,10 +9507,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-023",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "hard",
+    "difficulty": "Advanced",
     "question": "A 3-year-old child presents with bloody diarrhea, abdominal cramping, pallor, oliguria, and petechiae 5 days after eating undercooked beef. Labs show hemolytic anemia with schistocytes, thrombocytopenia, and acute kidney injury. Which post-infectious syndrome is described?",
     "options": [
       "Hemolytic uremic syndrome (HUS) (commonly Shiga toxin-producing E. coli O157:H7–associated)",
@@ -9523,10 +9523,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-024",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 2-year-old child with a history of simple febrile seizures develops a single generalized tonic-clonic seizure lasting 3 minutes during a febrile viral illness (temperature 39.1°C), with normal neurological examination and prompt return to baseline. What is typical regarding simple febrile seizures?",
     "options": [
       "They are generalized, last < 15 minutes, do not recur within 24 hours during the same febrile illness, occur in children typically aged 6 months to 5 years without CNS infection, and generally have an excellent prognosis without daily antiseizure therapy",
@@ -9539,10 +9539,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-025",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 3-year-old child presents with 4 days of fever, ear tugging/irritability, and a bulging, erythematous tympanic membrane with decreased mobility on pneumatic otoscopy. Which diagnosis is most likely?",
     "options": [
       "Acute otitis media (AOM)",
@@ -9555,10 +9555,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-026",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 7-year-old child presents with acute sore throat, fever, tonsillar exudates, tender anterior cervical lymphadenopathy, and absence of cough, with a positive rapid antigen detection test (RADT) or throat culture for Group A Streptococcus. Which antibiotic is first-line to treat streptococcal pharyngitis and prevent acute rheumatic fever?",
     "options": [
       "Penicillin V or amoxicillin (a 10-day course)",
@@ -9571,10 +9571,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-027",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 14-month-old toddler who drinks large amounts of cow's milk from a bottle and eats few iron-rich solids is found to have pallor, hemoglobin 8.4 g/dL, MCV 64 fL, low ferritin, and elevated RDW. Which preventive/nutritional measure helps reduce iron-deficiency anemia in toddlers?",
     "options": [
       "Limiting cow's milk intake (generally to <= 16–24 oz/day after 12 months of age), transitioning from bottle to cup, and offering iron-rich foods (such as meats, beans, or iron-fortified foods) plus iron supplementation when deficient",
@@ -9587,10 +9587,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-028",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "easy",
+    "difficulty": "Basic",
     "question": "At what approximate developmental age do most typically developing infants sit independently without support and transfer objects from one hand to the other?",
     "options": [
       "Around 6 to 9 months of age",
@@ -9603,10 +9603,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-029",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 5-year-old child with persistent asthma uses a short-acting beta-agonist (SABA) inhaler 4 times a week for daytime wheezing/cough and wakes up with cough twice a month. What does frequent rescue inhaler use suggest about asthma control?",
     "options": [
       "Asthma is not well controlled; controller therapy (typically a low-dose inhaled corticosteroid, ICS) and trigger/inhaler-technique review should be evaluated per asthma guidelines",
@@ -9619,10 +9619,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-030",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 4-year-old child presents with 3 weeks of fatigue, pallor, bruising/petechiae, bone/joint pain, hepatosplenomegaly, and lymphadenopathy. CBC shows anemia, thrombocytopenia, and markedly elevated or abnormal white count with circulating lymphoblasts on smear. Which pediatric malignancy is most common in children?",
     "options": [
       "Acute lymphoblastic leukemia (ALL)",
@@ -9635,10 +9635,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-031",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 2-year-old child presents with fever, dysuria, foul-smelling urine, and irritability. Urinalysis shows positive leukocyte esterase and nitrites, and a properly collected urine culture grows > 50,000 CFU/mL of Escherichia coli. Why is renal and bladder ultrasound (RBUS) often considered after a first febrile UTI in young children (< 2 years)?",
     "options": [
       "To evaluate for underlying structural/anatomic abnormalities such as hydronephrosis or obstruction",
@@ -9651,10 +9651,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-032",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A newborn at 12 hours of life develops tachypnea, grunting, nasal flaring, and intercostal retractions shortly after birth, with chest radiograph showing diffuse reticulogranular ('ground-glass') opacities and air bronchograms, most commonly in a preterm infant. Which neonatal respiratory condition is described?",
     "options": [
       "Neonatal respiratory distress syndrome (RDS / surfactant deficiency)",
@@ -9667,10 +9667,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-033",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 6-week-old infant presents with prolonged unconjugated jaundice, pale/acholic stools, dark urine, and hepatomegaly. Which hepatobiliary emergency in infancy must be evaluated urgently (such as with hepatobiliary scintigraphy/HIDA scan, liver function tests, and cholangiography/biopsy) to allow timely surgical intervention before cirrhosis develops?",
     "options": [
       "Biliary atresia",
@@ -9683,10 +9683,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-034",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 9-year-old boy presents 2 weeks after a Group A streptococcal skin/throat infection with periorbital edema, gross hematuria ('cola-colored' urine), hypertension, oliguria, and low serum C3 complement. Which acute glomerular disorder is most likely?",
     "options": [
       "Acute post-streptococcal glomerulonephritis (APSGN)",
@@ -9699,10 +9699,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-035",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 4-year-old child presents with marked generalized edema (periorbital puffiness in the morning, sacral/lower-extremity edema, and ascites) without gross hematuria or significant hypertension. Urinalysis shows heavy proteinuria, and labs reveal hypoalbuminemia and hyperlipidemia. Which condition is most common in this age group?",
     "options": [
       "Minimal change disease (idiopathic nephrotic syndrome)",
@@ -9715,10 +9715,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-036",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 5-year-old child presents with a 3-week history of polyuria, polydipsia, nocturia/new-onset bedwetting, and unintentional weight loss, and is brought in lethargic with deep rapid breathing (Kussmaul respirations) and fruity breath. Point-of-care glucose is 430 mg/dL with ketonuria and metabolic acidosis. What is the diagnosis?",
     "options": [
       "Diabetic ketoacidosis (DKA) (often the initial presentation of type 1 diabetes in children)",
@@ -9731,10 +9731,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-037",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 2-month-old infant presents with 2 weeks of paroxysmal coughing fits ending in a high-pitched inspiratory 'whoop' and post-tussive emesis, with normal inter-paroxysmal appearance and afebrile course. Which bacterial respiratory infection is suspected?",
     "options": [
       "Pertussis (whooping cough, caused by Bordetella pertussis)",
@@ -9747,10 +9747,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-038",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 4-year-old child presents with 4 days of high fever (39.6°C) that abruptly resolves on day 4, followed immediately by a blanching maculopapular rash starting on the trunk and spreading to the neck/extremities while the child appears well. Which viral exanthem is described?",
     "options": [
       "Roseola infantum (exanthem subitum, commonly caused by human herpesvirus 6 [HHV-6])",
@@ -9763,10 +9763,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-039",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 5-year-old child presents with fever, painful oral vesicles/ulcers on the tongue and buccal mucosa, and tender vesicles/macules on the palms of the hands and soles of the feet. Which viral illness is most likely?",
     "options": [
       "Hand, foot, and mouth disease (most commonly coxsackievirus A16 or enterovirus 71)",
@@ -9779,10 +9779,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-peds-040",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Pediatrics",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A 7-year-old child presents with bright red, confluent erythematous cheeks ('slapped cheek' appearance) followed by a lacy reticular rash on the trunk and limbs, and a parent who is pregnant asks whether this poses a fetal risk if caused by parvovirus B19. What is a key clinical consideration?",
     "options": [
       "Erythema infectiosum (fifth disease, parvovirus B19) can cause transient red-cell aplasia in hemolytic anemias and, in pregnant contacts, fetal anemia or hydrops fetalis, warranting evaluation/monitoring if exposed during pregnancy",
@@ -9795,10 +9795,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-021",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "Two days after spinal anesthesia, a patient develops a severe frontal/occipital headache that worsens markedly within minutes of sitting or standing upright and improves significantly when lying flat, sometimes accompanied by neck stiffness, nausea, tinnitus, or diplopia. What is the diagnosis?",
     "options": [
       "Post-dural puncture headache (PDPH)",
@@ -9811,10 +9811,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-022",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "hard",
+    "difficulty": "Advanced",
     "question": "During a peripheral nerve block or inadvertent intravascular injection of a local anesthetic (such as bupivacaine or lidocaine), a patient develops perioral numbness, metallic taste, tinnitus, agitation/seizures, or ventricular arrhythmias/cardiac arrest. Which rescue therapy is administered alongside airway/resuscitation measures for Local Anesthetic Systemic Toxicity (LAST)?",
     "options": [
       "Intravenous 20% lipid emulsion therapy",
@@ -9827,10 +9827,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-023",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient with severe opioid-induced respiratory depression and unresponsiveness in the post-anesthesia care unit (PACU) is given naloxone. Which clinical point should be kept in mind when titrating naloxone after surgery?",
     "options": [
       "Titrate carefully to reverse life-threatening respiratory depression while avoiding abrupt complete opioid reversal that can trigger severe rebound pain, sympathetic surge/hypertension, pulmonary edema, or arrhythmias, and monitor for re-sedation",
@@ -9843,10 +9843,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-024",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "Why are fasting (NPO) guidelines prior to elective general anesthesia or deep sedation important?",
     "options": [
       "To reduce gastric volume and aspiration risk of gastric contents into the lungs during induction/airway instrumentation when protective airway reflexes are blunted",
@@ -9859,10 +9859,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-025",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient undergoing general anesthesia develops a sudden drop in oxygen saturation (SpO2), absent or markedly diminished breath sounds and chest movement on the left side, tracheal deviation to the right, distended neck veins, and hypotension shortly after central venous catheter placement or positive-pressure ventilation. Which immediate life-threatening complication must be treated urgently?",
     "options": [
       "Tension pneumothorax—requiring immediate decompression (needle/finger thoracostomy followed by tube thoracostomy)",
@@ -9875,10 +9875,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-026",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "Which standard monitors are part of basic intra-operative monitoring during general anesthesia or moderate/deep sedation?",
     "options": [
       "Continuous pulse oximetry (SpO2), electrocardiography (ECG), non-invasive blood pressure (NIBP), and capnography (ETCO2, especially for endotracheal intubation/airway confirmation and ventilation monitoring), plus temperature monitoring when indicated",
@@ -9891,10 +9891,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-027",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient with a history of postoperative nausea and vomiting (PONV), motion sickness, non-smoking status, and planned postoperative opioid analgesia is scheduled for laparoscopic surgery. Why is multimodal PONV prophylaxis often used in higher-risk patients?",
     "options": [
       "Combining agents from different pharmacologic classes (such as a 5-HT3 antagonist like ondansetron, dexamethasone, or a dopamine/NK1 antagonist) plus minimizing volatile/opioid triggers provides additive antiemetic benefit",
@@ -9907,10 +9907,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-028",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient has a known severe IgE-mediated allergy to neuromuscular blockers or latex and develops sudden bronchospasm, wheezing, flushing/urticaria, and profound hypotension during induction of anesthesia. Which medication is the first-line treatment for anaphylaxis?",
     "options": [
       "Epinephrine (adrenaline) administered promptly—typically IM for out-of-hospital/initial anaphylaxis or titrated IV in monitored/refractory perioperative shock alongside airway/oxygen and IV fluids",
@@ -9923,10 +9923,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-029",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient receiving procedural sedation with midazolam becomes somnolent with hypoventilation and oxygen desaturation. Which specific benzodiazepine receptor antagonist reverses benzodiazepine-induced sedation/respiratory depression?",
     "options": [
       "Flumazenil",
@@ -9939,10 +9939,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-030",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "Why is multimodal analgesia (combining non-opioid analgesics such as acetaminophen and/or NSAIDs when not contraindicated, regional/local anesthesia techniques, and targeted opioids only when needed) favored in contemporary perioperative pain management?",
     "options": [
       "It provides effective pain relief across complementary mechanisms while reducing total opioid requirement and opioid-related adverse effects such as respiratory depression, ileus, and sedation",
@@ -9955,10 +9955,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-031",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "During endotracheal intubation in general anesthesia, which finding is the most reliable confirmation of correct endotracheal tube placement in the trachea rather than the esophagus?",
     "options": [
       "Sustained waveform capnography (presence of end-tidal CO2 across multiple breaths) along with clinical signs such as bilateral chest rise, equal breath sounds, and absence of gastric insufflation",
@@ -9971,10 +9971,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-032",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient with obstructive sleep apnea (OSA) is scheduled for surgery. What is a key perioperative safety consideration for patients with known or suspected OSA?",
     "options": [
       "Heightened sensitivity to sedatives and opioids (increasing risk of airway obstruction and respiratory depression), making careful airway planning, multimodal opioid-sparing analgesia, and appropriate postoperative monitoring important",
@@ -9987,10 +9987,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-033",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient receives a non-depolarizing neuromuscular blocker (such as cisatracurium or rocuronium) and is reversed at the end of surgery using neostigmine. Why is an antimuscarinic agent (such as glycopyrrolate or atropine) co-administered with neostigmine?",
     "options": [
       "To block muscarinic acetylcholine receptor side effects of neostigmine-induced excess acetylcholine—such as bradycardia, bronchospasm, and excessive secretions—while preserving nicotinic reversal at the neuromuscular junction",
@@ -10003,10 +10003,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-034",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient with coronary artery disease and a recent drug-eluting stent placed 3 weeks ago is scheduled for elective non-cardiac surgery. Why is premature interruption of dual antiplatelet therapy (DAPT) within the first weeks after stent placement dangerous?",
     "options": [
       "Premature discontinuation markedly increases the risk of acute stent thrombosis, which frequently causes myocardial infarction or death",
@@ -10019,10 +10019,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-035",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient with longstanding hypothyroidism is undergoing urgent surgery. Which perioperative physiological change can occur in significant untreated or severe hypothyroidism?",
     "options": [
       "Decreased basal metabolic rate, reduced cardiac output/contractility and baroreceptor responsiveness, blunted ventilatory drive to hypoxia/hypercapnia, impaired drug metabolism/clearance, and increased sensitivity to sedatives and opioids",
@@ -10035,10 +10035,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-036",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient taking chronic daily systemic corticosteroids (such as prednisone >= 5–10 mg/day for several weeks or more) is presenting for surgery. Why is adrenal insufficiency / stress-dose steroid coverage considered in relevant surgical scenarios?",
     "options": [
       "Chronic exogenous glucocorticoids can suppress the hypothalamic-pituitary-adrenal (HPA) axis, impairing the cortisol stress response to surgical trauma and risking refractory perioperative hypotension/adrenal crisis",
@@ -10051,10 +10051,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-037",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient develops shivering, vasoconstriction, and core temperature of 35.2°C during a prolonged abdominal operation in a cool operating room. Why is maintaining normothermia (core temperature >= 36°C) during surgery important?",
     "options": [
       "Perioperative hypothermia can increase surgical site infection risk, impair coagulation/platelet function and increase blood loss, prolong anesthetic/neuromuscular drug metabolism, and provoke shivering/sympathetic stress",
@@ -10067,10 +10067,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-038",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "During general anesthesia, a patient's oxygen saturation drops abruptly while end-tidal CO2 waveform suddenly disappears or drops sharply right after endotracheal tube manipulation. Which critical airway problem must be ruled out immediately?",
     "options": [
       "Esophageal intubation or accidental endotracheal tube dislodgement/extubation (or circuit disconnection/obstruction)",
@@ -10083,10 +10083,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-039",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "Which induction agent is commonly used for rapid intravenous induction of general anesthesia and procedural sedation, known for fast onset and rapid recovery, though it can cause dose-dependent hypotension and vasodilation?",
     "options": [
       "Propofol",
@@ -10099,10 +10099,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-040",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "Which anesthetic/analgesic agent produces 'dissociative anesthesia'—preserving airway reflexes and sympathetic tone/blood pressure better than many other agents in selected trauma or hemodynamically unstable situations, while sometimes causing emergence phenomena/hallucinations?",
     "options": [
       "Ketamine",
@@ -10115,10 +10115,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-041",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "Why is adding epinephrine (often 1:200,000) to certain local anesthetic solutions used in selected regional or local blocks?",
     "options": [
       "Local vasoconstriction slows systemic absorption of the local anesthetic, prolonging block duration, reducing peak plasma levels/systemic toxicity risk, and helping limit local bleeding (with appropriate site-specific judgment)",
@@ -10131,10 +10131,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-042",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with severe acute pain after surgery and is prescribed patient-controlled analgesia (PCA) with an intravenous opioid. What is a core safety principle of opioid PCA?",
     "options": [
       "Only the patient themselves presses the PCA demand button (never family members or staff), alongside lock-out intervals, dose limits, and respiratory/sedation monitoring",
@@ -10147,10 +10147,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-043",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient with severe aortic stenosis is scheduled for non-cardiac surgery. Which hemodynamic goal is particularly important during anesthesia in severe aortic stenosis?",
     "options": [
       "Maintaining sinus rhythm, adequate intravascular volume/preload, and systemic vascular resistance while avoiding abrupt hypotension or marked tachycardia that can compromise coronary perfusion and cardiac output",
@@ -10163,10 +10163,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-044",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient with a history of chronic heavy alcohol use or cirrhosis is undergoing anesthesia. How can chronic alcohol use or hepatic impairment affect perioperative anesthesia care?",
     "options": [
       "It can alter drug metabolism/protein binding, cross-tolerance/sensitivity to sedatives and anesthetics, coagulation/bleeding risk, nutritional/thiamine status, and risk of alcohol withdrawal",
@@ -10179,10 +10179,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-045",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient presents with upper airway stridor, hoarseness, and respiratory distress shortly after extubation following thyroid or neck surgery. Which urgent post-extubation complication must be ruled out immediately?",
     "options": [
       "Post-extubation airway compromise—such as laryngeal edema, recurrent laryngeal nerve injury/vocal cord dysfunction, or expanding neck hematoma compressing the airway",
@@ -10195,10 +10195,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-046",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "Why is quantitative or qualitative neuromuscular monitoring (such as train-of-four [TOF] monitoring) important when non-depolarizing neuromuscular blocking drugs are used during anesthesia?",
     "options": [
       "To guide dosing, verify adequate recovery of neuromuscular function before extubation, and reduce the risk of residual neuromuscular weakness and postoperative respiratory complications",
@@ -10211,10 +10211,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-047",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A pregnant patient at 38 weeks gestation is undergoing cesarean delivery under spinal anesthesia and becomes hypotensive and nauseous while lying flat supine. Which simple positioning maneuver helps relieve aortocaval compression?",
     "options": [
       "Left uterine displacement (such as tilting the table/pelvis to the left or using a wedge under the right hip) alongside hemodynamic support as indicated",
@@ -10227,10 +10227,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-anes-048",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
     "specialty": "Anesthesia",
-    "difficulty": "medium",
+    "difficulty": "Intermediate",
     "question": "A patient in the PACU has agitation, confusion, hypoxemia (SpO2 86%), and tachycardia after general anesthesia. What is a key first step when evaluating postoperative agitation or delirium?",
     "options": [
       "Rule out life-threatening physiological causes first—especially hypoxia, hypercapnia/airway obstruction, hypotension, hypoglycemia, urinary retention, or uncontrolled pain—before attributing agitation solely to emergence delirium",
@@ -10243,10 +10243,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-015",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with suspected septic shock presents with hypotension (BP 78/44 mmHg despite an initial fluid bolus), tachycardia, warm extremities or mottled skin, lactate 4.2 mmol/L, and a likely pneumonia source. Which bundle components are prioritized early in sepsis and septic shock management?",
     "options": [
       "Prompt blood/relevant cultures before antibiotics (without delaying antimicrobials), early administration of broad-spectrum intravenous antimicrobials, intravenous crystalloid resuscitation for hypoperfusion, and norepinephrine as first-line vasopressor if hypotension persists despite fluids",
@@ -10259,10 +10259,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-016",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient is brought to the emergency department 45 minutes after ingesting a large unknown quantity of acetaminophen (paracetamol) tablets. Why is obtaining a serum acetaminophen level at >= 4 hours post-ingestion (and starting N-acetylcysteine [NAC] promptly when indicated) critical?",
     "options": [
       "Acetaminophen overdose can cause severe, potentially fatal centrilobular hepatic necrosis; serum levels plotted on the Rumack-Matthew nomogram at >= 4 hours help guide NAC therapy, which prevents or limits hepatotoxicity when started early",
@@ -10275,10 +10275,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-017",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A farm worker presents after exposure to organophosphate pesticides with pinpoint (miotic) pupils, profuse bronchorrhea and wheezing/bronchospasm, lacrimation, salivation, diaphoresis, urination, diarrhea, and muscle fasciculations/weakness. Which immediate antidote combination is used alongside airway/oxygenation and decontamination?",
     "options": [
       "Atropine (to reverse muscarinic effects such as bronchorrhea and bradycardia/bronchospasm) plus pralidoxime (2-PAM, to regenerate acetylcholinesterase), along with removing contaminated clothing and washing skin",
@@ -10291,10 +10291,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-018",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "Several family members are rescued from a closed room with a malfunctioning gas heater or generator and present with headache, dizziness, nausea, confusion, and cherry-red or normal skin without cyanosis, with pulse oximetry reading near normal or falsely reassuring despite tissue hypoxia. Which initial treatment is indicated?",
     "options": [
       "High-flow 100% oxygen (via non-rebreather mask or mechanical ventilation) immediately—and evaluating for hyperbaric oxygen therapy in severe carbon monoxide (CO) poisoning (such as loss of consciousness, neurological deficits, severe acidosis/high COHb, or pregnancy)",
@@ -10307,10 +10307,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-019",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents to the emergency department with fever (39.7°C), severe headache, stiff neck (nuchal rigidity), and altered mental status. Why is prompt empiric antimicrobial therapy (plus dexamethasone when indicated in suspected bacterial meningitis) initiated urgently without waiting hours for imaging/LP if lumbar puncture is delayed?",
     "options": [
       "Delaying antibiotics in suspected acute bacterial meningitis increases mortality and neurologic morbidity; empiric IV antibiotics (and dexamethasone when indicated) should be started immediately, with blood cultures drawn promptly",
@@ -10323,10 +10323,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-020",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with known type 1 diabetes is found confused, diaphoretic, shaky, and slurring words with a point-of-care blood glucose of 38 mg/dL, and is unable to swallow safely. Which immediate treatment is given in the emergency setting?",
     "options": [
       "Intravenous dextrose (such as D50W or D10W per protocol) if IV access is available, or intramuscular/intranasal glucagon if IV access is not immediately available, followed by repeat glucose checks and oral carbohydrates once awake and able to swallow safely",
@@ -10339,10 +10339,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-021",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A patient presents to the emergency department with a severe headache, blurred vision, chest pain/dyspnea, and blood pressure of 224/128 mmHg with evidence of acute end-organ injury (such as papilledema/retinopathy, acute pulmonary edema, acute coronary ischemia, or acute kidney injury/encephalopathy). Which distinction defines a hypertensive emergency?",
     "options": [
       "Severely elevated blood pressure accompanied by acute or progressing target-organ damage, requiring controlled IV antihypertensive titration in a monitored setting rather than abrupt uncontrolled drops that could cause ischemia",
@@ -10355,10 +10355,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-022",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with sudden-onset severe, tearing/ripping chest pain radiating to the back/interscapular area, asymmetric arm blood pressures or pulse deficit, and mediastinal widening on chest radiograph. Which life-threatening aortic emergency must be diagnosed rapidly with CT angiography (CTA)?",
     "options": [
       "Acute aortic dissection",
@@ -10371,10 +10371,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-023",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with sudden pleuritic chest pain, dyspnea, tachypnea, tachycardia, and hypoxia a week after lower-extremity orthopedic surgery or a long flight, with a Wells score indicating high probability of pulmonary embolism (PE). Which diagnostic and management approach fits a hemodynamically stable patient with high PE probability?",
     "options": [
       "Prompt CT pulmonary angiography (CTPA) (or V/Q scan if CTPA is contraindicated/unsuitable) and initiating anticoagulation promptly when clinical suspicion is high and bleeding risk allows",
@@ -10387,10 +10387,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-024",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with end-stage renal disease who missed dialysis sessions presents with generalized weakness, paresthesias, and an ECG showing peaked T waves, widened QRS complexes, and sine-wave pattern with serum potassium 6.8 mEq/L. Which medication is given immediately to stabilize the cardiac membrane?",
     "options": [
       "Intravenous calcium (calcium gluconate or calcium chloride)",
@@ -10403,10 +10403,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-025",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient is brought to the emergency department with core temperature 41.2°C, hot dry or sweaty skin, and central nervous system dysfunction (confusion, delirium, seizures, or coma) after exertion in high heat. Which condition is present and what is the priority?",
     "options": [
       "Heat stroke—a life-threatening emergency requiring immediate rapid cooling (such as cold-water immersion or evaporative/ice-pack cooling protocols) and supportive resuscitation",
@@ -10419,10 +10419,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-026",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient is found outdoors in cold weather with core temperature 31.5°C, shivering or loss of shivering at lower temperatures, bradycardia, lethargy, and J (Osborn) waves on ECG. What is a critical precaution when handling and rewarming a severely hypothermic patient?",
     "options": [
       "Handle gently (to avoid precipitating ventricular fibrillation), initiate active rewarming (warmed IV fluids, active external/internal warming per severity), and monitor rhythm and oxygenation closely",
@@ -10435,10 +10435,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-027",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with acute onset of urticaria, lip/tongue angioedema, stridor/wheezing, and hypotension (BP 76/46 mmHg) after a bee sting or peanut exposure. Which immediate action takes top priority?",
     "options": [
       "Administer intramuscular epinephrine (e.g., lateral thigh) immediately, place the patient in an appropriate position (supine/legs elevated if hypotensive, or upright/comfortable if severe respiratory distress allows), provide supplemental oxygen and IV fluids, and monitor closely",
@@ -10451,10 +10451,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-028",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "In adult basic and advanced life support (BLS/ACLS) for witnessed sudden cardiac arrest with a shockable rhythm (ventricular fibrillation or pulseless ventricular tachycardia), which two interventions are most critical to survival?",
     "options": [
       "Immediate high-quality chest compressions (minimal interruptions, adequate rate/depth, full chest recoil) and early defibrillation (shock delivery) as soon as a defibrillator is available",
@@ -10467,10 +10467,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-029",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with atrial fibrillation and a mechanical prosthetic heart valve presents with a major life-threatening bleeding episode while taking warfarin with an INR of 8.5. How should reversal be approached while balancing thrombosis risk?",
     "options": [
       "Provide immediate hemostasis and urgent reversal (such as 4-factor prothrombin complex concentrate [PCC] plus vitamin K per bleeding severity), while carefully considering mechanical valve thrombosis risk when planning resumption of anticoagulation",
@@ -10483,10 +10483,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-030",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents to the emergency department with severe colicky right flank pain radiating to the groin, nausea, and microscopic or gross hematuria. Which initial imaging is commonly used in acute suspected nephrolithiasis alongside pain control and hydration assessment?",
     "options": [
       "Non-contrast helical CT of the abdomen/pelvis (or renal/bladder ultrasound with KUB in selected patients such as pregnancy or children to limit radiation)",
@@ -10499,10 +10499,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-031",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with acute painful vision loss, marked eye redness, a mid-dilated or fixed unreactive pupil, corneal haze/edema, and nausea/vomiting/frontal headache. Which ophthalmologic emergency must be treated urgently to prevent irreversible optic nerve damage?",
     "options": [
       "Acute angle-closure glaucoma",
@@ -10515,10 +10515,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-032",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with severe acute lower abdominal pain, vaginal bleeding or spotting, and a positive urine/serum pregnancy test at 7 weeks gestation, with dizziness and shoulder-tip pain. Which life-threatening emergency must be ruled out urgently?",
     "options": [
       "Ruptured ectopic pregnancy",
@@ -10531,10 +10531,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-033",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents to the emergency department with a deep puncture wound or contaminated laceration from a rusty nail or outdoor soil, and the last tetanus toxoid-containing booster was 8 years ago after completing primary childhood vaccination. Which tetanus prophylaxis approach is generally indicated for a dirty/wound-prone injury?",
     "options": [
       "Administer a tetanus toxoid-containing booster (such as Tdap) if >= 5 years have elapsed since the last dose for a dirty/contaminated wound (and administer tetanus immune globulin [TIG] if primary series is incomplete or unknown)",
@@ -10547,10 +10547,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-034",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents after a dog or cat bite on the hand with erythema, warmth, swelling, purulent drainage, and pain over the extensor/flexor tendon sheath. Why are animal bites to the hand considered higher risk and require careful evaluation?",
     "options": [
       "Hand wounds have thin soft tissue over joints, tendons, and neurovascular structures and carry higher rates of deep space/tenosynovitis or septic arthritis complications, warranting thorough irrigation, wound assessment, targeted antibiotics (such as amoxicillin-clavulanate when indicated), and hand surgery follow-up when needed",
@@ -10563,10 +10563,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-035",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with known type 2 diabetes presents confused, severely dehydrated, with dry mucous membranes, tachycardia, blood glucose of 740 mg/dL, serum osmolality 335 mOsm/kg, absent or minimal urine/serum ketones, and minimal or no acidosis. Which hyperglycemic emergency is described?",
     "options": [
       "Hyperosmolar hyperglycemic state (HHS)",
@@ -10579,10 +10579,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-036",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient is brought to the emergency department after inhaling smoke from a house fire with facial burns, singed nasal hairs, soot in sputum, hoarseness, and stridor. Why is early airway evaluation and timely endotracheal intubation important before severe airway edema develops?",
     "options": [
       "Thermal and chemical smoke inhalation injury can cause progressive upper airway edema that rapidly turns a patent airway into an impossible airway",
@@ -10595,10 +10595,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-037",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents after a motor vehicle crash with blunt chest trauma, paradoxical chest wall movement on a segment of ribs during respiration (flail chest), severe chest wall pain, and underlying pulmonary contusion. Which supportive priority helps prevent respiratory decompensation?",
     "options": [
       "Effective multimodal analgesia (to enable deep breathing and coughing/secretion clearance), supplemental oxygen/ventilatory support as indicated, and monitoring for associated pneumothorax or hemothorax",
@@ -10611,10 +10611,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-038",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with hypotension (BP 76/50 mmHg), muffled/distant heart sounds, and distended neck veins (Beck triad) after penetrating chest trauma or pericardial disease, with bedside ultrasound showing pericardial effusion and right atrial/ventricular collapse. Which life-threatening condition is present and requires urgent relief?",
     "options": [
       "Cardiac tamponade—requiring urgent pericardiocentesis or emergent surgical pericardial window/thoracotomy alongside IV fluids/support",
@@ -10627,10 +10627,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-039",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents after a seizure or head injury with vomiting, drowsiness, and a Glasgow Coma Scale (GCS) score of 13 (eye opening to speech = 3, confused verbal response = 4, localizing motor response = 6). How is this GCS score interpreted?",
     "options": [
       "Mild traumatic brain injury / altered consciousness (GCS 13–15 is generally classified as mild, 9–12 moderate, and <= 8 severe—requiring airway protection consideration when GCS <= 8)",
@@ -10643,10 +10643,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-040",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with sudden-onset severe testicular pain on the left side, nausea/vomiting, a high-riding testis with horizontal lie, and an absent cremasteric reflex on the left. Which urologic emergency must be treated within hours to save the testis?",
     "options": [
       "Testicular torsion—requiring urgent urologic evaluation and emergent surgical detorsion/orchiopexy (manual detorsion may be attempted if appropriate while expediting surgery)",
@@ -10659,10 +10659,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-041",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with atrial fibrillation presents with a rapid irregular ventricular rate of 148 bpm and hemodynamic instability (hypotension BP 74/42 mmHg, acute pulmonary edema/chest pain, or altered mental status) directly attributable to the tachyarrhythmia. Which immediate treatment is indicated?",
     "options": [
       "Immediate synchronized cardioversion (with appropriate analgesia/sedation when time permits), rather than waiting for rate control medications in an unstable patient",
@@ -10675,10 +10675,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-042",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents to the emergency department with palpitations and dizziness with an ECG showing a regular narrow-complex tachycardia at 185 bpm with no clear P waves before QRS complexes (supraventricular tachycardia, SVT), and is hemodynamically stable. Which initial maneuver or medication is commonly used?",
     "options": [
       "Vagal maneuvers (such as modified Valsalva maneuver) first, followed by intravenous adenosine if vagal maneuvers are unsuccessful",
@@ -10691,10 +10691,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-043",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents after ingesting a large dose of a tricyclic antidepressant (TCA, such as amitriptyline) and develops drowsiness, anticholinergic signs (dry skin/mucous membranes, mydriasis, urinary retention, tachycardia), and ECG widening of the QRS complex (> 100–120 ms). Which specific therapy is used for TCA cardiotoxicity / QRS widening?",
     "options": [
       "Sodium bicarbonate (intravenous boluses/infusion targeting serum alkalization/pH and QRS narrowing)",
@@ -10707,10 +10707,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-044",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with severe anterior epistaxis (nosebleed) bleeding from both nostrils that has not stopped after 20 minutes of firm continuous compression of the soft cartilaginous nasal alae while leaning forward. What are appropriate next emergency steps?",
     "options": [
       "Continue direct firm compression with the patient leaning forward (not tilted back swallowing blood), apply topical vasoconstrictor/hemostatic measures (such as oxymetazoline or tranexamic acid/packing as indicated), and perform anterior/posterior nasal packing or ENT evaluation if bleeding persists",
@@ -10723,10 +10723,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-045",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with asthma presents to the emergency department with severe dyspnea, speaking only single words, tachypnea (RR 34/min), accessory muscle use, diffuse wheezing, and SpO2 89% on room air. Which initial treatments are standard in an acute severe asthma exacerbation?",
     "options": [
       "Supplemental oxygen titrated to target saturation, repeated/continuous nebulized or MDI short-acting beta-agonist (albuterol) often with ipratropium bromide, and systemic corticosteroids (oral or IV)",
@@ -10739,10 +10739,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-046",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with acute onset of severe lower abdominal pain, fever, chills, and mucopurulent/bloody cervical discharge with cervical motion tenderness and adnexal tenderness on pelvic exam. Why is prompt empiric broad-spectrum antibiotic coverage for pelvic inflammatory disease (PID) important?",
     "options": [
       "Prompt treatment helps prevent long-term sequelae such as tubo-ovarian abscess, chronic pelvic pain, infertility, and ectopic pregnancy, and partners should be evaluated/treated as indicated",
@@ -10755,10 +10755,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-047",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient is brought to the emergency department after an electrical injury or prolonged immobilization on the floor following a fall, with dark tea-colored/cola-colored urine, muscle pain/tenderness, and markedly elevated serum creatine kinase (CK > 15,000 U/L). Which complication must be monitored and prevented with careful intravenous fluid resuscitation?",
     "options": [
       "Rhabdomyolysis and pigment-induced acute kidney injury (alongside hyperkalemia, hypocalcemia, hyperphosphatemia, and compartment syndrome)",
@@ -10771,10 +10771,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-048",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with acute onset of severe pain in the lower leg/forearm out of proportion to examination after a tibial fracture or tight cast/dressing, accompanied by pain with passive stretching of the compartment muscles, paresthesias, tense swelling, and eventually pallor/pulselessness. Which surgical emergency is suspected?",
     "options": [
       "Acute compartment syndrome—requiring immediate removal/loosening of constrictive dressings/casts and urgent surgical fasciotomy if confirmed/indicated",
@@ -10787,10 +10787,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-049",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with a history of cirrhosis and ascites presents to the emergency department with new or worsening fever, abdominal pain/tenderness, or hepatic encephalopathy, and diagnostic paracentesis shows ascitic fluid polymorphonuclear (PMN) neutrophil count >= 250 cells/mm3. What is the diagnosis?",
     "options": [
       "Spontaneous bacterial peritonitis (SBP)",
@@ -10803,10 +10803,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-emer-050",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Emergency",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents to the emergency department with sudden-onset severe headache, confusion, weakness, and vomiting, and bedside point-of-care glucose is 42 mg/dL. Why is checking point-of-care blood glucose rapidly standard in patients presenting with acute altered mental status or focal neurological deficits?",
     "options": [
       "Hypoglycemia can mimic stroke, seizure, or intoxication and is rapidly reversible once identified and treated, whereas delaying glucose checks can prolong neuroglycopenia",
@@ -10819,10 +10819,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-021",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient sustains blunt head trauma and briefly loses consciousness, has a 'lucid interval' of alertness for an hour, and then rapidly deteriorates into lethargy and right-sided pupillary dilation. Head CT shows a hyperdense, biconvex (lens-shaped) extra-axial collection that does not cross cranial sutures. What is the diagnosis?",
     "options": [
       "Epidural hematoma (classically arterial, often middle meningeal artery laceration associated with temporal bone fracture)",
@@ -10835,10 +10835,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-022",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with right upper quadrant pain after fatty meals, fever, and Murphy sign. Right upper quadrant abdominal ultrasonography is ordered first-line. Which sonographic findings support acute cholecystitis?",
     "options": [
       "Gallstones (often impacted in the gallbladder neck/cystic duct), gallbladder wall thickening (> 3–4 mm), pericholecystic fluid, and a sonographic Murphy sign (maximal tenderness when the ultrasound probe presses directly over the gallbladder)",
@@ -10851,10 +10851,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-023",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with known or suspected deep vein thrombosis (DVT) of the lower extremity undergoes venous duplex ultrasonography. What is the primary diagnostic criterion for acute DVT on compression ultrasound?",
     "options": [
       "Non-compressibility (or incomplete compressibility) of a deep vein lumen when gentle transducer pressure is applied (often accompanied by intraluminal echogenic thrombus or absent/altered Doppler flow)",
@@ -10867,10 +10867,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-024",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A pregnant patient at 14 weeks gestation presents with severe right flank pain and hematuria from suspected ureteral stone. Why is renal/bladder ultrasonography preferred over non-contrast CT as the initial imaging modality in this patient?",
     "options": [
       "Ultrasound avoids ionizing radiation to the developing fetus while evaluating for hydronephrosis and proximal/distal ureteral dilation/stones (with low-dose CT or MRI reserved only if clinically necessary and ultrasound is inconclusive)",
@@ -10883,10 +10883,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-025",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "Which imaging modality provides superior soft-tissue contrast and spatial resolution for evaluating intervertebral disc herniation, spinal cord compression, nerve root impingement, ligamentous injury, and bone marrow pathology in suspected cauda equina syndrome or myelopathy?",
     "options": [
       "Magnetic resonance imaging (MRI) without/with contrast as clinically indicated",
@@ -10899,10 +10899,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-026",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with severe contrast allergy history or advanced chronic kidney disease (e.g., low eGFR) is scheduled for an imaging study that typically uses iodinated intravenous contrast. What is a key pre-imaging consideration?",
     "options": [
       "Verify whether iodinated contrast is strictly needed or if a non-contrast/alternative modality (such as ultrasound or MRI) answers the clinical question, and follow institutional protocols for prior severe contrast reactions and renal risk assessment",
@@ -10915,10 +10915,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-027",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with sudden-onset severe right lower quadrant abdominal pain, fever, and leukocytosis. Abdominal CT with intravenous (and/or rectal/oral as indicated) contrast shows a dilated (> 6 mm), fluid-filled appendix with wall enhancement and surrounding periappendiceal fat stranding ('dirty fat'). What is the diagnosis?",
     "options": [
       "Acute appendicitis",
@@ -10931,10 +10931,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-028",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 62-year-old patient with a 35-pack-year smoking history has an incidental solitary pulmonary nodule measuring 1.4 cm in the right upper lobe on chest CT. Why is comparing with prior chest imaging and assessing nodule size, morphology/spiculation, and patient risk factors important?",
     "options": [
       "Stability in size over >= 2 years for a solid nodule strongly favors benignity, whereas growth, larger size, spiculated margins, or higher clinical risk increases malignancy probability and guides surveillance intervals, PET/CT, or biopsy",
@@ -10947,10 +10947,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-029",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with acute onset of severe headache, nausea, and vomiting, and non-contrast head CT shows increased attenuation (hyperdensity) filling the basal cisterns and Sylvian fissures. Which diagnosis is strongly suggested?",
     "options": [
       "Subarachnoid hemorrhage (SAH)",
@@ -10963,10 +10963,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-030",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "Which imaging modality is preferred as the initial test to evaluate suspected acute ischemic stroke in terms of high sensitivity for early cytotoxic edema and small infarcts (including brainstem/posterior fossa strokes) once hemorrhage is excluded by CT or when MRI is rapidly available?",
     "options": [
       "Diffusion-weighted imaging (DWI) on brain MRI (showing restricted diffusion / bright signal within minutes to hours of ischemic injury)",
@@ -10979,10 +10979,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-031",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with mechanical low back pain without 'red flag' symptoms (such as progressive neurologic deficit, cauda equina signs, fever/infection risk, trauma, or cancer history). Why is routine immediate plain lumbar spine radiography or MRI generally discouraged in uncomplicated acute low back pain?",
     "options": [
       "Most acute uncomplicated low back pain improves with conservative care, and early routine imaging rarely changes management while exposing patients to radiation or incidental findings that do not correlate with symptoms",
@@ -10995,10 +10995,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-032",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with acute left lower quadrant abdominal pain, fever, and leukocytosis. Contrast-enhanced CT of the abdomen/pelvis shows sigmoid colon wall thickening, diverticula, and surrounding pericolic fat stranding without free perforation or large abscess. What is the diagnosis?",
     "options": [
       "Acute uncomplicated sigmoid diverticulitis",
@@ -11011,10 +11011,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-033",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with blunt trauma to the abdomen undergoes bedside Extended Focused Assessment with Sonography for Trauma (eFAST). Which four standard sonographic views are typically examined in eFAST to detect free fluid (hemoperitoneum/hemothorax) or pneumothorax?",
     "options": [
       "Right upper quadrant (Morison pouch / hepatorenal recess), left upper quadrant (splenorenal recess), pelvic (suprapubic/rectovesical or pouch of Douglas), and subxiphoid/cardiac views, plus thoracic pleural views for pneumothorax/hemothorax",
@@ -11027,10 +11027,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-034",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 55-year-old patient presents with painless obstructive jaundice, dark urine, pale stools, and weight loss. Abdominal CT or MRCP shows intrahepatic and extrahepatic biliary ductal dilation ('double-duct sign' when both common bile duct and pancreatic duct are dilated) and a hypodense mass in the head of the pancreas. What is the suspected diagnosis?",
     "options": [
       "Pancreatic head mass / carcinoma causing biliary and pancreatic duct obstruction",
@@ -11043,10 +11043,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-035",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with a history of chronic heavy alcohol use or gallstones presents with severe epigastric pain radiating to the back, nausea, and vomiting. Contrast-enhanced abdominal CT performed later in the course (typically after 48–72 hours if needed for complications/severity) shows pancreatic enlargement, peripancreatic fat stranding/fluid collections, or necrosis. What is the diagnosis?",
     "options": [
       "Acute pancreatitis",
@@ -11059,10 +11059,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-036",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with chronic liver disease / cirrhosis undergoes a screening abdominal ultrasound. Why is periodic right upper quadrant ultrasound surveillance (often every 6 months in eligible high-risk cirrhosis patients) recommended?",
     "options": [
       "To screen for hepatocellular carcinoma (HCC) at an earlier, potentially treatable stage and evaluate portal hypertension signs (such as splenomegaly, ascites, or altered portal flow)",
@@ -11075,10 +11075,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-037",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents after a fall onto an outstretched hand with tenderness in the anatomical snuffbox and scaphoid tubercle pain, even though initial wrist radiographs look normal. Why is immobilization in a thumb-spica splint and follow-up imaging (repeat X-ray in ~10–14 days or early MRI) important?",
     "options": [
       "Scaphoid fractures can be occult on initial plain radiographs, and missed/untreated fractures carry a high risk of non-union and avascular necrosis of the proximal pole due to retrograde blood supply",
@@ -11091,10 +11091,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-038",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with a history of malignancy presents with severe back pain, lower-extremity weakness, sensory loss/numbness, and new bowel or bladder dysfunction (urinary retention or incontinence). Which urgent imaging study is indicated to evaluate for spinal cord compression?",
     "options": [
       "Emergent MRI of the entire spine (or relevant spinal segments) with and without contrast per institutional neuro-oncology/emergency protocol",
@@ -11107,10 +11107,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-039",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with acute onset of severe headache, nausea, and vomiting, and non-contrast head CT shows a crescent-shaped (concave/crescentic) extra-axial collection crossing cranial sutures with mass effect and midline shift. What is the diagnosis?",
     "options": [
       "Subdural hematoma",
@@ -11123,10 +11123,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-040",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with suspected acute pulmonary embolism has a low-to-moderate pretest probability and a negative quantitative high-sensitivity D-dimer test. How is this result interpreted in clinical imaging decision-making?",
     "options": [
       "A negative D-dimer in a patient with low or moderate pretest probability safely rules out acute PE without needing CT pulmonary angiography (CTPA), whereas a positive D-dimer or high pretest probability warrants imaging (such as CTPA)",
@@ -11139,10 +11139,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-041",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A child presents with projectile non-bilious vomiting around 4 weeks of age and a palpable 'olive-like' epigastric mass. Abdominal ultrasonography shows a thickened pyloric muscle channel (pyloric canal length and muscle wall thickness exceeding standard diagnostic thresholds) with delayed gastric emptying. What is the diagnosis?",
     "options": [
       "Hypertrophic pyloric stenosis (HPS)",
@@ -11155,10 +11155,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-042",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 9-month-old infant presents with intermittent severe colicky abdominal pain, vomiting, lethargy, and 'currant jelly' stools. Abdominal ultrasound shows a 'target' or 'doughnut' sign in transverse view and a 'pseudokidney' appearance in longitudinal view. Which condition is demonstrated?",
     "options": [
       "Ileocolic intussusception",
@@ -11171,10 +11171,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-043",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "Which imaging feature on a plain abdominal radiograph supports mechanical small bowel obstruction (SBO)?",
     "options": [
       "Dilated loops of small bowel (often with valvulae conniventes / 'stack of coins' or 'coil-spring' appearance) and multiple air-fluid levels—frequently at varying heights ('step-ladder' pattern)—with relatively decompressed colon/rectum",
@@ -11187,10 +11187,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-044",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient undergoes chest radiography for chronic cough and dyspnea, which reveals hyperlucent lung fields, flattened hemidiaphragms, increased retrosternal airspace on lateral view, and a narrow vertical ('tubular') heart shadow. Which chronic lung condition is typically associated with these findings?",
     "options": [
       "Chronic obstructive pulmonary disease (COPD) / emphysema with hyperinflation",
@@ -11203,10 +11203,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-045",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "Why is gadolinium-based contrast agent safety reviewed in patients with severe renal impairment (such as severely reduced eGFR or acute kidney injury)?",
     "options": [
       "Certain older/less stable linear gadolinium-based contrast agents have been linked to nephrogenic systemic fibrosis (NSF) in severe renal dysfunction, making risk assessment and preferring lower-risk macrocyclic agents (or avoiding non-essential gadolinium) important",
@@ -11219,10 +11219,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-046",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with sudden-onset severe chest pain radiating to the back, and CT angiography (CTA) of the chest shows an intimal flap separating true and false lumens in the ascending aorta (Stanford type A / DeBakey type I or II). Why is rapid CTA diagnosis so important here?",
     "options": [
       "Ascending aortic dissection (Stanford type A) carries a high risk of life-threatening complications—such as aortic rupture, cardiac tamponade, acute aortic regurgitation, or coronary/cerebral malperfusion—requiring emergent cardiothoracic surgical repair",
@@ -11235,10 +11235,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-047",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient with a suspected bone tumor or osteomyelitis on plain radiograph undergoes further cross-sectional evaluation. How do CT and MRI provide complementary information in musculoskeletal pathology?",
     "options": [
       "CT excels at delineating cortical bone destruction, periosteal reaction, calcification, and matrix mineralization, whereas MRI excels at evaluating bone marrow involvement, soft-tissue extent, joint effusion, and neurovascular structures",
@@ -11251,10 +11251,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-048",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with acute onset of unilateral leg swelling, warmth, and tenderness, and venous Doppler ultrasound is negative despite persistent strong clinical suspicion of proximal DVT or iliac vein thrombosis. What is an appropriate next step?",
     "options": [
       "Repeat compression ultrasound (e.g., in ~5–7 days if serial testing strategy is used) or obtain CT/MR venography as clinically indicated, while considering empiric anticoagulation if clinical suspicion is high and bleeding risk is acceptable",
@@ -11267,10 +11267,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rad-049",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Radiology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A patient presents with acute severe right upper quadrant pain, fever, and jaundice (Charcot triad) plus hypotension and mental status changes (Reynolds pentad). Which imaging modality is often performed first to look for biliary dilatation/stones, followed by MRCP or ERCP when biliary obstruction/cholangitis is suspected?",
     "options": [
       "Right upper quadrant abdominal ultrasound first, followed by MRCP or therapeutic biliary decompression (such as ERCP) as clinically indicated",
@@ -11283,10 +11283,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-015",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 38-year-old woman presents with symmetrical pain, swelling, and morning stiffness lasting more than 60 minutes in the metacarpophalangeal (MCP), proximal interphalangeal (PIP), and wrist joints for 3 months, with sparing of the distal interphalangeal (DIP) joints, positive rheumatoid factor (RF) and anti-CCP antibodies, and elevated ESR/CRP. Which disease-modifying therapy is typically initiated early as first-line anchor therapy once diagnosed?",
     "options": [
       "Methotrexate (with folic acid supplementation)",
@@ -11299,10 +11299,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-016",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 26-year-old woman presents with a photosensitive malar ('butterfly') rash sparing the nasolabial folds, oral ulcers, arthralgias, pleuritis, leukopenia, positive antinuclear antibodies (ANA), and positive anti-double-stranded DNA (anti-dsDNA) antibodies with low C3 and C4 complement levels. Which medication is recommended for nearly all patients with systemic lupus erythematosus (SLE) unless contraindicated?",
     "options": [
       "Hydroxychloroquine (an antimalarial DMARD that reduces lupus flares, improves skin/joint/constitutional symptoms, and has protective long-term benefits—requiring baseline and periodic retinal screening)",
@@ -11315,10 +11315,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-017",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 54-year-old man wakes up abruptly at 3 a.m. with excruciating pain, erythema, warmth, and marked swelling over the first metatarsophalangeal joint (podagra) after a large meal rich in purines and alcohol. Arthrocentesis of synovial fluid shows negatively birefringent needle-shaped crystals under polarized light microscopy. What is the diagnosis?",
     "options": [
       "Acute gouty arthritis (monosodium urate crystal arthropathy)",
@@ -11331,10 +11331,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-018",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 68-year-old patient presents with acute painful swelling of the knee and radiographs show chondrocalcinosis (linear calcification of hyaline or fibrocartilage such as the meniscus). Synovial fluid microscopy demonstrates rhomboid-shaped, weakly positively birefringent crystals. Which condition is present?",
     "options": [
       "Calcium pyrophosphate deposition disease (CPPD / pseudogout)",
@@ -11347,10 +11347,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-019",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 24-year-old man presents with chronic inflammatory low back pain starting before age 40 that worsens with rest and morning stiffness (> 30–60 minutes), improves with exercise/activity, and is associated with sacroiliitis on imaging, enthesitis (Achilles tendinitis), anterior uveitis, and HLA-B27 positivity. Which spondyloarthritis is most likely?",
     "options": [
       "Ankylosing spondylitis (axial spondyloarthritis)",
@@ -11363,10 +11363,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-020",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "hard",
+    "specialty": "Internal Medicine",
+    "difficulty": "Advanced",
     "question": "A 72-year-old woman presents with a new-onset unilateral temporal headache, scalp tenderness when combing hair, jaw claudication while chewing, and markedly elevated ESR/CRP, along with sudden painless visual blurring in one eye. Why is initiating high-dose systemic glucocorticoids immediately (even before temporal artery biopsy) essential?",
     "options": [
       "Giant cell (temporal) arteritis carries a high risk of irreversible vision loss (such as anterior ischemic optic neuropathy) or stroke; prompt systemic glucocorticoid therapy helps prevent permanent visual loss while temporal artery biopsy or imaging is arranged without delaying treatment",
@@ -11379,10 +11379,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-021",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 69-year-old patient presents with subacute aching and morning stiffness (> 45 minutes) of the shoulder and hip girdles without true muscle weakness on strength testing, markedly elevated ESR/CRP, and rapid dramatic improvement with low-to-moderate dose systemic prednisone, without temporal headache, jaw claudication, or visual symptoms. Which diagnosis is most likely?",
     "options": [
       "Polymyalgia rheumatica (PMR)",
@@ -11395,10 +11395,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-022",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 42-year-old woman presents with triphasic color changes in the fingers upon cold exposure (pallor/white -> cyanosis/blue -> rubor/red), thickened/taut skin over the fingers (sclerodactyly) and face, telangiectasias, calcinosis cutis, and esophageal dysmotility/reflux, with positive anticentromere antibodies. Which syndrome is described?",
     "options": [
       "Limited cutaneous systemic sclerosis (formerly CREST syndrome)",
@@ -11411,10 +11411,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-023",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 48-year-old woman presents with persistent dry eyes (keratoconjunctivitis sicca) and dry mouth (xerostomia), dental caries, parotid gland enlargement, positive anti-Ro/SSA and anti-La/SSB antibodies, and lymphocytic sialadenitis on minor salivary gland biopsy. Which autoimmune condition is most likely?",
     "options": [
       "Sjögren syndrome (primary or secondary)",
@@ -11427,10 +11427,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-024",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 36-year-old woman presents with progressive symmetrical proximal muscle weakness (difficulty rising from a chair, climbing stairs, or combing hair), purplish-red periorbital rash ('heliotrope rash'), erythematous papules over the extensor surfaces of MCP/PIP joints ('Gottron papules'), and elevated creatine kinase (CK). What is the diagnosis?",
     "options": [
       "Dermatomyositis",
@@ -11443,10 +11443,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-025",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 34-year-old patient with a history of psoriasis presents with asymmetric oligoarthritis/polyarthritis, dactylitis ('sausage digits'), nail pitting/onycholysis, and enthesitis. Which rheumatologic condition is most likely?",
     "options": [
       "Psoriatic arthritis (PsA)",
@@ -11459,10 +11459,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-026",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 22-year-old man presents 3 weeks after a gastrointestinal (e.g., Campylobacter, Salmonella, Shigella) or genitourinary (e.g., Chlamydia trachomatis) infection with asymmetric lower-extremity oligoarthritis, enthesitis, conjunctivitis, and painless mucocutaneous lesions (such as circinate balanitis or keratoderma blennorrhagicum). Which condition is suspected?",
     "options": [
       "Reactive arthritis",
@@ -11475,10 +11475,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-027",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 28-year-old patient presents with acute onset of a single hot, red, swollen, and severely painful knee with restricted range of motion and fever (38.8°C), and synovial fluid aspiration shows markedly elevated WBC count (> 50,000/uL, predominantly neutrophils) with positive Gram stain/culture. Which urgent priority governs care?",
     "options": [
       "Prompt joint drainage/decompression (arthrocentesis/lavage/surgical drainage as indicated) and immediate empiric intravenous antibiotics tailored to likely pathogens (such as Staphylococcus aureus or gonococcal/non-gonococcal organisms per risk) to prevent joint cartilage destruction",
@@ -11491,10 +11491,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-028",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 64-year-old woman presents with activity-related knee pain that worsens with weight-bearing/use and improves with rest, brief morning stiffness (< 30 minutes), bony enlargement/crepitus, and radiographs showing joint-space narrowing, osteophytes, subchondral sclerosis, and subchondral cysts without prominent systemic inflammation. What is the diagnosis?",
     "options": [
       "Osteoarthritis (OA)",
@@ -11507,10 +11507,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-029",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 45-year-old patient presents with chronic sinusitis/nasal crusting and epistaxis, cavitary pulmonary nodules/hemoptysis, and rapidly progressive glomerulonephritis with red cell casts, along with positive cytoplasmic/PR3-ANCA (c-ANCA). Which small-vessel vasculitis is most likely?",
     "options": [
       "Granulomatosis with polyangiitis (GPA, formerly Wegener granulomatosis)",
@@ -11523,10 +11523,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-030",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 38-year-old patient presents with adult-onset asthma, allergic rhinitis/nasal polyps, peripheral blood eosinophilia (> 10% or markedly elevated absolute eosinophil count), migratory pulmonary infiltrates, and eosinophilic/vasculitic neuropathy or cardiomyopathy. Which condition is described?",
     "options": [
       "Eosinophilic granulomatosis with polyangiitis (EGPA, formerly Churg-Strauss syndrome)",
@@ -11539,10 +11539,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-031",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 32-year-old woman with a history of recurrent deep vein thromboses and two first-trimester pregnancy losses presents with positive anticardiolipin antibodies, anti-beta-2-glycoprotein I antibodies, and/or lupus anticoagulant on repeat testing at least 12 weeks apart. Which condition is diagnosed?",
     "options": [
       "Antiphospholipid syndrome (APS)",
@@ -11555,10 +11555,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-032",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 39-year-old woman presents with widespread musculoskeletal pain for more than 3 months across multiple body regions, accompanied by profound fatigue, unrefreshing sleep, cognitive 'fibro fog', and mood symptoms, while physical joint exam shows no synovitis and inflammatory markers (ESR/CRP) and autoimmune panels are normal. Which condition is most likely?",
     "options": [
       "Fibromyalgia",
@@ -11571,10 +11571,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-033",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 61-year-old man presents with recurrent oral aphthous ulcers, painful genital ulcers, papulopustular/erythema nodosum-like skin lesions, and anterior or posterior uveitis/retinal vasculitis. Which systemic vasculitis affecting vessels of variable sizes is most likely?",
     "options": [
       "Behçet disease",
@@ -11587,10 +11587,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-034",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 52-year-old patient with rheumatoid arthritis taking methotrexate is starting a tumor necrosis factor (TNF) inhibitor or other targeted biologic/JAK therapy. Which pre-treatment screening steps are routinely performed before initiating biologic or targeted synthetic DMARDs?",
     "options": [
       "Screening for latent or active tuberculosis (via IGRA or tuberculin skin test and chest imaging when indicated) and hepatitis B and hepatitis C serologies (plus updating appropriate vaccinations prior to immunosuppression)",
@@ -11603,10 +11603,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-035",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 29-year-old woman with systemic lupus erythematosus presents with new-onset lower-extremity edema, hypertension, active urine sediment with dysmorphic red blood cells and red cell casts, proteinuria, and rising serum creatinine. Which organ complication of SLE is suspected and typically warrants renal biopsy to guide therapy?",
     "options": [
       "Lupus nephritis",
@@ -11619,10 +11619,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-036",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 56-year-old man with chronic tophaceous gout and chronic kidney disease stage 3 is initiated on urate-lowering therapy to reach a target serum uric acid level (< 6 mg/dL, or < 5 mg/dL in severe tophaceous disease). Which xanthine oxidase inhibitor is commonly used first-line and titrated slowly with flare prophylaxis?",
     "options": [
       "Allopurinol (started at a low dose—especially in renal impairment—and titrated gradually alongside anti-inflammatory flare prophylaxis such as low-dose colchicine, NSAID, or low-dose prednisone)",
@@ -11635,10 +11635,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-037",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 44-year-old woman with rheumatoid arthritis presents with a painful, swollen, erythematous right knee that developed over 24 hours, accompanied by low-grade fever, while her other joints remain stable. Why is arthrocentesis (joint aspiration) with cell count, Gram stain, culture, and crystal analysis essential before assuming a simple rheumatoid arthritis flare?",
     "options": [
       "Septic arthritis can closely mimic an acute flare of a chronically inflamed joint in rheumatoid arthritis, and delaying diagnosis/treatment of joint infection risks rapid cartilage destruction and sepsis",
@@ -11651,10 +11651,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-038",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 67-year-old woman with osteoporosis and a prior fragility vertebral fracture has low bone mineral density (T-score <= -2.5 at lumbar spine, femoral neck, or total hip on DEXA). Aside from calcium and vitamin D adequacy and fall prevention, which class of medications is commonly used first-line to reduce vertebral and non-vertebral fracture risk?",
     "options": [
       "Oral or intravenous bisphosphonates (such as alendronate or zoledronic acid, with attention to esophageal/GI precautions for oral bisphosphonates and dental/renal considerations)",
@@ -11667,10 +11667,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-039",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 31-year-old woman presents with new-onset joint pain, fever, and a malar-like rash 6 weeks after starting hydralazine or procainamide for hypertension/arrhythmia, with positive ANA and antihistone antibodies but negative anti-dsDNA and normal complement levels. Which condition is most likely?",
     "options": [
       "Drug-induced lupus erythematosus (DILE)",
@@ -11683,10 +11683,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-040",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 58-year-old man presents with asymmetric distal hand joint pain and swelling, Heberden nodes (bony enlargements of the distal interphalangeal [DIP] joints) and Bouchard nodes (proximal interphalangeal [PIP] joints), and first carpometacarpal (CMC) base-of-thumb pain worsened by gripping or pinching. Which diagnosis is most likely?",
     "options": [
       "Hand osteoarthritis",
@@ -11699,10 +11699,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-041",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 23-year-old woman presents with a 2-week history of migratory arthralgias/tenosynovitis, skin pustules/vesicles on an erythematous base over the extremities, and mild fever, with a recent sexually transmitted exposure history. Which infectious arthritis syndrome should be suspected?",
     "options": [
       "Disseminated gonococcal infection (DGI, caused by Neisseria gonorrhoeae)",
@@ -11715,10 +11715,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-042",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 47-year-old patient with diffuse cutaneous systemic sclerosis develops abrupt severe hypertension (BP 210/120 mmHg), headache, visual changes, microangiopathic hemolytic anemia with schistocytes, thrombocytopenia, and rapidly rising serum creatinine. Which life-threatening complication of systemic sclerosis is occurring?",
     "options": [
       "Scleroderma renal crisis",
@@ -11731,10 +11731,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-043",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "Why is a positive antinuclear antibody (ANA) test alone insufficient to diagnose systemic lupus erythematosus (SLE)?",
     "options": [
       "ANA can be positive at low titers in healthy individuals (especially older adults) as well as in other autoimmune conditions, infections, or malignancies, so it must be interpreted alongside compatible clinical features and more specific autoantibodies (such as anti-dsDNA or anti-Smith)",
@@ -11747,10 +11747,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-044",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 50-year-old man with rheumatoid arthritis develops painless firm subcutaneous nodules over pressure points such as the extensor forearm/olecranon, alongside seropositive polyarthritis. What are these lesions and what do they typically reflect?",
     "options": [
       "Rheumatoid nodules—associated with seropositive (RF/anti-CCP positive) and often more severe or extra-articular rheumatoid arthritis",
@@ -11763,10 +11763,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-045",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 62-year-old patient with long-term systemic glucocorticoid therapy (> 3 months of prednisone >= 5–7.5 mg/day) is evaluated for bone health. Which preventive measures are typically recommended in glucocorticoid-induced osteoporosis?",
     "options": [
       "Assessing fracture risk and bone mineral density, ensuring adequate calcium and vitamin D intake, encouraging weight-bearing exercise and fall prevention, minimizing glucocorticoid dose/duration when clinically feasible, and initiating bone-protective therapy (such as a bisphosphonate or other guideline-indicated agent) when risk thresholds are met",
@@ -11779,10 +11779,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-046",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 33-year-old patient with inflammatory bowel disease (Crohn disease or ulcerative colitis) develops peripheral arthritis or axial spondyloarthritis symptoms. How do enteropathic arthritis symptoms often behave in relation to intestinal disease?",
     "options": [
       "Peripheral arthritis often parallels flares of underlying bowel inflammation (though axial spondyloarthritis/sacroiliitis can run a course more independent of bowel flares)",
@@ -11795,10 +11795,10 @@ export const nonSurgicalClassificationQuestions: MedQuestQuestion[] = [
   },
   {
     "id": "g-rheum-047",
-    "track": "medical",
+    "track": "specialty",
     "subTrack": "non-surgical",
-    "specialty": "Rheumatology",
-    "difficulty": "medium",
+    "specialty": "Internal Medicine",
+    "difficulty": "Intermediate",
     "question": "A 55-year-old patient presents with palpable purpura (non-blanching raised violaceous spots) predominantly on the lower legs and buttocks, arthralgias, abdominal pain, and hematuria/proteinuria (often following an upper respiratory infection or in children/adults with IgA deposition). Which small-vessel leukocytoclastic vasculitis is classic for this presentation?",
     "options": [
       "IgA vasculitis (Henoch-Schönlein purpura)",
