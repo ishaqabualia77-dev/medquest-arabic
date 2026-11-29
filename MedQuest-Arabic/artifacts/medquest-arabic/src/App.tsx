@@ -1371,75 +1371,31 @@ function AiStudyAssistant(props: any) {
   ): Promise<string> => {
     const clean = text.trim();
     const isEn = detectEnglish(clean);
-    const apiKey = (import.meta as any)?.env?.VITE_GEMINI_API_KEY as string | undefined;
 
-    if (!apiKey) {
-      return isEn
-        ? "Missing VITE_GEMINI_API_KEY in environment variables. Add VITE_GEMINI_API_KEY and rebuild to get live AI responses."
-        : "مفتاح VITE_GEMINI_API_KEY غير مضبوط في متغيرات البيئة. أضف VITE_GEMINI_API_KEY ثم أعد البناء للحصول على رد حقيقي من الذكاء الاصطناعي.";
+    const res = await fetch(resolveApiUrl("/api/ai"), {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        mode: currentMode,
+        specialty: spec,
+        prompt: clean,
+        language: isEn ? "en" : "ar"
+      })
+    });
+
+    const data = await res.json().catch(() => ({}));
+
+    if (!res.ok) {
+      throw new Error(data?.error || "AI backend request failed: HTTP " + res.status);
     }
 
-    let data: any = null;
-    let lastErr: any = null;
-    for (let attempt = 0; attempt < 3; attempt++) {
-      if (attempt > 0) {
-        await new Promise((r) => setTimeout(r, attempt * 1500));
-      }
-      const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), 25000);
-      try {
-        const res = await fetch(
-          "https://generativelanguage.googleapis.com/v1beta/interactions?key=" +
-            encodeURIComponent(apiKey),
-          {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            signal: controller.signal,
-            body: JSON.stringify({
-              model: "gemini-3.8-flash",
-              system_instruction: buildSystemInstruction(currentMode, spec, isEn),
-              input: clean,
-            }),
-          }
-        );
-        clearTimeout(timer);
-        data = await res.json().catch(() => null);
-        if (!res.ok) {
-          const msg = data?.error?.message || ("HTTP " + res.status);
-          lastErr = new Error(msg);
-          const transient = /high demand|overloaded|unavailable|rate limit|quota|503|429/i.test(msg) || res.status === 503 || res.status === 429;
-          data = null;
-          if (transient && attempt < 2) continue;
-          throw lastErr;
-        }
-        lastErr = null;
-        break;
-      } catch (e: any) {
-        clearTimeout(timer);
-        const err = e?.name === "AbortError" ? new Error("Request timed out") : e;
-        lastErr = err;
-        const transient = /high demand|overloaded|unavailable|rate limit|timed out|fetch/i.test(err?.message || "");
-        data = null;
-        if (transient && attempt < 2) continue;
-        throw err;
-      }
-    }
-    if (lastErr && !data) {
-      throw lastErr;
+    if (!data?.answer) {
+      throw new Error("Empty response returned by AI backend.");
     }
 
-    const outputs = Array.isArray(data?.outputs) ? data.outputs : [];
-    const reply = outputs
-      .map((o: any) => o?.text || o?.content || "")
-      .join("")
-      .trim() || (data?.output_text || data?.text || "").trim();
-
-    if (!reply) {
-      throw new Error(isEn ? "Empty response returned by Gemini API." : "لم يرجع نموذج Gemini أي نص.");
-    }
-    return reply;
+    return data.answer;
   };
-  void 0;
+
   if (false) {
     const dummy = null;
     const reply = Array.isArray(parts)
