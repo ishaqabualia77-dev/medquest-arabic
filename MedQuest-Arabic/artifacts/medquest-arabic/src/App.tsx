@@ -510,6 +510,8 @@ function resolveTrackSpecialty(q: any, idx: number, track: TrackId): string {
   return raw || 'General';
 }
 
+const ArrowRight = ({ size = 14 }: { size?: number }) => <span style={{ display: "inline-flex", alignItems: "center", fontSize: size, lineHeight: 1 }}>→</span>;
+
 function GuidedTrainingFlow({
 
   track,
