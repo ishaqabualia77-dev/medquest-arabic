@@ -511,6 +511,7 @@ function resolveTrackSpecialty(q: any, idx: number, track: TrackId): string {
 }
 
 function GuidedTrainingFlow({
+
   track,
   questions,
   categories,
@@ -525,6 +526,8 @@ function GuidedTrainingFlow({
   onAnswer: (q: Question, optionIdx: number) => void;
   onFinishExam: (items: Question[], answers: Record<string, number>) => void;
 }) {
+  const onBackToDashboard = typeof arguments[0]?.onBackToDashboard === "function" ? arguments[0].onBackToDashboard : undefined;
+
   const handleBackToDashboard = onBackToDashboard;
 
   const [step, setStep] = useState<'mode' | 'specialty' | 'session'>('mode');
