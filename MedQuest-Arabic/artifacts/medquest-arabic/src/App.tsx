@@ -1068,6 +1068,8 @@ const DOSE_PRESETS: DosePreset[] = [
 ];
 
 function DoseCalculatorSection({ onClose }: { onClose: () => void }) {
+  const [calcTab, setCalcTab] = useState<"dose" | "renal" | "anthro" | "lytes">("dose");
+
   const [drugName, setDrugName] = useState<string>("");
   const [weightKg, setWeightKg] = useState<string>("");
   const [dosePerKgDay, setDosePerKgDay] = useState<string>("40");
@@ -1087,6 +1089,23 @@ function DoseCalculatorSection({ onClose }: { onClose: () => void }) {
     volMl: number;
   } | null>(null);
   const [errorMsg, setErrorMsg] = useState<string>("");
+
+  // Renal state (eGFR CKD-EPI 2021 + CrCl Cockcroft-Gault)
+  const [renalAge, setRenalAge] = useState<string>("45");
+  const [renalSex, setRenalSex] = useState<"male" | "female">("male");
+  const [renalScr, setRenalScr] = useState<string>("1.1");
+  const [renalWeight, setRenalWeight] = useState<string>("70");
+
+  // Anthropometrics state (BMI + Mosteller BSA)
+  const [anthroWeight, setAnthroWeight] = useState<string>("70");
+  const [anthroHeight, setAnthroHeight] = useState<string>("170");
+
+  // Electrolytes state (Corrected Na + Anion Gap)
+  const [naVal, setNaVal] = useState<string>("136");
+  const [glucoseVal, setGlucoseVal] = useState<string>("250");
+  const [clVal, setClVal] = useState<string>("100");
+  const [hco3Val, setHco3Val] = useState<string>("18");
+  const [albuminVal, setAlbuminVal] = useState<string>("4.0");
 
   const handleCalculate = () => {
     setResult(null);
@@ -1151,147 +1170,317 @@ function DoseCalculatorSection({ onClose }: { onClose: () => void }) {
     marginTop: 6,
   };
 
+  const tabBtnStyle = (active: boolean): React.CSSProperties => ({
+    padding: "7px 10px",
+    borderRadius: 8,
+    fontSize: 12,
+    fontWeight: 700,
+    cursor: "pointer",
+    border: active ? "1px solid #0f766e" : "1px solid #cbd5e1",
+    background: active ? "#0f766e" : "#ffffff",
+    color: active ? "#ffffff" : "#334155",
+  });
+
+  // Compute Renal metrics
+  const ageN = parseFloat(renalAge);
+  const scrN = parseFloat(renalScr);
+  const wtRenalN = parseFloat(renalWeight);
+  const egfrVal =
+    ageN > 0 && scrN > 0
+      ? (() => {
+          const kappa = renalSex === "female" ? 0.7 : 0.9;
+          const alpha = renalSex === "female" ? -0.241 : -0.302;
+          const ratio = scrN / kappa;
+          const minPart = Math.pow(Math.min(ratio, 1), alpha);
+          const maxPart = Math.pow(Math.max(ratio, 1), -1.2);
+          const sexMult = renalSex === "female" ? 1.012 : 1;
+          return 142 * minPart * maxPart * Math.pow(0.9938, ageN) * sexMult;
+        })()
+      : null;
+  const crclVal =
+    ageN > 0 && scrN > 0 && wtRenalN > 0
+      ? ((140 - ageN) * wtRenalN) / (72 * scrN) * (renalSex === "female" ? 0.85 : 1)
+      : null;
+
+  // Compute BMI & BSA
+  const wtAnthroN = parseFloat(anthroWeight);
+  const htAnthroN = parseFloat(anthroHeight);
+  const bmiVal =
+    wtAnthroN > 0 && htAnthroN > 0
+      ? wtAnthroN / Math.pow(htAnthroN / 100, 2)
+      : null;
+  const bsaVal =
+    wtAnthroN > 0 && htAnthroN > 0
+      ? Math.sqrt((htAnthroN * wtAnthroN) / 3600)
+      : null;
+
+  // Compute Corrected Na & Anion Gap
+  const naN = parseFloat(naVal);
+  const gluN = parseFloat(glucoseVal);
+  const clN = parseFloat(clVal);
+  const hco3N = parseFloat(hco3Val);
+  const albN = parseFloat(albuminVal);
+  const corrNaVal =
+    !isNaN(naN) && !isNaN(gluN)
+      ? naN + 0.016 * (gluN - 100)
+      : null;
+  const agVal =
+    !isNaN(naN) && !isNaN(clN) && !isNaN(hco3N)
+      ? naN - (clN + hco3N)
+      : null;
+  const corrAgVal =
+    agVal !== null && !isNaN(albN) && albN > 0
+      ? agVal + 2.5 * (4.0 - albN)
+      : null;
+
   return (
     <div dir="rtl" className="panel-card" style={{ marginTop: 12, textAlign: "right" }}>
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8, marginBottom: 12 }}>
+      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8, marginBottom: 10 }}>
         <div>
-          <h3 className="panel-title" style={{ margin: 0 }}>حاسبة جرعات الأدوية · Dose Calculator</h3>
-          <p className="panel-hint" style={{ margin: "4px 0 0" }}>اكتب البيانات ثم اضغط احسب لعرض الجرعة.</p>
+          <h3 className="panel-title" style={{ margin: 0 }}>الحاسبات الطبية السريرية · Clinical Calculators</h3>
+          <p className="panel-hint" style={{ margin: "4px 0 0" }}>اختر الأداة المطلوبة وأدخل القيم لحساب النتيجة فوراً.</p>
         </div>
         <button type="button" className="btn-secondary" onClick={onClose}>إغلاق</button>
       </div>
 
-      <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
-        <div>
-          <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>اسم الدواء</label>
-          <input
-            type="text"
-            dir="auto"
-            style={boxStyle}
-            value={drugName}
-            onChange={(e) => { setDrugName(e.target.value); setResult(null); }}
-            placeholder="مثال: Amoxicillin أو Paracetamol"
-          />
-        </div>
-
-        <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
-          <div>
-            <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>الوزن (kg)</label>
-            <input
-              type="number"
-              step="any"
-              dir="ltr"
-              style={boxStyle}
-              value={weightKg}
-              onChange={(e) => { setWeightKg(e.target.value); setResult(null); }}
-              placeholder="15"
-            />
-          </div>
-
-          <div>
-            <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>الجرعة (mg/kg/day)</label>
-            <input
-              type="number"
-              step="any"
-              dir="ltr"
-              style={boxStyle}
-              value={dosePerKgDay}
-              onChange={(e) => { setDosePerKgDay(e.target.value); setResult(null); }}
-            />
-          </div>
-        </div>
-
-        <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
-          <div>
-            <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>التركيز (mg)</label>
-            <input
-              type="number"
-              step="any"
-              dir="ltr"
-              style={boxStyle}
-              value={strengthMg}
-              onChange={(e) => { setStrengthMg(e.target.value); setResult(null); }}
-            />
-          </div>
-
-          <div>
-            <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>لكل (ml)</label>
-            <input
-              type="number"
-              step="any"
-              dir="ltr"
-              style={boxStyle}
-              value={perMl}
-              onChange={(e) => { setPerMl(e.target.value); setResult(null); }}
-            />
-          </div>
-        </div>
-
-        <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
-          <div>
-            <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>عدد الجرعات / اليوم</label>
-            <input
-              type="number"
-              min="1"
-              step="1"
-              dir="ltr"
-              style={boxStyle}
-              value={dosesPerDay}
-              onChange={(e) => { setDosesPerDay(e.target.value); setResult(null); }}
-            />
-          </div>
-
-          <div>
-            <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>حد أقصى يومي (mg)</label>
-            <input
-              type="number"
-              step="any"
-              dir="ltr"
-              style={boxStyle}
-              value={maxDailyMg}
-              onChange={(e) => { setMaxDailyMg(e.target.value); setResult(null); }}
-              placeholder="اختياري"
-            />
-          </div>
-        </div>
-
-        <div style={{ display: "flex", gap: 10, marginTop: 4 }}>
-          <button
-            type="button"
-            className="btn-primary"
-            style={{ flex: 1, padding: "10px 14px", fontWeight: 700, borderRadius: 10 }}
-            onClick={handleCalculate}
-          >
-            احسب
-          </button>
-          <button
-            type="button"
-            className="btn-secondary"
-            style={{ padding: "10px 14px", borderRadius: 10 }}
-            onClick={handleReset}
-          >
-            إعادة ضبط
-          </button>
-        </div>
+      <div style={{ display: "flex", gap: 6, flexWrap: "wrap", marginBottom: 12 }}>
+        <button type="button" style={tabBtnStyle(calcTab === "dose")} onClick={() => setCalcTab("dose")}>جرعات الأدوية</button>
+        <button type="button" style={tabBtnStyle(calcTab === "renal")} onClick={() => setCalcTab("renal")}>eGFR & CrCl</button>
+        <button type="button" style={tabBtnStyle(calcTab === "anthro")} onClick={() => setCalcTab("anthro")}>BMI & BSA</button>
+        <button type="button" style={tabBtnStyle(calcTab === "lytes")} onClick={() => setCalcTab("lytes")}>Corrected Na & AG</button>
       </div>
 
-      {errorMsg && (
-        <div style={{ marginTop: 12, padding: 10, borderRadius: 10, background: "#fef2f2", border: "1px solid #fecaca", color: "#991b1b", fontSize: 13 }}>
-          {errorMsg}
+      {calcTab === "dose" && (
+        <>
+          <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
+            <div>
+              <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>اسم الدواء</label>
+              <input
+                type="text"
+                dir="auto"
+                style={boxStyle}
+                value={drugName}
+                onChange={(e) => { setDrugName(e.target.value); setResult(null); }}
+                placeholder="مثال: Amoxicillin أو Paracetamol"
+              />
+            </div>
+
+            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
+              <div>
+                <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>الوزن (kg)</label>
+                <input
+                  type="number"
+                  step="any"
+                  dir="ltr"
+                  style={boxStyle}
+                  value={weightKg}
+                  onChange={(e) => { setWeightKg(e.target.value); setResult(null); }}
+                  placeholder="15"
+                />
+              </div>
+
+              <div>
+                <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>الجرعة (mg/kg/day)</label>
+                <input
+                  type="number"
+                  step="any"
+                  dir="ltr"
+                  style={boxStyle}
+                  value={dosePerKgDay}
+                  onChange={(e) => { setDosePerKgDay(e.target.value); setResult(null); }}
+                />
+              </div>
+            </div>
+
+            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
+              <div>
+                <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>التركيز (mg)</label>
+                <input
+                  type="number"
+                  step="any"
+                  dir="ltr"
+                  style={boxStyle}
+                  value={strengthMg}
+                  onChange={(e) => { setStrengthMg(e.target.value); setResult(null); }}
+                />
+              </div>
+
+              <div>
+                <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>لكل حجم (ml)</label>
+                <input
+                  type="number"
+                  step="any"
+                  dir="ltr"
+                  style={boxStyle}
+                  value={perMl}
+                  onChange={(e) => { setPerMl(e.target.value); setResult(null); }}
+                />
+              </div>
+            </div>
+
+            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
+              <div>
+                <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>عدد الجرعات/يوم</label>
+                <input
+                  type="number"
+                  min="1"
+                  step="1"
+                  dir="ltr"
+                  style={boxStyle}
+                  value={dosesPerDay}
+                  onChange={(e) => { setDosesPerDay(e.target.value); setResult(null); }}
+                />
+              </div>
+
+              <div>
+                <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>الحد الأقصى اليومي (mg)</label>
+                <input
+                  type="number"
+                  step="any"
+                  dir="ltr"
+                  style={boxStyle}
+                  value={maxDailyMg}
+                  onChange={(e) => { setMaxDailyMg(e.target.value); setResult(null); }}
+                  placeholder="اختياري"
+                />
+              </div>
+            </div>
+
+            <div style={{ display: "flex", gap: 10, marginTop: 4 }}>
+              <button
+                type="button"
+                className="btn-primary"
+                style={{ flex: 1, padding: "10px 14px", fontWeight: 700, borderRadius: 10 }}
+                onClick={handleCalculate}
+              >
+                احسب
+              </button>
+              <button
+                type="button"
+                className="btn-secondary"
+                style={{ padding: "10px 14px", borderRadius: 10 }}
+                onClick={handleReset}
+              >
+                إعادة ضبط
+              </button>
+            </div>
+          </div>
+
+          {errorMsg && (
+            <div style={{ marginTop: 12, padding: 10, borderRadius: 10, background: "#fef2f2", border: "1px solid #fecaca", color: "#991b1b", fontSize: 13 }}>
+              {errorMsg}
+            </div>
+          )}
+
+          {result && (
+            <div style={{ marginTop: 14, padding: 12, borderRadius: 12, background: "#f2fbf8", border: "1px solid #bfe7da" }}>
+              <div style={{ fontWeight: 700, fontSize: 14, marginBottom: 6 }}>
+                {result.drug ? `الدواء: ${result.drug} (${result.strMg} mg / ${result.volMl} ml)` : `التركيز: ${result.strMg} mg / ${result.volMl} ml`}
+              </div>
+              <div style={{ fontSize: 18, fontWeight: 800, color: "#176b55" }}>
+                الجرعة الواحدة: {result.singleDoseMl.toFixed(2)} ml ({result.singleDoseMg.toFixed(1)} mg)
+              </div>
+              <div className="panel-hint" style={{ marginTop: 4 }}>
+                الإجمالي اليومي: {result.totalDailyMl.toFixed(2)} ml ({result.totalDailyMg.toFixed(1)} mg/day ÷ {result.freq})
+                {result.capped ? " — تم التقييد بالحد الأقصى اليومي" : ""}
+              </div>
+            </div>
+          )}
+        </>
+      )}
+
+      {calcTab === "renal" && (
+        <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
+            <div>
+              <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>العمر (سنة)</label>
+              <input type="number" dir="ltr" style={boxStyle} value={renalAge} onChange={(e) => setRenalAge(e.target.value)} />
+            </div>
+            <div>
+              <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>الجنس</label>
+              <select style={boxStyle} value={renalSex} onChange={(e) => setRenalSex(e.target.value as "male" | "female")}>
+                <option value="male">ذكر (Male)</option>
+                <option value="female">أنثى (Female)</option>
+              </select>
+            </div>
+          </div>
+          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
+            <div>
+              <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>Serum Creatinine (mg/dL)</label>
+              <input type="number" step="any" dir="ltr" style={boxStyle} value={renalScr} onChange={(e) => setRenalScr(e.target.value)} />
+            </div>
+            <div>
+              <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>الوزن لـ CrCl (kg)</label>
+              <input type="number" step="any" dir="ltr" style={boxStyle} value={renalWeight} onChange={(e) => setRenalWeight(e.target.value)} />
+            </div>
+          </div>
+          <div style={{ marginTop: 4, padding: 12, borderRadius: 12, background: "#f2fbf8", border: "1px solid #bfe7da" }}>
+            <div style={{ fontSize: 15, fontWeight: 800, color: "#176b55" }}>
+              eGFR (CKD-EPI 2021): {egfrVal !== null ? `${egfrVal.toFixed(1)} mL/min/1.73m²` : "—"}
+            </div>
+            <div style={{ fontSize: 14, fontWeight: 700, color: "#0f172a", marginTop: 4 }}>
+              CrCl (Cockcroft-Gault): {crclVal !== null ? `${crclVal.toFixed(1)} mL/min` : "—"}
+            </div>
+          </div>
         </div>
       )}
 
-      {result && (
-        <div style={{ marginTop: 14, padding: 12, borderRadius: 12, background: "#f2fbf8", border: "1px solid #bfe7da" }}>
-          <div style={{ fontWeight: 700, fontSize: 14, marginBottom: 6 }}>
-            {result.drug ? `الدواء: ${result.drug} (${result.strMg} mg / ${result.volMl} ml)` : `التركيز: ${result.strMg} mg / ${result.volMl} ml`}
+      {calcTab === "anthro" && (
+        <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
+            <div>
+              <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>الوزن (kg)</label>
+              <input type="number" step="any" dir="ltr" style={boxStyle} value={anthroWeight} onChange={(e) => setAnthroWeight(e.target.value)} />
+            </div>
+            <div>
+              <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>الطول (cm)</label>
+              <input type="number" step="any" dir="ltr" style={boxStyle} value={anthroHeight} onChange={(e) => setAnthroHeight(e.target.value)} />
+            </div>
           </div>
-          <div style={{ fontSize: 18, fontWeight: 800, color: "#176b55" }}>
-            الجرعة الواحدة: {result.singleDoseMl.toFixed(2)} ml ({result.singleDoseMg.toFixed(1)} mg)
+          <div style={{ marginTop: 4, padding: 12, borderRadius: 12, background: "#f2fbf8", border: "1px solid #bfe7da" }}>
+            <div style={{ fontSize: 15, fontWeight: 800, color: "#176b55" }}>
+              BMI: {bmiVal !== null ? `${bmiVal.toFixed(1)} kg/m²` : "—"}
+            </div>
+            <div style={{ fontSize: 14, fontWeight: 700, color: "#0f172a", marginTop: 4 }}>
+              BSA (Mosteller): {bsaVal !== null ? `${bsaVal.toFixed(2)} m²` : "—"}
+            </div>
           </div>
-          <div className="panel-hint" style={{ marginTop: 4 }}>
-            الإجمالي اليومي: {result.totalDailyMl.toFixed(2)} ml ({result.totalDailyMg.toFixed(1)} mg/day ÷ {result.freq})
-            {result.capped ? " — تم التقييد بالحد الأقصى اليومي" : ""}
+        </div>
+      )}
+
+      {calcTab === "lytes" && (
+        <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
+            <div>
+              <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>Na (mEq/L)</label>
+              <input type="number" step="any" dir="ltr" style={boxStyle} value={naVal} onChange={(e) => setNaVal(e.target.value)} />
+            </div>
+            <div>
+              <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>Glucose (mg/dL)</label>
+              <input type="number" step="any" dir="ltr" style={boxStyle} value={glucoseVal} onChange={(e) => setGlucoseVal(e.target.value)} />
+            </div>
+          </div>
+          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: 8 }}>
+            <div>
+              <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>Cl (mEq/L)</label>
+              <input type="number" step="any" dir="ltr" style={boxStyle} value={clVal} onChange={(e) => setClVal(e.target.value)} />
+            </div>
+            <div>
+              <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>HCO3 (mEq/L)</label>
+              <input type="number" step="any" dir="ltr" style={boxStyle} value={hco3Val} onChange={(e) => setHco3Val(e.target.value)} />
+            </div>
+            <div>
+              <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>Albumin (g/dL)</label>
+              <input type="number" step="any" dir="ltr" style={boxStyle} value={albuminVal} onChange={(e) => setAlbuminVal(e.target.value)} />
+            </div>
+          </div>
+          <div style={{ marginTop: 4, padding: 12, borderRadius: 12, background: "#f2fbf8", border: "1px solid #bfe7da" }}>
+            <div style={{ fontSize: 15, fontWeight: 800, color: "#176b55" }}>
+              Corrected Na: {corrNaVal !== null ? `${corrNaVal.toFixed(1)} mEq/L` : "—"}
+            </div>
+            <div style={{ fontSize: 14, fontWeight: 700, color: "#0f172a", marginTop: 4 }}>
+              Anion Gap: {agVal !== null ? `${agVal.toFixed(1)} mEq/L` : "—"}{corrAgVal !== null ? ` (Corrected AG: ${corrAgVal.toFixed(1)})` : ""}
+            </div>
           </div>
         </div>
       )}
@@ -1302,6 +1491,7 @@ function DoseCalculatorSection({ onClose }: { onClose: () => void }) {
     </div>
   );
 }
+
 function AiStudyAssistant(props: any) {
   const [mode, setMode] = useState<"free" | "explain" | "generate" | "drug" | "plan">("free");
   const [specialty, setSpecialty] = useState<string>("General / Internship");
@@ -1550,49 +1740,75 @@ const [calculatorOpen, setCalculatorOpen] = useState(false);
       </div>
     </div>
 
-    <div className="section-head"><div><h2 className="section-title">اختر مسارك</h2><p className="section-sub">لكل امتحان بنك أسئلة وملخص دراسة مستقل.</p></div><button className="quiet-link" onClick={openBank} data-testid="link-view-bank">تصفّح الأسئلة <ArrowLeft size={12}/></button></div>
-    <div className="track-grid">
-      {(Object.keys(trackInfo) as TrackId[]).map(id=><button key={id} className={`track-card ${track===id?'selected':''}`} onClick={()=>chooseTrack(id)} data-testid={`track-${id}`}>
-        <span className="track-icon">{id==='internship'?<HeartPulse size={20}/>:<GraduationCap size={20}/>}</span><span className="track-info"><span className="track-name">{trackInfo[id].name}</span><span className="track-desc" dir="ltr" style={{display:'block',textAlign:'right'}}>{trackInfo[id].english}</span><span className="track-meta">{counts[id] ?? 0} QUESTIONS · {progress.answered[id].length} REVIEWED</span></span><ArrowUpRight className="track-arrow" size={17}/></button>)}
-</div>
-
-    <div style={{ marginTop: 12 }}>
-      <button
-        type="button"
-        className={medicationsOpen ? "btn-primary" : "btn-secondary"}
-        data-testid="button-medications-independent"
-        onClick={() => setMedicationsOpen((v) => !v)}
-        style={{ width: "100%", justifyContent: "space-between", padding: "12px 16px" }}
-      >
-        <span style={{ display: "flex", alignItems: "center", gap: 8, fontWeight: 700 }}>
-          <Pill size={17} />
-          <span>Medications</span>
-        </span>
-        <span style={{ fontSize: 12.5 }}>
-          {medicationsOpen ? "Hide" : `Open (${medicationsData.adults.length + medicationsData.pediatrics.length})`}
-        </span>
-      </button>
-      {medicationsOpen && <MedicationsSection onClose={() => setMedicationsOpen(false)} />}
-
-      <div style={{ marginTop: 10 }}>
+    <div style={{ marginTop: 14, padding: 12, borderRadius: 14, background: "#f7faf8", border: "1px solid #dfe7e2" }}>
+      <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 8 }}>
+        <span style={{ fontSize: 12.5, fontWeight: 700, color: "#1e293b" }}>أدوات سريعة للمراجعة والممارسة</span>
+        <span style={{ fontSize: 11.5, color: "#64748b" }}>وصول مباشر</span>
+      </div>
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))", gap: 8 }}>
+        <button
+          type="button"
+          className="btn-secondary"
+          onClick={openBank}
+          data-testid="link-view-bank"
+          style={{ justifyContent: "space-between", padding: "10px 12px", fontWeight: 700 }}
+        >
+          <span style={{ display: "inline-flex", alignItems: "center", gap: 6 }}>
+            <BookOpen size={15} />
+            <span>تصفّح الأسئلة</span>
+          </span>
+          <ArrowLeft size={13} />
+        </button>
+        <button
+          type="button"
+          className={medicationsOpen ? "btn-primary" : "btn-secondary"}
+          data-testid="button-medications-independent"
+          onClick={() => { setMedicationsOpen((v) => !v); setCalculatorOpen(false); }}
+          style={{ justifyContent: "space-between", padding: "10px 12px", fontWeight: 700 }}
+        >
+          <span style={{ display: "inline-flex", alignItems: "center", gap: 6 }}>
+            <Pill size={15} />
+            <span>Medications</span>
+          </span>
+          <span style={{ fontSize: 11.5 }}>{medicationsOpen ? "إخفاء" : medicationsData.adults.length + medicationsData.pediatrics.length}</span>
+        </button>
         <button
           type="button"
           className={calculatorOpen ? "btn-primary" : "btn-secondary"}
           data-testid="button-dose-calculator-independent"
-          onClick={() => setCalculatorOpen((v) => !v)}
-          style={{ width: "100%", justifyContent: "space-between", padding: "12px 16px" }}
+          onClick={() => { setCalculatorOpen((v) => !v); setMedicationsOpen(false); }}
+          style={{ justifyContent: "space-between", padding: "10px 12px", fontWeight: 700 }}
         >
-          <span style={{ display: "flex", alignItems: "center", gap: 8, fontWeight: 700 }}>
-            <Zap size={17} />
-            <span>حاسبة جرعات الأدوية · Dose Calculator</span>
-            <span style={{ fontSize: 12, opacity: 0.8 }}>(أداة مستقلة)</span>
+          <span style={{ display: "inline-flex", alignItems: "center", gap: 6 }}>
+            <Zap size={15} />
+            <span>الحاسبات الطبية</span>
           </span>
-          <span style={{ fontSize: 12.5 }}>
-            {calculatorOpen ? "إخفاء الحاسبة" : "فتح الحاسبة"}
-          </span>
+          <span style={{ fontSize: 11.5 }}>{calculatorOpen ? "إخفاء" : "الجرعات"}</span>
         </button>
-        {calculatorOpen && <DoseCalculatorSection onClose={() => setCalculatorOpen(false)} />}
       </div>
+      {medicationsOpen && <MedicationsSection onClose={() => setMedicationsOpen(false)} />}
+      {calculatorOpen && <DoseCalculatorSection onClose={() => setCalculatorOpen(false)} />}
+    </div>
+
+    <div className="section-head" style={{ marginTop: 18 }}><div><h2 className="section-title">اختر مسارك</h2><p className="section-sub">لكل امتحان بنك أسئلة وملخص دراسة مستقل.</p></div></div>
+    <div className="track-grid" style={{ gap: 8 }}>
+      {(Object.keys(trackInfo) as TrackId[]).map(id => {
+        const qCount = counts[id] ?? 0;
+        return (
+          <button key={id} className={`track-card ${track===id?'selected':''}`} onClick={()=>chooseTrack(id)} data-testid={`track-${id}`} style={{ padding: "10px 12px" }}>
+            <span className="track-icon">{id==='internship'?<HeartPulse size={18}/>:<GraduationCap size={18}/>}</span>
+            <span className="track-info">
+              <span className="track-name" style={{ display: "flex", alignItems: "center", gap: 6, flexWrap: "wrap" }}>
+                <span>{trackInfo[id].name}</span>
+                {qCount === 0 && <span style={{ fontSize: 10.5, padding: "1px 6px", borderRadius: 999, background: "#eef2f6", color: "#475569", fontWeight: 600 }}>قريباً</span>}
+              </span>
+              <span className="track-desc" dir="ltr" style={{display:'block',textAlign:'right', fontSize: 11.5}}>{trackInfo[id].english}</span>
+              <span className="track-meta" style={{ fontSize: 11 }}>{qCount} QUESTIONS · {progress.answered[id].length} REVIEWED</span>
+            </span>
+            <ArrowUpRight className="track-arrow" size={16}/>
+          </button>
+        );
+      })}
     </div>
 
     <div className="below-grid">
@@ -1999,6 +2215,10 @@ function PortalsFooterBar() {
         onClick={() => setLocation("/admin")}
         style={{
           ...btnStyle,
+          flex: "0 0 auto",
+          padding: "8px 12px",
+          fontSize: 12,
+          opacity: isAdminPage ? 1 : 0.85,
           border: isAdminPage ? "1px solid #0f766e" : "1px solid rgba(148, 163, 184, 0.35)",
           background: isAdminPage ? "#0f766e" : "transparent",
           color: isAdminPage ? "#ffffff" : "#334155",
