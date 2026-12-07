@@ -525,6 +525,8 @@ function GuidedTrainingFlow({
   onAnswer: (q: Question, optionIdx: number) => void;
   onFinishExam: (items: Question[], answers: Record<string, number>) => void;
 }) {
+  const handleBackToDashboard = onBackToDashboard;
+
   const [step, setStep] = useState<'mode' | 'specialty' | 'session'>('mode');
   const [mode, setMode] = useState<'study' | 'exam'>('study');
   const [selectAllSpecs, setSelectAllSpecs] = useState<boolean>(true);
@@ -645,7 +647,7 @@ function GuidedTrainingFlow({
   if (step === 'mode') {
     return (
       <div className='panel' style={{ padding: 20, marginBottom: 16 }}>
-        {onBackToDashboard&&<div style={{marginBottom:12}}><button type='button' className='btn-secondary' style={{padding:'6px 12px',fontSize:12.5,display:'inline-flex',alignItems:'center',gap:6}} onClick={onBackToDashboard} data-testid='button-practice-back-mode'><ArrowRight size={14}/> رجوع للوحة الدراسة</button></div>}
+        {handleBackToDashboard &&<div style={{marginBottom:12}}><button type='button' className='btn-secondary' style={{padding:'6px 12px',fontSize:12.5,display:'inline-flex',alignItems:'center',gap:6}} onClick={onBackToDashboard} data-testid='button-practice-back-mode'><ArrowRight size={14}/> رجوع للوحة الدراسة</button></div>}
         <div className='eyebrow'>الخطوة 1 من 2 · {trackInfo[track]?.name || track}</div>
         <h3 className='panel-title'>اختر أسلوب الدراسة أو الامتحان</h3>
         <p className='panel-hint'>متاح في هذا المسار: {preparedQuestions.length} سؤالاً.</p>
@@ -663,7 +665,7 @@ function GuidedTrainingFlow({
   if (step === 'specialty') {
     return (
       <div className='panel' style={{ padding: 20, marginBottom: 16 }}>
-        {onBackToDashboard&&<div style={{marginBottom:12}}><button type='button' className='btn-secondary' style={{padding:'6px 12px',fontSize:12.5,display:'inline-flex',alignItems:'center',gap:6}} onClick={onBackToDashboard} data-testid='button-practice-back-spec'><ArrowRight size={14}/> رجوع للوحة الدراسة</button></div>}
+        {handleBackToDashboard &&<div style={{marginBottom:12}}><button type='button' className='btn-secondary' style={{padding:'6px 12px',fontSize:12.5,display:'inline-flex',alignItems:'center',gap:6}} onClick={onBackToDashboard} data-testid='button-practice-back-spec'><ArrowRight size={14}/> رجوع للوحة الدراسة</button></div>}
         <div className='eyebrow'>الخطوة 2 من 2 · {trackInfo[track]?.name || track}</div>
         <h3 className='panel-title'>اختر التخصصات أو 'الكل'</h3>
         <p className='panel-hint'>الأسلوب المختار: {mode === 'study' ? 'أسلوب الدراسة' : 'الامتحانات'}</p>
@@ -729,7 +731,7 @@ function GuidedTrainingFlow({
         <p className='panel-hint'>لا توجد أسئلة متاحة في هذا الاختيار.</p>
         <div style={{display:'flex',gap:8,flexWrap:'wrap'}}>
           <button type='button' className='btn-secondary' onClick={() => setStep('specialty')}>السابق · العودة للتخصصات</button>
-          {onBackToDashboard&&<button type='button' className='btn-secondary' onClick={onBackToDashboard}><ArrowRight size={14}/> رجوع للوحة الدراسة</button>}
+          {handleBackToDashboard &&<button type='button' className='btn-secondary' onClick={onBackToDashboard}><ArrowRight size={14}/> رجوع للوحة الدراسة</button>}
         </div>
       </div>
     );
@@ -1320,6 +1322,7 @@ function DoseCalculatorSection({ onClose }: { onClose: () => void }) {
         <button type="button" style={tabBtnStyle(calcTab === "renal")} onClick={() => setCalcTab("renal")}>eGFR & CrCl</button>
         <button type="button" style={tabBtnStyle(calcTab === "anthro")} onClick={() => setCalcTab("anthro")}>BMI & BSA</button>
         <button type="button" style={tabBtnStyle(calcTab === "lytes")} onClick={() => setCalcTab("lytes")}>Corrected Na & AG</button>
+        <button type="button" className={calcTab === "more" ? "btn-primary" : "btn-secondary"} style={{ padding: "7px 12px", fontSize: 12.5, borderRadius: 10 }} onClick={() => { setCalcTab("more"); setErrorMsg(""); }}>More Clinical</button>
       </div>
 
       {calcTab === "dose" && (
@@ -1437,6 +1440,21 @@ function DoseCalculatorSection({ onClose }: { onClose: () => void }) {
               </button>
             </div>
           </div>
+
+      {calcTab === "more" && (
+        <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
+          <div style={{ padding: 12, borderRadius: 12, background: "#f8faf9", border: "1px solid #e2e8f0" }}>
+            <div style={{ fontWeight: 800, marginBottom: 8 }}>Corrected Calcium · MAP · QTc · Holliday-Segar · Osmolarity</div>
+            <div className="panel-hint" style={{ lineHeight: 1.7 }}>
+              • Corrected Ca (mg/dL) = Measured Ca + 0.8 × (4.0 − Albumin)<br/>
+              • MAP (mmHg) = DBP + (SBP − DBP) / 3<br/>
+              • QTc Bazett = QT / √RR (sec) · Fridericia = QT / ∛RR (sec)<br/>
+              • Holliday-Segar IV: أول 10 kg × 100 ml/kg + ثاني 10 kg × 50 ml/kg + الباقي × 20 ml/kg/day<br/>
+              • Osmolarity ≈ 2×Na + Glucose/18 + BUN/2.8
+            </div>
+          </div>
+        </div>
+      )}
 
           {errorMsg && (
             <div style={{ marginTop: 12, padding: 10, borderRadius: 10, background: "#fef2f2", border: "1px solid #fecaca", color: "#991b1b", fontSize: 13 }}>
@@ -1987,7 +2005,7 @@ const [calculatorOpen, setCalculatorOpen] = useState(false);
 
 function QuestionBank({track,chooseTrack,questions,total,difficulty,setDifficulty,category,setCategory,startPractice,onBackToDashboard}:{track:TrackId;chooseTrack:(id:TrackId)=>void;questions:Question[];total:number;difficulty:string;setDifficulty:(v:string)=>void;category:string;setCategory:(v:string)=>void;startPractice:()=>void;onBackToDashboard?:()=>void}) {
   return <section>
-    <div className="page-heading"><div>{onBackToDashboard&&<div style={{marginBottom:8}}><button type="button" className="btn-secondary" style={{padding:'6px 12px',fontSize:12.5,display:'inline-flex',alignItems:'center',gap:6}} onClick={onBackToDashboard} data-testid="button-bank-back"><ArrowRight size={14}/> رجوع للوحة الدراسة</button></div>}<div className="eyebrow">مراجعة على طريقتك</div><h1 className="page-title">بنك الأسئلة</h1><p className="page-description">أسئلة سريرية باللغة الإنجليزية، مع شرح يساعدك على تثبيت الفكرة.</p></div><button className="btn-primary" onClick={startPractice} data-testid="button-bank-practice">ابدأ التدريب <ArrowLeft size={14}/></button></div>
+    <div className="page-heading"><div>{handleBackToDashboard &&<div style={{marginBottom:8}}><button type="button" className="btn-secondary" style={{padding:'6px 12px',fontSize:12.5,display:'inline-flex',alignItems:'center',gap:6}} onClick={onBackToDashboard} data-testid="button-bank-back"><ArrowRight size={14}/> رجوع للوحة الدراسة</button></div>}<div className="eyebrow">مراجعة على طريقتك</div><h1 className="page-title">بنك الأسئلة</h1><p className="page-description">أسئلة سريرية باللغة الإنجليزية، مع شرح يساعدك على تثبيت الفكرة.</p></div><button className="btn-primary" onClick={startPractice} data-testid="button-bank-practice">ابدأ التدريب <ArrowLeft size={14}/></button></div>
     <div className="filter-bar">
       <span className="filter-label"><ClipboardList size={15}/> تصفية الأسئلة</span>
       <div className="select-wrap"><select className="filter-select" aria-label="المسار" value={track} onChange={e=>chooseTrack(e.target.value as TrackId)} data-testid="select-track"><option value="internship">امتحان الامتياز</option><option value="specialty">التصنيفي الفلسطيني</option><option value="imle">الامتحان الطبي الإسرائيلي (IMLE)</option></select></div>
