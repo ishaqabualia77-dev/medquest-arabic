@@ -403,7 +403,7 @@ function AppHome() {
         </header>
         <div className="content">
           {screen==='dashboard'&&<>
-  <Dashboard track={track} chooseTrack={(id)=>{chooseTrack(id);if(id==='specialty'){setSubTrack('all');}}} progress={progress} startPractice={startPractice} openBank={()=>setScreen('bank')} questionsCountByTrack={{internship:activeQuestionsByTrack.internship.length,specialty:activeQuestionsByTrack.specialty.length,"usmle-step1":activeQuestionsByTrack["usmle-step1"]?.length??questionsByTrack["usmle-step1"]?.length??0,"usmle-step2":activeQuestionsByTrack["usmle-step2"]?.length??questionsByTrack["usmle-step2"]?.length??0,mrcp:activeQuestionsByTrack.mrcp?.length??questionsByTrack.mrcp?.length??0,imle:activeQuestionsByTrack.imle?.length??questionsByTrack.imle?.length??0}} trackTitleOverride={currentTrack.name} />
+  <Dashboard track={track} chooseTrack={(id)=>{chooseTrack(id);if(id==='specialty'){setSubTrack('all');}}} progress={progress} startPractice={startPractice} openBank={()=>setScreen('bank')} onBackToDashboard={()=>setScreen('dashboard')} questionsCountByTrack={{internship:activeQuestionsByTrack.internship.length,specialty:activeQuestionsByTrack.specialty.length,"usmle-step1":activeQuestionsByTrack["usmle-step1"]?.length??questionsByTrack["usmle-step1"]?.length??0,"usmle-step2":activeQuestionsByTrack["usmle-step2"]?.length??questionsByTrack["usmle-step2"]?.length??0,mrcp:activeQuestionsByTrack.mrcp?.length??questionsByTrack.mrcp?.length??0,imle:activeQuestionsByTrack.imle?.length??questionsByTrack.imle?.length??0}} trackTitleOverride={currentTrack.name} />
   {track==='specialty'&&<>
     <ClassificationBranchFilter selectedBranches={selectedBranches} onChangeBranches={(next)=>{setSelectedBranches(next);setQuestionIndex(0);setSelectedAnswer(null);}} questions={baseTrackQuestions} onEnterSelectedQuestions={()=>{setMistakesOnly(false);setQuestionIndex(0);setSelectedAnswer(null);setScreen('practice');}} />
     <div style={{display:"flex",gap:10,marginTop:8,flexWrap:"wrap"}}>
@@ -413,7 +413,7 @@ function AppHome() {
     </div>
   </>}
 </>}
-          {screen==='bank'&&<QuestionBank track={track} chooseTrack={chooseTrack} questions={visibleQuestions} total={trackQuestions.length} difficulty={difficulty} setDifficulty={setDifficulty} category={category} setCategory={setCategory} startPractice={startPractice} />}
+          {screen==='bank'&&<QuestionBank track={track} chooseTrack={chooseTrack} questions={visibleQuestions} total={trackQuestions.length} difficulty={difficulty} setDifficulty={setDifficulty} category={category} setCategory={setCategory} startPractice={startPractice} onBackToDashboard={()=>setScreen('dashboard')} />}
           {screen==='exam'&&<>
             {track==='specialty'&&<ClassificationBranchFilter compact selectedBranches={selectedBranches} onChangeBranches={(next)=>{setSelectedBranches(next);}} questions={baseTrackQuestions} />}
             <ExamSimulation key={`${track}-${examRun}-${subTrack}-${selectedBranches.join(",")}`} track={track} subTrack={subTrack} setSubTrack={setSubTrack} questions={trackQuestions} onTrackChange={chooseTrack} onFinish={recordExam} />
@@ -430,6 +430,7 @@ function AppHome() {
             progress={progress}
             onAnswer={(q, idx) => { answerQuestion(idx); }}
             onFinishExam={recordExam}
+            onBackToDashboard={() => setScreen('dashboard')}
           />
             {track==='specialty'&&<ClassificationBranchFilter compact selectedBranches={selectedBranches} onChangeBranches={(next)=>{setSelectedBranches(next);setQuestionIndex(0);setSelectedAnswer(null);}} questions={baseTrackQuestions} onEnterSelectedQuestions={()=>{setQuestionIndex(0);setSelectedAnswer(null);}} />}
             <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",flexWrap:"wrap",gap:8,marginBottom:10,padding:"8px 12px",borderRadius:10,background:mistakesOnly?"#fff5f4":"#f8faf9",border:mistakesOnly?"1px solid #f0c5c0":"1px solid #dfe7e2"}}>
@@ -644,6 +645,7 @@ function GuidedTrainingFlow({
   if (step === 'mode') {
     return (
       <div className='panel' style={{ padding: 20, marginBottom: 16 }}>
+        {onBackToDashboard&&<div style={{marginBottom:12}}><button type='button' className='btn-secondary' style={{padding:'6px 12px',fontSize:12.5,display:'inline-flex',alignItems:'center',gap:6}} onClick={onBackToDashboard} data-testid='button-practice-back-mode'><ArrowRight size={14}/> رجوع للوحة الدراسة</button></div>}
         <div className='eyebrow'>الخطوة 1 من 2 · {trackInfo[track]?.name || track}</div>
         <h3 className='panel-title'>اختر أسلوب الدراسة أو الامتحان</h3>
         <p className='panel-hint'>متاح في هذا المسار: {preparedQuestions.length} سؤالاً.</p>
@@ -661,6 +663,7 @@ function GuidedTrainingFlow({
   if (step === 'specialty') {
     return (
       <div className='panel' style={{ padding: 20, marginBottom: 16 }}>
+        {onBackToDashboard&&<div style={{marginBottom:12}}><button type='button' className='btn-secondary' style={{padding:'6px 12px',fontSize:12.5,display:'inline-flex',alignItems:'center',gap:6}} onClick={onBackToDashboard} data-testid='button-practice-back-spec'><ArrowRight size={14}/> رجوع للوحة الدراسة</button></div>}
         <div className='eyebrow'>الخطوة 2 من 2 · {trackInfo[track]?.name || track}</div>
         <h3 className='panel-title'>اختر التخصصات أو 'الكل'</h3>
         <p className='panel-hint'>الأسلوب المختار: {mode === 'study' ? 'أسلوب الدراسة' : 'الامتحانات'}</p>
@@ -724,7 +727,10 @@ function GuidedTrainingFlow({
     return (
       <div className='panel' style={{ padding: 20, marginBottom: 16 }}>
         <p className='panel-hint'>لا توجد أسئلة متاحة في هذا الاختيار.</p>
-        <button type='button' className='btn-secondary' onClick={() => setStep('specialty')}>Past · العودة للتخصصات</button>
+        <div style={{display:'flex',gap:8,flexWrap:'wrap'}}>
+          <button type='button' className='btn-secondary' onClick={() => setStep('specialty')}>السابق · العودة للتخصصات</button>
+          {onBackToDashboard&&<button type='button' className='btn-secondary' onClick={onBackToDashboard}><ArrowRight size={14}/> رجوع للوحة الدراسة</button>}
+        </div>
       </div>
     );
   }
@@ -1068,7 +1074,20 @@ const DOSE_PRESETS: DosePreset[] = [
 ];
 
 function DoseCalculatorSection({ onClose }: { onClose: () => void }) {
-  const [calcTab, setCalcTab] = useState<"dose" | "renal" | "anthro" | "lytes">("dose");
+  const [calcTab, setCalcTab] = useState<"dose" | "renal" | "anthro" | "lytes" | "more">("dose");
+
+  // More clinical calculators: Corrected Ca, MAP, QTc (Bazett & Fridericia), Holliday-Segar IV fluids, Osmolarity & Gap
+  const [caMgDl, setCaMgDl] = useState<string>("8.5");
+  const [albMore, setAlbMore] = useState<string>("4.0");
+  const [sbpMmHg, setSbpMmHg] = useState<string>("120");
+  const [dbpMmHg, setDbpMmHg] = useState<string>("80");
+  const [qtMs, setQtMs] = useState<string>("400");
+  const [hrBpm, setHrBpm] = useState<string>("75");
+  const [fluidWeightKg, setFluidWeightKg] = useState<string>("15");
+  const [naMore, setNaMore] = useState<string>("140");
+  const [glucMore, setGlucMore] = useState<string>("100");
+  const [bunMore, setBunMore] = useState<string>("14");
+  const [measuredOsm, setMeasuredOsm] = useState<string>("");
 
   const [drugName, setDrugName] = useState<string>("");
   const [weightKg, setWeightKg] = useState<string>("");
@@ -1231,6 +1250,59 @@ function DoseCalculatorSection({ onClose }: { onClose: () => void }) {
   const corrAgVal =
     agVal !== null && !isNaN(albN) && albN > 0
       ? agVal + 2.5 * (4.0 - albN)
+      : null;
+
+
+  const caVal = parseFloat(caMgDl);
+  const albMoreVal = parseFloat(albMore);
+  const correctedCa =
+    !isNaN(caVal) && caVal > 0 && !isNaN(albMoreVal) && albMoreVal > 0
+      ? caVal + 0.8 * (4.0 - albMoreVal)
+      : null;
+
+  const sbpVal = parseFloat(sbpMmHg);
+  const dbpVal = parseFloat(dbpMmHg);
+  const mapVal =
+    !isNaN(sbpVal) && sbpVal > 0 && !isNaN(dbpVal) && dbpVal > 0
+      ? dbpVal + (sbpVal - dbpVal) / 3
+      : null;
+
+  const qtVal = parseFloat(qtMs);
+  const hrVal = parseFloat(hrBpm);
+  const rrSec = !isNaN(hrVal) && hrVal > 0 ? 60 / hrVal : null;
+  const qtcBazett =
+    !isNaN(qtVal) && qtVal > 0 && rrSec && rrSec > 0
+      ? qtVal / Math.sqrt(rrSec)
+      : null;
+  const qtcFridericia =
+    !isNaN(qtVal) && qtVal > 0 && rrSec && rrSec > 0
+      ? qtVal / Math.cbrt(rrSec)
+      : null;
+
+  const fwVal = parseFloat(fluidWeightKg);
+  let dailyFluidMl: number | null = null;
+  if (!isNaN(fwVal) && fwVal > 0) {
+    if (fwVal <= 10) {
+      dailyFluidMl = fwVal * 100;
+    } else if (fwVal <= 20) {
+      dailyFluidMl = 1000 + (fwVal - 10) * 50;
+    } else {
+      dailyFluidMl = 1500 + (fwVal - 20) * 20;
+    }
+  }
+  const hourlyFluidMl = dailyFluidMl !== null ? dailyFluidMl / 24 : null;
+
+  const naMVal = parseFloat(naMore);
+  const glucMVal = parseFloat(glucMore);
+  const bunMVal = parseFloat(bunMore);
+  const calcOsm =
+    !isNaN(naMVal) && naMVal > 0 && !isNaN(glucMVal) && glucMVal >= 0 && !isNaN(bunMVal) && bunMVal >= 0
+      ? 2 * naMVal + glucMVal / 18 + bunMVal / 2.8
+      : null;
+  const measOsmVal = parseFloat(measuredOsm);
+  const osmGap =
+    calcOsm !== null && !isNaN(measOsmVal) && measOsmVal > 0
+      ? measOsmVal - calcOsm
       : null;
 
   return (
@@ -1482,6 +1554,93 @@ function DoseCalculatorSection({ onClose }: { onClose: () => void }) {
               Anion Gap: {agVal !== null ? `${agVal.toFixed(1)} mEq/L` : "—"}{corrAgVal !== null ? ` (Corrected AG: ${corrAgVal.toFixed(1)})` : ""}
             </div>
           </div>
+        </div>
+      )}
+
+      {calcTab === "more" && (
+        <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
+          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
+            <div>
+              <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>Calcium (mg/dL)</label>
+              <input type="number" step="any" dir="ltr" style={boxStyle} value={caMgDl} onChange={(e) => setCaMgDl(e.target.value)} />
+            </div>
+            <div>
+              <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>Albumin (g/dL)</label>
+              <input type="number" step="any" dir="ltr" style={boxStyle} value={albMore} onChange={(e) => setAlbMore(e.target.value)} />
+            </div>
+          </div>
+
+          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
+            <div>
+              <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>SBP (mmHg)</label>
+              <input type="number" step="any" dir="ltr" style={boxStyle} value={sbpMmHg} onChange={(e) => setSbpMmHg(e.target.value)} />
+            </div>
+            <div>
+              <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>DBP (mmHg)</label>
+              <input type="number" step="any" dir="ltr" style={boxStyle} value={dbpMmHg} onChange={(e) => setDbpMmHg(e.target.value)} />
+            </div>
+          </div>
+
+          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
+            <div>
+              <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>QT (ms)</label>
+              <input type="number" step="any" dir="ltr" style={boxStyle} value={qtMs} onChange={(e) => setQtMs(e.target.value)} />
+            </div>
+            <div>
+              <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>Heart Rate (bpm)</label>
+              <input type="number" step="any" dir="ltr" style={boxStyle} value={hrBpm} onChange={(e) => setHrBpm(e.target.value)} />
+            </div>
+          </div>
+
+          <div>
+            <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>Weight for IV Fluids (kg)</label>
+            <input type="number" step="any" dir="ltr" style={boxStyle} value={fluidWeightKg} onChange={(e) => setFluidWeightKg(e.target.value)} />
+          </div>
+
+          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: 10 }}>
+            <div>
+              <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>Na (mEq/L)</label>
+              <input type="number" step="any" dir="ltr" style={boxStyle} value={naMore} onChange={(e) => setNaMore(e.target.value)} />
+            </div>
+            <div>
+              <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>Glucose (mg/dL)</label>
+              <input type="number" step="any" dir="ltr" style={boxStyle} value={glucMore} onChange={(e) => setGlucMore(e.target.value)} />
+            </div>
+            <div>
+              <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>BUN (mg/dL)</label>
+              <input type="number" step="any" dir="ltr" style={boxStyle} value={bunMore} onChange={(e) => setBunMore(e.target.value)} />
+            </div>
+          </div>
+
+          <div>
+            <label className="panel-hint" style={{ fontWeight: 700, color: "#0f172a" }}>Measured Osmolality (mOsm/kg - اختياري)</label>
+            <input type="number" step="any" dir="ltr" style={boxStyle} value={measuredOsm} onChange={(e) => setMeasuredOsm(e.target.value)} placeholder="اختياري لحساب Osmolar Gap" />
+          </div>
+
+          <div style={{ marginTop: 4, padding: 12, borderRadius: 12, background: "#f2fbf8", border: "1px solid #bfe7da", lineHeight: 1.7 }}>
+            <div style={{ fontWeight: 800, color: "#176b55", fontSize: 15 }}>
+              Corrected Ca: {correctedCa !== null ? `${correctedCa.toFixed(2)} mg/dL` : "—"} · MAP: {mapVal !== null ? `${mapVal.toFixed(1)} mmHg` : "—"}
+            </div>
+            <div style={{ fontWeight: 700, fontSize: 13.5, marginTop: 4 }}>
+              QTc (Bazett): {qtcBazett !== null ? `${Math.round(qtcBazett)} ms` : "—"} · QTc (Fridericia): {qtcFridericia !== null ? `${Math.round(qtcFridericia)} ms` : "—"}
+            </div>
+            <div className="panel-hint" style={{ marginTop: 4 }}>
+              Maintenance IV Fluids (Holliday-Segar): {dailyFluidMl !== null && hourlyFluidMl !== null ? `${Math.round(dailyFluidMl)} mL/day (${hourlyFluidMl.toFixed(1)} mL/hr)` : "—"}
+            </div>
+            <div className="panel-hint" style={{ marginTop: 4 }}>
+              Calculated Osmolarity: {calcOsm !== null ? `${calcOsm.toFixed(1)} mOsm/L` : "—"}
+              {osmGap !== null ? ` · Osmolar Gap: ${osmGap.toFixed(1)}` : ""}
+            </div>
+          </div>
+
+          <button
+            type="button"
+            className="btn-secondary"
+            style={{ padding: "10px 14px", borderRadius: 10 }}
+            onClick={handleReset}
+          >
+            إعادة ضبط
+          </button>
         </div>
       )}
 
@@ -1826,9 +1985,9 @@ const [calculatorOpen, setCalculatorOpen] = useState(false);
   </section>;
 }
 
-function QuestionBank({track,chooseTrack,questions,total,difficulty,setDifficulty,category,setCategory,startPractice}:{track:TrackId;chooseTrack:(id:TrackId)=>void;questions:Question[];total:number;difficulty:string;setDifficulty:(v:string)=>void;category:string;setCategory:(v:string)=>void;startPractice:()=>void}) {
+function QuestionBank({track,chooseTrack,questions,total,difficulty,setDifficulty,category,setCategory,startPractice,onBackToDashboard}:{track:TrackId;chooseTrack:(id:TrackId)=>void;questions:Question[];total:number;difficulty:string;setDifficulty:(v:string)=>void;category:string;setCategory:(v:string)=>void;startPractice:()=>void;onBackToDashboard?:()=>void}) {
   return <section>
-    <div className="page-heading"><div><div className="eyebrow">مراجعة على طريقتك</div><h1 className="page-title">بنك الأسئلة</h1><p className="page-description">أسئلة سريرية باللغة الإنجليزية، مع شرح يساعدك على تثبيت الفكرة.</p></div><button className="btn-primary" onClick={startPractice} data-testid="button-bank-practice">ابدأ التدريب <ArrowLeft size={14}/></button></div>
+    <div className="page-heading"><div>{onBackToDashboard&&<div style={{marginBottom:8}}><button type="button" className="btn-secondary" style={{padding:'6px 12px',fontSize:12.5,display:'inline-flex',alignItems:'center',gap:6}} onClick={onBackToDashboard} data-testid="button-bank-back"><ArrowRight size={14}/> رجوع للوحة الدراسة</button></div>}<div className="eyebrow">مراجعة على طريقتك</div><h1 className="page-title">بنك الأسئلة</h1><p className="page-description">أسئلة سريرية باللغة الإنجليزية، مع شرح يساعدك على تثبيت الفكرة.</p></div><button className="btn-primary" onClick={startPractice} data-testid="button-bank-practice">ابدأ التدريب <ArrowLeft size={14}/></button></div>
     <div className="filter-bar">
       <span className="filter-label"><ClipboardList size={15}/> تصفية الأسئلة</span>
       <div className="select-wrap"><select className="filter-select" aria-label="المسار" value={track} onChange={e=>chooseTrack(e.target.value as TrackId)} data-testid="select-track"><option value="internship">امتحان الامتياز</option><option value="specialty">التصنيفي الفلسطيني</option><option value="imle">الامتحان الطبي الإسرائيلي (IMLE)</option></select></div>
